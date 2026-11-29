@@ -11,10 +11,12 @@ export const TEST_HEADERS={
  'Vary':'Origin',
 };
 export function testReply(body:unknown,status=200){return Response.json(body,{status,headers:TEST_HEADERS});}
-// This endpoint cannot run on production or arbitrary preview hosts, even if
-// the branch were accidentally merged. It has no write, booking or email code.
-export function externalTestOrigin(req:Request,context=process.env.CONTEXT){
- return context==='deploy-preview'&&new URL(req.url).origin===TEST_ORIGIN&&req.headers.get('origin')===TEST_ORIGIN;
+// Bind directly to the approved preview hostname and same-origin caller.
+// Netlify's CONTEXT is a build variable, not reliably a function runtime value.
+// Production and all other preview hosts are denied even if this file is merged.
+// This endpoint has no write, booking or email code.
+export function externalTestOrigin(req:Request){
+ return new URL(req.url).origin===TEST_ORIGIN&&req.headers.get('origin')===TEST_ORIGIN;
 }
 export function permittedTestToken(token:unknown,expectedHash:string,expiresAt:string,now=Date.now()){
  if(typeof token!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(token)||!Number.isFinite(Date.parse(expiresAt))||now>=Date.parse(expiresAt)||!/^[a-f0-9]{64}$/.test(expectedHash))return false;
