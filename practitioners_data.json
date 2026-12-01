@@ -4271,14 +4271,20 @@
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": ""
+        "availability": "Fridays at 8am (Weekly: Starting 11th Dec)\nFridays at 9am (Weekly: Starting 11th Dec)\nFridays at 10am (Weekly: Starting 11th Dec)\nFridays at 12pm (Weekly: Starting 11th Dec)\nFridays at 1pm (Weekly: Starting 11th Dec)"
       }
     ],
-    "availability": [],
+    "availability": [
+      "Fridays at 8am (Weekly: Starting 11th Dec) — Burke Rd, Camberwell",
+      "Fridays at 9am (Weekly: Starting 11th Dec) — Burke Rd, Camberwell",
+      "Fridays at 10am (Weekly: Starting 11th Dec) — Burke Rd, Camberwell",
+      "Fridays at 12pm (Weekly: Starting 11th Dec) — Burke Rd, Camberwell",
+      "Fridays at 1pm (Weekly: Starting 11th Dec) — Burke Rd, Camberwell"
+    ],
     "weekly_availability": [],
     "fortnightly_availability": [],
     "last_updated": "2026-12-01",
-    "availability_unverified": true,
+    "availability_unverified": false,
     "photo_url": "https://pc-prac-availability.netlify.app/photos/ziggy-razuki_thumb.jpg"
   },
   {
