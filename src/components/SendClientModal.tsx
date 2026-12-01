@@ -261,7 +261,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
               </div>
 
               {/* Opening Paragraph */}
-              <div>
+              {emailFormat==='original' ? <div>
                 <div className="flex items-center justify-between pb-1">
                   <label className="label label-text font-semibold">Opening Paragraph</label>
                   {openingParagraph !== config.intro_text && (
@@ -280,7 +280,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
                   value={openingParagraph}
                   onChange={(e) => setOpeningParagraph(e.target.value)}
                 />
-              </div>
+              </div> : <p className="text-sm leading-relaxed rounded-lg bg-base-200 p-3">The invitation uses the approved warm wording and the selected practitioners’ current names and titles. Only the client’s first name appears in its greeting. Secure client-specific links are not connected: preview only, do not send.</p>}
 
               <fieldset className="space-y-2 rounded-xl border p-3">
                 <legend className="font-semibold text-sm">A personal message from intake · optional client-visible panel</legend>
