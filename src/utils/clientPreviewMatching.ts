@@ -1,4 +1,5 @@
 /** Conservative client display helpers. No clinical/internal record is returned. */
+import {afterHoursApplies} from './clientServicePolicy';
 export interface FeeRate { label: string; fee: number; rebate: number | null; outOfPocket: number | null }
 export interface FeeSummary {
  currency: 'AUD'; rates: FeeRate[]; rebate: number | null;
@@ -10,7 +11,7 @@ export interface PreviewSlot {
  id: string; text: string; frequency: 'weekly' | 'fortnightly' | 'monthly'; selectable: boolean;
  day: string | null; dayIndex: number | null; time: string | null; timeMinutes: number | null;
  commencement: string | null; commencementLabel: string | null; location: string;
- fee: SlotFee | null; warnings: string[];
+ fee: SlotFee | null; warnings: string[]; modality?:string;
 }
 const DAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -120,9 +121,9 @@ export function structuredSlot(text: string, frequency: PreviewSlot['frequency']
  } else warnings.push('Commencement date is not supplied.');
  const selectable = dayIndex !== null && timeMinutes !== null && (!from || commencement !== null)
   && !/\b(?:no|not|unavailable|cancelled|paused|supervision|only|except)\b/i.test(text);
- // No universal after-hours/weekend rule is assumed, including for Saturdays.
- const rate = summary.rates.length === 1 && summary.rates[0].label === 'Standard fee'
-  && !summary.notes.some(n => n.startsWith('Additional')) ? summary.rates[0] : null;
+ // Anna confirmed >=5pm and all Saturday starts; do not infer a Sunday daytime rate.
+ const afterHours=afterHoursApplies(dayIndex,timeMinutes);
+ const rate = summary.notes.some(n=>n.startsWith('Additional')) ? null : summary.rates.length===1&&summary.rates[0].label==='Standard fee'?summary.rates[0]:afterHours===null?null:summary.rates.find(r=>r.label===(afterHours?'After hours':'Business hours'))||null;
  const fee: SlotFee | null = selectable && rate ? {amount:rate.fee, rebate:rate.rebate,outOfPocket:rate.outOfPocket,currency:'AUD'} : null;
  if (selectable && !fee) warnings.push('Applicable slot fee is not confirmed; timing/weekend policy or fee conditions are unavailable.');
  return {id,text,frequency,selectable,day,dayIndex,time,timeMinutes,commencement,commencementLabel,location,fee,warnings};

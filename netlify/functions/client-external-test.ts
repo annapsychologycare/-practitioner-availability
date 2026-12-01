@@ -1,3 +1,5 @@
+import {applyCurrentClientPolicies} from '../../src/utils/clientProfilePolicy';
+import type {ClientPreviewProfile} from '../../src/utils/clientPagePreview';
 import {externalTestOrigin,permittedTestToken,testReply} from '../lib/client-test-access';
 import {externalTestFixture} from '../lib/client-external-test-fixture';
 
@@ -12,6 +14,6 @@ export default async(req:Request)=>{
   const input=JSON.parse(text);
   if(!input||Array.isArray(input)||Object.keys(input).join(',')!=='token'||!permittedTestToken(input.token,externalTestFixture.tokenHash,externalTestFixture.expiresAt))return testReply({error:'Test link unavailable'},404);
   // Explicit client response: never return the hash, staff records or metadata.
-  return testReply({mode:'external-test',clientName:'Anna Test',profiles:externalTestFixture.profiles,snapshotLabel:externalTestFixture.snapshotLabel,expiresAt:externalTestFixture.expiresAt,expiresLabel:externalTestFixture.expiresLabel});
+  return testReply({mode:'external-test',clientName:'Anna Test',profiles:(externalTestFixture.profiles as unknown as ClientPreviewProfile[]).map(applyCurrentClientPolicies),snapshotLabel:externalTestFixture.snapshotLabel,expiresAt:externalTestFixture.expiresAt,expiresLabel:externalTestFixture.expiresLabel});
  }catch{return testReply({error:'Test link unavailable'},404);}
 };

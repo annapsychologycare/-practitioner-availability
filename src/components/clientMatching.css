@@ -11,3 +11,63 @@
 @media(max-width:350px){.pc-fee-tiles{grid-template-columns:1fr}}
 .pc-waitlist-fields{display:grid;gap:12px;background:#f8faf7;border-radius:12px;padding:14px;margin:0 0 14px}.pc-waitlist-fields .pc-small{font-size:12px}.pc-waitlist-review h4{font-size:15px;margin-bottom:8px}.pc-waitlist-review .pc-waitlist-fields{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.pc-client-page *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Client card and preference redesign — presentation only. */
+.pc-client-page{font-size:16px;background:#fafbf9}
+.pc-small,.pc-client-page .pc-small,.pc-profession,.pc-profile-link,.pc-freshness,.pc-section-heading>span{font-size:14px;line-height:1.65}
+.pc-test-note,.pc-staff-review{font-size:13px}
+.pc-options-grid{align-items:start;gap:24px}
+.pc-option-card{display:flex;gap:22px;padding:24px}
+.pc-card-header{gap:18px;align-items:center}
+.pc-portrait{width:140px;height:165px;border-radius:18px}
+.pc-card-header h3{font-size:22px;letter-spacing:-.02em}
+.pc-card-header>div{flex:1}
+.pc-profession{margin-top:5px!important;color:#51406c}
+.pc-selected-status{font-size:13px}
+.pc-attributes{gap:4px 10px;margin:9px 0 0;font-size:13px;line-height:1.55}
+.pc-attributes li{gap:4px;align-items:flex-start}.pc-attributes svg{flex-shrink:0;margin-top:3px}
+.pc-card-introduction,.pc-card-details{display:flex;flex-direction:column;gap:20px;min-width:0}
+.pc-card-introduction h4,.pc-card-details h4,.pc-fees h4{font-size:17px;margin-bottom:10px}
+.pc-bio{font-size:15px}.pc-bio p{line-height:1.7}.pc-bio-toggle{padding-left:0;margin-top:5px}
+.pc-profile-link{display:block;text-align:left;margin-top:12px}
+.pc-recommendation{background:#edf3ee;padding:16px;border-radius:12px;font-size:14px}
+.pc-recommendation h4{display:flex;align-items:center;gap:6px;color:#42674f;font-size:15px;margin-bottom:7px}.pc-recommendation h4 svg{flex-shrink:0}
+.pc-practitioner-note{font-size:14px}
+.pc-fees{border:1px solid #e1e6df;border-radius:14px;padding:18px;font-size:15px}
+.pc-fee-tiles{gap:10px;margin:0 0 12px}.pc-fee-tile{padding:14px;background:#f5f2f8}
+.pc-fee-tile h5{font-size:14px;color:#51406c}
+.pc-fee-tile .pc-full-fee{font-size:22px;color:#302448;margin-top:3px}
+.pc-fee-tile .pc-after-medicare{border-top:1px solid #dfd9e7;padding-top:12px;margin-top:12px;color:#527962}
+.pc-fee-tile .pc-out-of-pocket{font-size:27px;font-weight:700;line-height:1.25;color:#527962}
+.pc-fee-tile .pc-estimate-label{font-size:13px;line-height:1.5;color:#42674f;margin-top:5px}
+.pc-fees .pc-rebate-footnote,.pc-fees .pc-fee-policy{font-size:14px;margin-top:12px}
+.pc-fee-conditions{font-size:14px}.pc-fee-conditions strong{font-size:14px}
+.pc-consulting p{font-size:15px}.pc-consulting .pc-small{margin-top:8px;font-size:14px}
+.pc-card-details>footer{padding-top:2px}
+.pc-slot{position:relative;padding:14px;font-size:15px;min-height:48px}.pc-slot-description{font-size:14px;gap:3px;flex:1}.pc-slot-description strong{font-size:15px}
+.pc-slot-location{color:#527962}.pc-slot-tick{color:#527962;margin-left:auto;flex-shrink:0}
+.pc-slot.is-selected{background:#edf3ee;border-color:#527962}
+.pc-different-time{font-size:15px;min-height:48px;padding:14px}.pc-card-actions{grid-template-columns:1fr;gap:10px}
+.pc-card-actions .btn{min-height:46px;width:100%;font-size:15px}
+.pc-client-page .pc-text-button{font-size:14px;min-height:42px}
+.pc-preference-form{gap:24px;padding:28px}.pc-preference-form>section>h2{font-size:25px}
+.pc-summary-heading{font-size:17px!important;margin-top:22px!important;margin-bottom:10px!important;font-weight:600!important}
+.pc-review-list{gap:12px;margin-top:12px}.pc-review-card{position:relative;background:#f4f7f3;border:0;border-radius:12px;gap:10px;padding:18px}
+.pc-review-card header h3{display:flex;align-items:center;gap:7px;font-size:17px;font-weight:600}.pc-review-card header h3 svg{color:#527962;flex-shrink:0}.pc-ranking{font-size:13px}.pc-review-actions{display:flex;align-items:center;gap:8px}.pc-review-actions .pc-review-edit{min-width:36px;min-height:36px}
+.pc-review-slot{background:transparent;padding:0;align-items:center;gap:10px}.pc-review-slot .pc-slot-description strong{font-weight:400;font-size:15px}.pc-review-slot .pc-slot-location{font-size:14px}
+.pc-review-edit{align-self:flex-start}.pc-order-buttons .btn{font-size:13px;min-height:40px}.pc-review-card header .pc-text-button{padding-top:0;padding-bottom:0;min-height:32px}
+.pc-assistance legend,.pc-field-heading{font-size:19px}.pc-assistance>p{font-size:15px}.pc-check-row{font-size:15px;min-height:44px;margin-top:8px;align-items:center}
+.pc-client-page .pc-assistance input[type=checkbox]{border-radius:50%;margin-top:0}
+.pc-field-hint{font-size:15px}.pc-message{padding-top:24px;border-top:1px solid #e1e6df;gap:10px}
+.pc-next-steps-note{padding:22px}.pc-next-steps-note h3{font-size:20px;margin-top:7px}.pc-next-steps-note p{font-size:15px}
+.pc-next-steps-note .pc-test-boundary{padding-top:12px;border-top:1px solid #cbd9cc;margin-top:14px;font-size:14px}
+.pc-test-label{font-size:14px;line-height:1.6}.pc-submit-test-label{margin-bottom:-10px!important}
+.pc-client-page .pc-request-submit{font-size:16px;min-height:50px}
+.pc-contact-footer{border-top:1px solid #dce4da;padding-top:22px;font-size:14px;overflow-wrap:anywhere}.pc-contact-footer h3{font-size:18px;margin-bottom:8px}.pc-contact-footer p+p{margin-top:7px}.pc-contact-footer a{color:#51406c;text-decoration:underline;text-underline-offset:3px}
+.pc-crisis-footer{font-size:14px}
+/* Modest shared baselines, not full-card equalisation: variable approved schedules
+   and leave notices must not create a large artificial gap above action buttons. */
+@media(min-width:761px){.pc-card-header{min-height:165px}.pc-card-introduction{min-height:180px}}
+@media(min-width:1050px){.pc-card-actions{grid-template-columns:1.4fr 1fr}}
+@media(max-width:760px){.pc-option-card{padding:22px}.pc-options-grid{grid-template-columns:1fr}.pc-card-header h3{font-size:22px}.pc-preference-form{padding:22px}}
+@media(max-width:480px){.pc-client-page{font-size:15px}.pc-option-card{padding:18px;gap:20px}.pc-card-header{align-items:flex-start;gap:14px}.pc-portrait{width:112px;height:138px}.pc-card-header h3{font-size:20px}.pc-profession{font-size:14px}.pc-attributes{font-size:13px}.pc-fees{padding:14px}.pc-fee-tile{padding:11px}.pc-fee-tile .pc-out-of-pocket{font-size:25px}.pc-fee-tile .pc-full-fee{font-size:21px}.pc-estimate-label{overflow-wrap:normal}.pc-preference-form{padding:18px}.pc-review-card{padding:15px}.pc-review-slot{align-items:stretch}.pc-next-steps-note{padding:18px}}

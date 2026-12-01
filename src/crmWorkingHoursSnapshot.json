@@ -1,0 +1,126 @@
+{
+  "fetchedAt": "2026-12-01T05:53:08.155Z",
+  "source": "Zoho CRM Contacts",
+  "practitioners": [
+    {
+      "name": "Alex Barry",
+      "status": "verified",
+      "hours": "Monday -  2:30PM to 8:30PM\nTuesday - 2:30PM to 8:30PM\nFriday - 9am to 2PM — Camberwell\nWednesday - 3:30PM to 6:30PM\nThursday - 2:30PM to 8PM — Greville St\nWednesdays 12:30PM to 2:30PM — Telehealth only"
+    },
+    {
+      "name": "Rebekah Barson",
+      "status": "verified",
+      "hours": "Monday: 9am to 5PM\nSaturday: 9am to 2PM — Camberwell"
+    },
+    {
+      "name": "Brigid Blanckenberg",
+      "status": "verified",
+      "hours": "Tuesday: 2:30PM to 7:30PM — Camberwell\nMonday: 2:30PM to 7:30PM\nWednesday: 8am to 2PM — Greville St"
+    },
+    {
+      "name": "Amy Bortz",
+      "status": "verified",
+      "hours": "Monday- 8am to 2PM\nFriday - 8am to 3PM — Camberwell"
+    },
+    {
+      "name": "Ruby Bouhadana",
+      "status": "verified",
+      "hours": "Tuesday: 8am to 2PM\nWednesday: 8am to 2PM — Camberwell"
+    },
+    {
+      "name": "Dr Maddie Brygel",
+      "status": "verified",
+      "hours": "Monday: 8am to 2PM\nTuesday:  8am to 2PM\nThursday:  8am to 2PM\nFriday:  8am to 2PM — Greville St"
+    },
+    {
+      "name": "Nick Burden",
+      "status": "verified",
+      "hours": "Tuesday: 8am to 3:30PM\nWednesday: 8am to 2PM\nThursday: 8am to 2PM — Camberwell"
+    },
+    {
+      "name": "Dr Krista De Castella",
+      "status": "verified",
+      "hours": "Monday: 8:30am to 5:30PM — Camberwell\nTuesdays 9:30am–4:30pm — Telehealth only"
+    },
+    {
+      "name": "Allison Conyer",
+      "status": "verified",
+      "hours": "Thursday 12PM to 2PM — Greville St"
+    },
+    {
+      "name": "Niloo Danaei",
+      "status": "verified",
+      "hours": "Monday: 8am to 2:30PM\nTuesday: 2:30PM to 8PM\nFriday: 8am to 2:30PM — Camberwell\nTuesday: 10am to 12PM — Telehealth only"
+    },
+    {
+      "name": "Dr Christine Deftereos",
+      "status": "verified",
+      "hours": "Monday: 8am to 6PM\nTuesday: 8am to 2PM\nWednesday: 2:30PM to 8:30PM\nFriday: 2:30PM to 8:30PM\nSaturday: 8am to 6PM — Greville St"
+    },
+    {
+      "name": "Meg Edelman",
+      "status": "quarantined",
+      "hours": ""
+    },
+    {
+      "name": "Kiira Gavralas",
+      "status": "verified",
+      "hours": "Wednesdays 8am to 2PM — Camberwell\nTuesdays 8am to 1PM — Telehealth only"
+    },
+    {
+      "name": "Chiara Killey",
+      "status": "verified",
+      "hours": "Saturday: 10am to 2PM — Telehealth only"
+    },
+    {
+      "name": "Nicholas Kleeman",
+      "status": "verified",
+      "hours": "Wednesday: 8am to 2PM\nThursday: 8am to 2:30PM\nFriday: 9am to 3:30PM — Camberwell\nTuesday: 9am to 5PM — Greville St"
+    },
+    {
+      "name": "Ricki Knoetze",
+      "status": "verified",
+      "hours": "Monday: 2:30PM to 7PM, Wednesday: 10:30am to 2PM & Saturday: 9:30am to 2PM — Telehealth only"
+    },
+    {
+      "name": "Joshua Kugel",
+      "status": "verified",
+      "hours": "Tuesday: 4PM to 9PM\nWednesday: 2:30PM to 8:30PM\nThursday: 2:30PM to 8:30PM — Camberwell"
+    },
+    {
+      "name": "Belinda Pacella",
+      "status": "verified",
+      "hours": "Thursday: 8am to 2PM — Greville St"
+    },
+    {
+      "name": "Poorna Selvaraja",
+      "status": "verified",
+      "hours": "Monday: 9am to 4PM\nTuesday: 8:30am to 3:30PM\nWednesday: 2:30PM to 8PM — Greville St"
+    },
+    {
+      "name": "Dr David Spektor",
+      "status": "verified",
+      "hours": "Monday: 9am to 5PM\nThursday: 9am to 4:30PM — Greville St"
+    },
+    {
+      "name": "Peter Steele",
+      "status": "verified",
+      "hours": "Tuesday: 8am to 3PM\nWednesday: 8am to 3PM — Greville St"
+    },
+    {
+      "name": "Clare Tuttleby",
+      "status": "verified",
+      "hours": "Monday:2:30PM to 7:30PM\nTuesday: 2:30PM to 7:30PM — Greville St\nMondays & Tuesdays 11am to 12PM — Telehealth only"
+    },
+    {
+      "name": "Elizabeth White",
+      "status": "verified",
+      "hours": "Thursday: 2:30PM to 6:30PM — Camberwell\nMonday 4:30PM to 8:30PM\nWednesday: 8am to 2PM\nThursday: 8am to 1PM — Greville St"
+    },
+    {
+      "name": "Karen Pereira York",
+      "status": "verified",
+      "hours": "Monday: 8am to 2PM\nTuesday: 2:30PM to 8PM\nWednesday: 1PM to 6:30PM\nThursday: 8:30am to 2PM — Greville St"
+    }
+  ]
+}

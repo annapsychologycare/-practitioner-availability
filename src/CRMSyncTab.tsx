@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { PRACTITIONERS_DATA as practitioners } from "./practitionersData";
 
 const FIELD_SOURCES = [
+  { field: "Usual consulting days/hours", appKey: "crmWorkingHoursSnapshot", crmField: "Availability / Working_Days_and_Hours_185A_Greville_St / Working_Days_and_Hours_Telehealth", source: "crm", note: "Client view uses an identity-guarded CRM hours snapshot; blank/quarantined clears, never falls back to app hours. Refresh using scripts/import_crm_working_hours.ts. These are not appointment openings." },
   { field: "Internal Notes (staff only)", appKey: "alert", crmField: "Intake_Alert_Notes_Internal", source: "crm", note: "✅ CRM only — never included in client emails; blank clears note" },
   { field: "Client-Facing Notes", appKey: "client_note", crmField: "Intake_Alert_Notes", source: "crm", note: "✅ CRM only — included in client email; blank clears note" },
   { field: "Upcoming leave — client notice", appKey: "upcoming_leave_client_notice", crmField: "Upcoming_leave_client_notice", source: "crm", note: "CRM only; blank clears. Separate staff/email section. No internal leave reasons or status." },

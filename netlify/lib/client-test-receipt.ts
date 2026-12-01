@@ -1,3 +1,4 @@
+import {appointmentModality} from '../../src/utils/clientServicePolicy';
 import {externalTestFixture} from './client-external-test-fixture';
 import type {PreferenceState} from '../../src/utils/clientPreferenceState';
 
@@ -40,7 +41,7 @@ export function receiptText(state:PreferenceState,requestId:string,submittedAt:s
   const p=externalTestFixture.profiles.find(p=>p.key===key)!;
   lines.push('',`${state.ranked?`${index+1}. `:'• '}${p.name}`);
   const slots=p.locations.flatMap(l=>l.lines).filter(l=>state.slots[key]?.includes(l.id));
-  for(const slot of slots)lines.push(`Appointment preference: ${slot.day}, ${slot.time}; ${slot.frequency}; from ${slot.commencementLabel}; ${slot.location}`);
+  for(const slot of slots)lines.push(`Appointment preference: ${slot.day}, ${slot.time}; ${slot.frequency}; from ${slot.commencementLabel}; ${slot.location}; ${appointmentModality(p.name,slot)}`);
   if(!slots.length)lines.push('No appointment time chosen.');
   if(state.differentTime[key]){lines.push('Different days/times requested — fictional waitlist preferences only.');const w=state.waitlist[key];if(w?.days)lines.push(`Preferred days: ${w.days}`);if(w?.times)lines.push(`Preferred times: ${w.times}`);}
  });

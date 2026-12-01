@@ -1,3 +1,5 @@
+import {crmWorkingHours,crmWorkingHoursStatus} from './crmWorkingHours';
+import {appointmentModality} from './clientServicePolicy';
 import {parseAvailability, type PractitionerEmailData} from './emailBuilder';
 import {activeUpcomingLeave} from './upcomingLeave';
 import {applyCachedHorizon} from './availabilityHorizon';
@@ -16,12 +18,12 @@ export function clientPreviewProfiles(input: PractitionerEmailData[], includeMon
   const arrangement = feeArrangements && Object.prototype.hasOwnProperty.call(feeArrangements,p.name) ? feeArrangements[p.name] : undefined;
   const appliedFees = applyApprovedFeeArrangement(p.fees,p.medicare_rebate,arrangement);
   const feeSummary = appliedFees.summary;
-  if (feeSummary.rates.some(rate=>rate.label !== 'Standard fee')) dataWarnings.push('Slot fees unconfirmed: business/after-hours cutoffs and weekend fee policy are not supplied.');
+
   const locations = (p.availabilityLocations||[]).map((loc,li)=>{
    const parsed=parseAvailability(loc.availability,includeMonthly);
    const lines=(['weekly','fortnightly','monthly'] as const).flatMap(frequency=>parsed[frequency].map((text,si)=>
     structuredSlot(text,frequency,`${index}-${li}-${frequency}-${si}`,loc.location,feeSummary,AVAILABILITY_IMPORT_WINDOW)
-   )).sort(comparePreviewSlots);
+   )).map(line=>({...line,modality:appointmentModality(p.name,line)})).sort(comparePreviewSlots);
    return {name:loc.location,note:p.location_notes?.[loc.location]||'',lines};
   });
   const sourceLocations = source ? approvedList(source.locations.map(loc=>loc.location)) : [];
@@ -30,7 +32,7 @@ export function clientPreviewProfiles(input: PractitionerEmailData[], includeMon
   const explicitTelehealth = sourceTelehealth === true || /^(yes|true)$/i.test(String(sourceTelehealth));
   const explicitNoTelehealth = sourceTelehealth === false || /^(no|false)$/i.test(String(sourceTelehealth));
   const hasOnlineLocation = sourceLocations.some(online), hasPhysicalLocation = sourceLocations.some(l=>!online(l));
-  const telehealth = hasOnlineLocation || explicitTelehealth ? true : explicitNoTelehealth ? false : null;
+  const telehealth = true; // Anna-confirmed general service policy; dated individual restrictions remain on options.
   // A closed, exclusively online source location list is source evidence of telehealth-only service;
   // no 'in-person only' claim is inferred merely from absence of a telehealth location.
   const telehealthOnly = sourceLocations.length > 0 && hasOnlineLocation && !hasPhysicalLocation ? true
@@ -40,9 +42,10 @@ export function clientPreviewProfiles(input: PractitionerEmailData[], includeMon
   if (clientAgeRange) displayAttributes.push(`Clients ${clientAgeRange}`);
   if (telehealthOnly) displayAttributes.push('Telehealth only');
   else if (telehealth) displayAttributes.push('Telehealth');
-  if (explicitNoTelehealth && hasPhysicalLocation) displayAttributes.push('In-person only');
-  const hours = p.working_hours || '';
-  if (/\bSaturdays?\b/i.test(source?.working_hours || '') || locations.some(l=>l.lines.some(s=>s.dayIndex===5))) displayAttributes.push('Saturday');
+  if(explicitNoTelehealth)dataWarnings.push('CRM telehealth flag conflicts with Anna-confirmed general policy; individual restrictions remain in force.');
+  const hours = crmWorkingHours(p.name);
+  if(crmWorkingHoursStatus(p.name)!=='verified')dataWarnings.push('CRM usual hours unavailable or identity quarantined; stale app hours deliberately omitted.');
+  if (/\bSaturdays?\b/i.test(hours) || locations.some(l=>l.lines.some(s=>s.dayIndex===5))) displayAttributes.push('Saturday');
   if (!hours.trim()) dataWarnings.push('Working hours not supplied; availability must not be inferred from working hours.');
   if (p.name === 'Amy Bortz' && /Monday Mornings/i.test(hours) && locations.some(l=>l.lines.some(s=>s.dayIndex===0 && s.timeMinutes===780)))
    dataWarnings.push('Source conflict: Monday 1pm appointment is listed, but working hours say Monday mornings. Confirm with the practice.');
