@@ -8,6 +8,7 @@ import { buildEmailHtml } from "../utils/emailBuilder";
 import {useNoticeClock} from '../utils/useNoticeClock';
 import {suppressKristaIntake} from '../utils/practitionerIntakePause';
 
+import {CLIENT_PERSONAL_NOTE_LIMIT,INTAKE_CONTACT_NAME_LIMIT} from '../utils/clientPersonalNote';
 import {ClientPagePreview} from './ClientPagePreview';
 import {buildClientInvitationEmail} from '../utils/clientInvitationEmail';
 
@@ -36,9 +37,12 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
  const [feeArrangements,setFeeArrangements]=useState<Record<string,{businessHours?:number;afterHours?:number;standard?:number;approved:boolean}>>({});
   const [clientEmail, setClientEmail] = useState("");
   const [ccEmails, setCcEmails] = useState("anna@psychologycare.com.au");
-  const [senderName, setSenderName] = useState(config.senders[0] || "Anna Donaldson");
+  const [senderName, setSenderName] = useState(config.senders[0] || "");
   const [openingParagraph, setOpeningParagraph] = useState(config.intro_text);
   const [note, setNote] = useState("");
+  const [clientPersonalMessage,setClientPersonalMessage] = useState("");
+  const [intakeContactOverride,setIntakeContactOverride] = useState<string|null>(null);
+  const intakeContactDisplayName=intakeContactOverride ?? senderName;
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
   const [diaryVerified, setDiaryVerified] = useState(false);
@@ -180,7 +184,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
         </div>}
 
         {step === "client-preview" ? (
-          <ClientPagePreview practitioners={practitionerData} includeMonthly={includeMonthly} age60Plus={clientAge60Plus} now={new Date(noticeNow)} clientName={clientName} recommendationNotes={recommendationNotes} feeArrangements={feeArrangements} onBack={()=>setStep('form')}/>
+          <ClientPagePreview practitioners={practitionerData} includeMonthly={includeMonthly} age60Plus={clientAge60Plus} now={new Date(noticeNow)} clientName={clientName} clientPersonalMessage={clientPersonalMessage} intakeContactDisplayName={intakeContactDisplayName} recommendationNotes={recommendationNotes} feeArrangements={feeArrangements} onBack={()=>setStep('form')}/>
         ) : step === "form" ? (
           <>
             {/* Selected practitioners summary */}
@@ -278,13 +282,23 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
                 />
               </div>
 
+              <fieldset className="space-y-2 rounded-xl border p-3">
+                <legend className="font-semibold text-sm">A personal message from intake · optional client-visible panel</legend>
+                <p id="pc-note-guidance" className="text-xs leading-relaxed">This message and contact name appear on the client page beneath the introduction. Enter a short, warm message manually. Do not include diagnoses, sensitive clinical or intake details, or unverified availability. Nothing is imported automatically. Leave the message blank to hide the entire panel. Test session only: not saved, emailed or added to the fixed Anna Test link.</p>
+                <label htmlFor="pc-intake-contact" className="block text-sm">Intake contact display name · client-visible</label>
+                <input id="pc-intake-contact" className="input input-bordered w-full" maxLength={INTAKE_CONTACT_NAME_LIMIT} autoComplete="off" value={intakeContactDisplayName} onChange={e=>setIntakeContactOverride(e.target.value.slice(0,INTAKE_CONTACT_NAME_LIMIT))} aria-describedby="pc-note-guidance pc-contact-guidance"/>
+                <p id="pc-contact-guidance" className="text-xs">The panel uses the first given name, skipping common titles. Leave blank for “your intake team”. Initially follows Sending As until edited here.</p>
+                <label htmlFor="pc-client-personal-message" className="block text-sm">Personal message · client page only</label>
+                <textarea id="pc-client-personal-message" className="textarea textarea-bordered w-full text-sm" rows={4} maxLength={CLIENT_PERSONAL_NOTE_LIMIT} autoComplete="off" value={clientPersonalMessage} onChange={e=>setClientPersonalMessage(e.target.value.slice(0,CLIENT_PERSONAL_NOTE_LIMIT))} aria-describedby="pc-note-guidance pc-note-count"/>
+                <p id="pc-note-count" className="text-xs">{clientPersonalMessage.length}/{CLIENT_PERSONAL_NOTE_LIMIT} characters · plain text; paragraphs retained.</p>
+              </fieldset>
               {/* Client-appropriate recommendation notes are local to this preview, never inferred. */}
               <fieldset className="space-y-3"><legend className="font-semibold text-sm">Why these practitioners? · optional client-facing notes</legend><p className="text-xs leading-relaxed">Only include information appropriate for this client. Avoid diagnoses, sensitive intake details or guarantees of suitability. Notes stay in this test session only.</p>{selected.map(p=><label className="block text-sm" key={p.name}>Why we've included {p.name}<textarea className="textarea textarea-bordered w-full mt-1" rows={2} maxLength={600} value={recommendationNotes[p.name]||''} onChange={e=>setRecommendationNotes(previous=>({...previous,[p.name]:e.target.value}))} placeholder="Optional personalised explanation for this client"/></label>)}</fieldset>
               <details className="text-sm"><summary className="font-semibold cursor-pointer">Approved individual fee arrangements · optional test preview</summary><p className="text-xs my-2">Only enter arrangements already approved for this client. Leave unchanged categories empty. This does not update practitioner fees, CRM or Zanda, and is not copied into the original email. Preview only; verify source documentation before any future live use.</p>{selected.map(p=><fieldset key={p.name} className="border rounded-xl p-3 my-3 space-y-2"><legend>{p.name}</legend>{([['standard','Standard fee'],['businessHours','Business-hours fee'],['afterHours','After-hours fee']] as const).map(([key,label])=><label key={key} className="block text-xs">{label} · AUD<input className="input input-bordered input-sm w-full" type="number" min="0.01" step="0.01" value={feeArrangements[p.name]?.[key]??''} onChange={e=>{const value=e.target.value;setFeeArrangements(previous=>({...previous,[p.name]:{...previous[p.name],approved:false,[key]:value===''?undefined:Number(value)}}));}}/></label>)}<label className="flex gap-2 text-xs"><input type="checkbox" checked={!!feeArrangements[p.name]?.approved} onChange={e=>setFeeArrangements(previous=>({...previous,[p.name]:{...previous[p.name],approved:e.target.checked}}))}/>I have verified these individual fees are approved for this client.</label></fieldset>)}</details>
               {/* Personal Note */}
               <div>
                 <label className="label label-text font-semibold pb-1">
-                  Personal Note{" "}
+                  Email-only Personal Note{" "}
                   <span className="text-base-content/40 font-normal">(optional)</span>
                 </label>
                 <textarea

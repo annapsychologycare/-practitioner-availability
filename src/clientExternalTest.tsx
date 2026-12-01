@@ -2,6 +2,7 @@ import React,{useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {ClientMatchingExperience} from './components/ClientMatchingExperience';
 import type {ClientPreviewProfile} from './utils/clientPagePreview';
+import {createTestReceiptSender} from './utils/clientTestReceipt';
 import './index.css';
 import './clientExternalTest.css';
 
@@ -11,6 +12,7 @@ type TestData={mode:'external-test';clientName:'Anna Test';profiles:ClientPrevie
 // the intended recipient's email. No token or form text goes to browser storage.
 const suppliedToken=new URLSearchParams(location.hash.slice(1)).get('access')||'';
 history.replaceState(null,'',location.pathname);
+const sendTestReceipt=createTestReceiptSender(suppliedToken);
 // Email apps may reuse an already-open tab. A new fragment must be validated
 // afresh, rather than retaining a previous test case or its in-memory choices.
 addEventListener('hashchange',()=>{if(location.hash)location.reload();});
@@ -25,8 +27,8 @@ function ExternalTest(){
   return ()=>controller.abort();
  },[]);
  useEffect(()=>{if(!data)return;const remaining=Date.parse(data.expiresAt)-Date.now();if(remaining<=0){setData(null);setFailed(true);return;}const timer=setTimeout(()=>{setData(null);setFailed(true);},Math.min(remaining,2147483647));return()=>clearTimeout(timer);},[data]);
- if(failed)return <main className="pc-test-status"><img src="/brand/psychologycare-logo.svg" alt="PsychologyCare"/><h1>This test link is unavailable</h1><p>Please reopen the complete private link in your test email. It may have expired or been withdrawn.</p><p>Refreshing a test page does not restore selections. No preferences have been sent or booked.</p></main>;
- if(!data)return <main className="pc-test-status" role="status"><h1>Opening your test practitioner options…</h1><p>No preferences are sent or appointments booked in this test.</p></main>;
- return <main className="pc-external-shell"><ClientMatchingExperience profiles={data.profiles} age60Plus={false} clientName={data.clientName} externalTest snapshotLabel={data.snapshotLabel} expiresLabel={data.expiresLabel}/></main>;
+ if(failed)return <main className="pc-test-status"><img src="/brand/psychologycare-logo.svg" alt="PsychologyCare"/><h1>This test link is unavailable</h1><p>Please reopen the complete private link in your test email. It may have expired or been withdrawn.</p><p>Refreshing a test page does not restore selections. This page cannot confirm earlier test email delivery. No bookings or waitlist entries are created by this test.</p></main>;
+ if(!data)return <main className="pc-test-status" role="status"><h1>Opening your test practitioner options…</h1><p>Only fictional choices can be sent to Anna after you choose Send. No appointments are booked.</p></main>;
+ return <main className="pc-external-shell"><ClientMatchingExperience profiles={data.profiles} age60Plus={false} clientName={data.clientName} externalTest snapshotLabel={data.snapshotLabel} expiresLabel={data.expiresLabel} onTestReceipt={sendTestReceipt}/></main>;
 }
 createRoot(document.getElementById('root')!).render(<ExternalTest/>);
