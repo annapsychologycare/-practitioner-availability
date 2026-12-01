@@ -11602,7 +11602,8 @@
       "weekly_availability": [],
       "fortnightly_availability": [],
       "last_updated": "2026-12-01",
-      "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5aUjwvdGV4dD48L3N2Zz4="
+      "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5aUjwvdGV4dD48L3N2Zz4=",
+      "availability_unverified": true
     },
     {
       "id": 29,
@@ -11746,7 +11747,8 @@
       "weekly_availability": [],
       "fortnightly_availability": [],
       "last_updated": "2026-12-01",
-      "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5BQTwvdGV4dD48L3N2Zz4="
+      "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5BQTwvdGV4dD48L3N2Zz4=",
+      "availability_unverified": true
     }
   ];
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-11-27", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-11-28T00:00:00", "to": "2027-02-19T23:59:59" };
@@ -12311,7 +12313,7 @@
     }
     return `\u2022 ${slot}`;
   }
-  function buildAvailabilitySection(locations, config, locationNotes, includeMonthly = false) {
+  function buildAvailabilitySection(locations, config, locationNotes, includeMonthly = false, availabilityUnverified = false) {
     const c = config.colors;
     const activeLocs = locations.filter((l) => {
       const { weekly, fortnightly, monthly } = parseAvailability(l.availability || "", includeMonthly);
@@ -12321,7 +12323,7 @@
       return `
       <div style="padding:16px 24px;">
         <div style="font-size:11px;font-weight:700;color:${c.availability_heading};text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px;">Availability</div>
-        <div style="font-size:13px;color:#8D5273;font-style:italic;line-height:1.7;background:#fdf8fb;border-radius:6px;padding:10px 14px;">${config.no_availability_message}</div>
+        <div style="font-size:13px;color:#8D5273;font-style:italic;line-height:1.7;background:#fdf8fb;border-radius:6px;padding:10px 14px;">${availabilityUnverified ? "No appointment openings have been verified for this profile yet. Please contact our intake team to confirm availability." : config.no_availability_message}</div>
       </div>`;
     }
     let html = "";
@@ -12368,7 +12370,7 @@
   function buildPractitionerCard(original, config, includeMonthly = false, now = /* @__PURE__ */ new Date()) {
     const p = applyCachedHorizon(suppressKristaIntake(original), AVAILABILITY_IMPORT_WINDOW, now);
     const c = config.colors;
-    const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly);
+    const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
     const feesInline = formatFeesInline(p.fees || "");
     const medicareInline = formatMedicareInline(p.medicare_rebate || "");
     const photoSrc = p.photo_b64 || p.photo_url || null;
@@ -12569,6 +12571,7 @@
           fees: p.fees,
           medicare_rebate: p.medicare_rebate,
           availabilityLocations: locs,
+          availability_unverified: p.availability_unverified,
           link_to_bio: p.link_to_bio,
           after_hours: hasAfterHoursAvailability(
             locs.map((l) => ({ availability: l.availability }))

@@ -4278,7 +4278,8 @@ export const PRACTITIONERS_DATA = [
     "weekly_availability": [],
     "fortnightly_availability": [],
     "last_updated": "2026-12-01",
-    "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5aUjwvdGV4dD48L3N2Zz4="
+    "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5aUjwvdGV4dD48L3N2Zz4=",
+    "availability_unverified": true
   },
   {
     "id": 29,
@@ -4422,7 +4423,8 @@ export const PRACTITIONERS_DATA = [
     "weekly_availability": [],
     "fortnightly_availability": [],
     "last_updated": "2026-12-01",
-    "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5BQTwvdGV4dD48L3N2Zz4="
+    "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5BQTwvdGV4dD48L3N2Zz4=",
+    "availability_unverified": true
   }
 ];
 export const AVAILABILITY_IMPORT_WINDOW = {"today":"2026-11-27","days":84,"weeks":12,"label":"12-week","from":"2026-11-28T00:00:00","to":"2027-02-19T23:59:59"};

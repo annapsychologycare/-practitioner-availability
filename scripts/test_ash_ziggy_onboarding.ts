@@ -17,4 +17,5 @@ const ts=await readFile(`${root}/apps/practitioner-availability/practitionersDat
 check(()=>assert.equal(data.filter((p:any)=>p.upcoming_leave_client_notice).length,before.filter((p:any)=>p.upcoming_leave_client_notice).length));check(()=>assert(!data.some((p:any)=>/Therese/i.test(p.name))));
 const added=data.filter((p:any)=>cs.some((c:any)=>c.Full_Name===p.name));const html=buildEmailHtml('','','',added.map((p:any)=>({...p,availabilityLocations:p.locations,link_to_bio:''})));
 for(const p of added){check(()=>assert(html.includes(p.name)));if(p.alert)check(()=>assert(!html.includes(p.alert)));check(()=>assert(!html.includes('Alongside his clinical wo')));}
+check(()=>assert(!html.includes('Currently fully booked')));check(()=>assert(html.includes('No appointment openings have been verified')));
 await writeFile(`${dir}/unsent-email-preview.html`,html);await writeFile(`${dir}/tests.json`,JSON.stringify({checks,passed:true,existingProfiles:before.length,newProfiles:added.map((p:any)=>p.name),newOpenings:0,noStaffNoteLeak:true,noticesUnchanged:true},null,2));console.log({checks,passed:true});

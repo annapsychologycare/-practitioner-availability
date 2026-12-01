@@ -14,6 +14,7 @@ export interface PractitionerEmailData extends UpcomingLeaveFields {
   link_to_bio: string;
   short_bio?: string;
   working_hours?: string;
+  availability_unverified?: boolean;
   client_note?: string;
   location_notes?: Record<string, string>;
   photo_url?: string;
@@ -65,7 +66,8 @@ function buildAvailabilitySection(
   locations: Array<{ location: string; availability: string | string[] }>,
   config: EmailTemplateConfig,
   locationNotes?: Record<string, string>,
-  includeMonthly = false
+  includeMonthly = false,
+  availabilityUnverified = false
 ): string {
   const c = config.colors;
   const activeLocs = locations.filter((l) => {
@@ -76,7 +78,7 @@ function buildAvailabilitySection(
     return `
       <div style="padding:16px 24px;">
         <div style="font-size:11px;font-weight:700;color:${c.availability_heading};text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px;">Availability</div>
-        <div style="font-size:13px;color:#8D5273;font-style:italic;line-height:1.7;background:#fdf8fb;border-radius:6px;padding:10px 14px;">${config.no_availability_message}</div>
+        <div style="font-size:13px;color:#8D5273;font-style:italic;line-height:1.7;background:#fdf8fb;border-radius:6px;padding:10px 14px;">${availabilityUnverified ? 'No appointment openings have been verified for this profile yet. Please contact our intake team to confirm availability.' : config.no_availability_message}</div>
       </div>`;
   }
   let html = "";
@@ -134,7 +136,7 @@ function formatMedicareInline(rebate: string): string {
 function buildPractitionerCard(original: PractitionerEmailData, config: EmailTemplateConfig, includeMonthly = false, now = new Date()): string {
   const p=applyCachedHorizon(suppressKristaIntake(original),AVAILABILITY_IMPORT_WINDOW,now);
   const c = config.colors;
-  const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly);
+  const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
   const feesInline = formatFeesInline(p.fees || "");
   const medicareInline = formatMedicareInline(p.medicare_rebate || "");
 

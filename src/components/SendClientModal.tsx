@@ -72,6 +72,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
           fees: p.fees,
           medicare_rebate: p.medicare_rebate,
           availabilityLocations: locs,
+          availability_unverified: (p as any).availability_unverified,
           link_to_bio: p.link_to_bio,
           after_hours: hasAfterHoursAvailability(
             locs.map((l: any) => ({ availability: l.availability }))

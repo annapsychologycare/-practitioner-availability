@@ -4277,7 +4277,8 @@
     "availability": [],
     "weekly_availability": [],
     "fortnightly_availability": [],
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-01",
+    "availability_unverified": true
   },
   {
     "id": 29,
@@ -4420,6 +4421,7 @@
     "availability": [],
     "weekly_availability": [],
     "fortnightly_availability": [],
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-01",
+    "availability_unverified": true
   }
 ]
