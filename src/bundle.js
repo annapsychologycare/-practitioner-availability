@@ -25,8 +25,330 @@
     mod
   ));
 
-  // ../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react.production.min.js
   var require_react_production_min = __commonJS({
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react.production.min.js"(exports) {
+      "use strict";
+      var l = Symbol.for("react.element");
+      var n = Symbol.for("react.portal");
+      var p = Symbol.for("react.fragment");
+      var q = Symbol.for("react.strict_mode");
+      var r = Symbol.for("react.profiler");
+      var t = Symbol.for("react.provider");
+      var u = Symbol.for("react.context");
+      var v = Symbol.for("react.forward_ref");
+      var w = Symbol.for("react.suspense");
+      var x = Symbol.for("react.memo");
+      var y = Symbol.for("react.lazy");
+      var z = Symbol.iterator;
+      function A(a) {
+        if (null === a || "object" !== typeof a) return null;
+        a = z && a[z] || a["@@iterator"];
+        return "function" === typeof a ? a : null;
+      }
+      var B = { isMounted: function() {
+        return false;
+      }, enqueueForceUpdate: function() {
+      }, enqueueReplaceState: function() {
+      }, enqueueSetState: function() {
+      } };
+      var C = Object.assign;
+      var D = {};
+      function E(a, b, e) {
+        this.props = a;
+        this.context = b;
+        this.refs = D;
+        this.updater = e || B;
+      }
+      E.prototype.isReactComponent = {};
+      E.prototype.setState = function(a, b) {
+        if ("object" !== typeof a && "function" !== typeof a && null != a) throw Error("setState(...): takes an object of state variables to update or a function which returns an object of state variables.");
+        this.updater.enqueueSetState(this, a, b, "setState");
+      };
+      E.prototype.forceUpdate = function(a) {
+        this.updater.enqueueForceUpdate(this, a, "forceUpdate");
+      };
+      function F() {
+      }
+      F.prototype = E.prototype;
+      function G(a, b, e) {
+        this.props = a;
+        this.context = b;
+        this.refs = D;
+        this.updater = e || B;
+      }
+      var H = G.prototype = new F();
+      H.constructor = G;
+      C(H, E.prototype);
+      H.isPureReactComponent = true;
+      var I = Array.isArray;
+      var J = Object.prototype.hasOwnProperty;
+      var K = { current: null };
+      var L = { key: true, ref: true, __self: true, __source: true };
+      function M(a, b, e) {
+        var d, c = {}, k = null, h = null;
+        if (null != b) for (d in void 0 !== b.ref && (h = b.ref), void 0 !== b.key && (k = "" + b.key), b) J.call(b, d) && !L.hasOwnProperty(d) && (c[d] = b[d]);
+        var g = arguments.length - 2;
+        if (1 === g) c.children = e;
+        else if (1 < g) {
+          for (var f = Array(g), m = 0; m < g; m++) f[m] = arguments[m + 2];
+          c.children = f;
+        }
+        if (a && a.defaultProps) for (d in g = a.defaultProps, g) void 0 === c[d] && (c[d] = g[d]);
+        return { $$typeof: l, type: a, key: k, ref: h, props: c, _owner: K.current };
+      }
+      function N(a, b) {
+        return { $$typeof: l, type: a.type, key: b, ref: a.ref, props: a.props, _owner: a._owner };
+      }
+      function O(a) {
+        return "object" === typeof a && null !== a && a.$$typeof === l;
+      }
+      function escape(a) {
+        var b = { "=": "=0", ":": "=2" };
+        return "$" + a.replace(/[=:]/g, function(a2) {
+          return b[a2];
+        });
+      }
+      var P = /\/+/g;
+      function Q(a, b) {
+        return "object" === typeof a && null !== a && null != a.key ? escape("" + a.key) : b.toString(36);
+      }
+      function R(a, b, e, d, c) {
+        var k = typeof a;
+        if ("undefined" === k || "boolean" === k) a = null;
+        var h = false;
+        if (null === a) h = true;
+        else switch (k) {
+          case "string":
+          case "number":
+            h = true;
+            break;
+          case "object":
+            switch (a.$$typeof) {
+              case l:
+              case n:
+                h = true;
+            }
+        }
+        if (h) return h = a, c = c(h), a = "" === d ? "." + Q(h, 0) : d, I(c) ? (e = "", null != a && (e = a.replace(P, "$&/") + "/"), R(c, b, e, "", function(a2) {
+          return a2;
+        })) : null != c && (O(c) && (c = N(c, e + (!c.key || h && h.key === c.key ? "" : ("" + c.key).replace(P, "$&/") + "/") + a)), b.push(c)), 1;
+        h = 0;
+        d = "" === d ? "." : d + ":";
+        if (I(a)) for (var g = 0; g < a.length; g++) {
+          k = a[g];
+          var f = d + Q(k, g);
+          h += R(k, b, e, f, c);
+        }
+        else if (f = A(a), "function" === typeof f) for (a = f.call(a), g = 0; !(k = a.next()).done; ) k = k.value, f = d + Q(k, g++), h += R(k, b, e, f, c);
+        else if ("object" === k) throw b = String(a), Error("Objects are not valid as a React child (found: " + ("[object Object]" === b ? "object with keys {" + Object.keys(a).join(", ") + "}" : b) + "). If you meant to render a collection of children, use an array instead.");
+        return h;
+      }
+      function S(a, b, e) {
+        if (null == a) return a;
+        var d = [], c = 0;
+        R(a, d, "", "", function(a2) {
+          return b.call(e, a2, c++);
+        });
+        return d;
+      }
+      function T(a) {
+        if (-1 === a._status) {
+          var b = a._result;
+          b = b();
+          b.then(function(b2) {
+            if (0 === a._status || -1 === a._status) a._status = 1, a._result = b2;
+          }, function(b2) {
+            if (0 === a._status || -1 === a._status) a._status = 2, a._result = b2;
+          });
+          -1 === a._status && (a._status = 0, a._result = b);
+        }
+        if (1 === a._status) return a._result.default;
+        throw a._result;
+      }
+      var U = { current: null };
+      var V = { transition: null };
+      var W = { ReactCurrentDispatcher: U, ReactCurrentBatchConfig: V, ReactCurrentOwner: K };
+      function X2() {
+        throw Error("act(...) is not supported in production builds of React.");
+      }
+      exports.Children = { map: S, forEach: function(a, b, e) {
+        S(a, function() {
+          b.apply(this, arguments);
+        }, e);
+      }, count: function(a) {
+        var b = 0;
+        S(a, function() {
+          b++;
+        });
+        return b;
+      }, toArray: function(a) {
+        return S(a, function(a2) {
+          return a2;
+        }) || [];
+      }, only: function(a) {
+        if (!O(a)) throw Error("React.Children.only expected to receive a single React element child.");
+        return a;
+      } };
+      exports.Component = E;
+      exports.Fragment = p;
+      exports.Profiler = r;
+      exports.PureComponent = G;
+      exports.StrictMode = q;
+      exports.Suspense = w;
+      exports.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED = W;
+      exports.act = X2;
+      exports.cloneElement = function(a, b, e) {
+        if (null === a || void 0 === a) throw Error("React.cloneElement(...): The argument must be a React element, but you passed " + a + ".");
+        var d = C({}, a.props), c = a.key, k = a.ref, h = a._owner;
+        if (null != b) {
+          void 0 !== b.ref && (k = b.ref, h = K.current);
+          void 0 !== b.key && (c = "" + b.key);
+          if (a.type && a.type.defaultProps) var g = a.type.defaultProps;
+          for (f in b) J.call(b, f) && !L.hasOwnProperty(f) && (d[f] = void 0 === b[f] && void 0 !== g ? g[f] : b[f]);
+        }
+        var f = arguments.length - 2;
+        if (1 === f) d.children = e;
+        else if (1 < f) {
+          g = Array(f);
+          for (var m = 0; m < f; m++) g[m] = arguments[m + 2];
+          d.children = g;
+        }
+        return { $$typeof: l, type: a.type, key: c, ref: k, props: d, _owner: h };
+      };
+      exports.createContext = function(a) {
+        a = { $$typeof: u, _currentValue: a, _currentValue2: a, _threadCount: 0, Provider: null, Consumer: null, _defaultValue: null, _globalName: null };
+        a.Provider = { $$typeof: t, _context: a };
+        return a.Consumer = a;
+      };
+      exports.createElement = M;
+      exports.createFactory = function(a) {
+        var b = M.bind(null, a);
+        b.type = a;
+        return b;
+      };
+      exports.createRef = function() {
+        return { current: null };
+      };
+      exports.forwardRef = function(a) {
+        return { $$typeof: v, render: a };
+      };
+      exports.isValidElement = O;
+      exports.lazy = function(a) {
+        return { $$typeof: y, _payload: { _status: -1, _result: a }, _init: T };
+      };
+      exports.memo = function(a, b) {
+        return { $$typeof: x, type: a, compare: void 0 === b ? null : b };
+      };
+      exports.startTransition = function(a) {
+        var b = V.transition;
+        V.transition = {};
+        try {
+          a();
+        } finally {
+          V.transition = b;
+        }
+      };
+      exports.unstable_act = X2;
+      exports.useCallback = function(a, b) {
+        return U.current.useCallback(a, b);
+      };
+      exports.useContext = function(a) {
+        return U.current.useContext(a);
+      };
+      exports.useDebugValue = function() {
+      };
+      exports.useDeferredValue = function(a) {
+        return U.current.useDeferredValue(a);
+      };
+      exports.useEffect = function(a, b) {
+        return U.current.useEffect(a, b);
+      };
+      exports.useId = function() {
+        return U.current.useId();
+      };
+      exports.useImperativeHandle = function(a, b, e) {
+        return U.current.useImperativeHandle(a, b, e);
+      };
+      exports.useInsertionEffect = function(a, b) {
+        return U.current.useInsertionEffect(a, b);
+      };
+      exports.useLayoutEffect = function(a, b) {
+        return U.current.useLayoutEffect(a, b);
+      };
+      exports.useMemo = function(a, b) {
+        return U.current.useMemo(a, b);
+      };
+      exports.useReducer = function(a, b, e) {
+        return U.current.useReducer(a, b, e);
+      };
+      exports.useRef = function(a) {
+        return U.current.useRef(a);
+      };
+      exports.useState = function(a) {
+        return U.current.useState(a);
+      };
+      exports.useSyncExternalStore = function(a, b, e) {
+        return U.current.useSyncExternalStore(a, b, e);
+      };
+      exports.useTransition = function() {
+        return U.current.useTransition();
+      };
+      exports.version = "18.3.1";
+    }
+  });
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/index.js
+  var require_react = __commonJS({
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/index.js"(exports, module) {
+      "use strict";
+      if (true) {
+        module.exports = require_react_production_min();
+      } else {
+        module.exports = null;
+      }
+    }
+  });
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js
+  var require_react_jsx_runtime_production_min = __commonJS({
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
+      "use strict";
+      var f = require_react();
+      var k = Symbol.for("react.element");
+      var l = Symbol.for("react.fragment");
+      var m = Object.prototype.hasOwnProperty;
+      var n = f.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner;
+      var p = { key: true, ref: true, __self: true, __source: true };
+      function q(c, a, g) {
+        var b, d = {}, e = null, h = null;
+        void 0 !== g && (e = "" + g);
+        void 0 !== a.key && (e = "" + a.key);
+        void 0 !== a.ref && (h = a.ref);
+        for (b in a) m.call(a, b) && !p.hasOwnProperty(b) && (d[b] = a[b]);
+        if (c && c.defaultProps) for (b in a = c.defaultProps, a) void 0 === d[b] && (d[b] = a[b]);
+        return { $$typeof: k, type: c, key: e, ref: h, props: d, _owner: n.current };
+      }
+      exports.Fragment = l;
+      exports.jsx = q;
+      exports.jsxs = q;
+    }
+  });
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/jsx-runtime.js
+  var require_jsx_runtime = __commonJS({
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/jsx-runtime.js"(exports, module) {
+      "use strict";
+      if (true) {
+        module.exports = require_react_jsx_runtime_production_min();
+      } else {
+        module.exports = null;
+      }
+    }
+  });
+
+  // ../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
+  var require_react_production_min2 = __commonJS({
     "../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js"(exports) {
       "use strict";
       var l = Symbol.for("react.element");
@@ -299,57 +621,20 @@
   });
 
   // ../../tmp/prac-vite-build/node_modules/react/index.js
-  var require_react = __commonJS({
+  var require_react2 = __commonJS({
     "../../tmp/prac-vite-build/node_modules/react/index.js"(exports, module) {
       "use strict";
       if (true) {
-        module.exports = require_react_production_min();
+        module.exports = require_react_production_min2();
       } else {
         module.exports = null;
       }
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js
-  var require_react_jsx_runtime_production_min = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
-      "use strict";
-      var f = require_react();
-      var k = Symbol.for("react.element");
-      var l = Symbol.for("react.fragment");
-      var m = Object.prototype.hasOwnProperty;
-      var n = f.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner;
-      var p = { key: true, ref: true, __self: true, __source: true };
-      function q(c, a, g) {
-        var b, d = {}, e = null, h = null;
-        void 0 !== g && (e = "" + g);
-        void 0 !== a.key && (e = "" + a.key);
-        void 0 !== a.ref && (h = a.ref);
-        for (b in a) m.call(a, b) && !p.hasOwnProperty(b) && (d[b] = a[b]);
-        if (c && c.defaultProps) for (b in a = c.defaultProps, a) void 0 === d[b] && (d[b] = a[b]);
-        return { $$typeof: k, type: c, key: e, ref: h, props: d, _owner: n.current };
-      }
-      exports.Fragment = l;
-      exports.jsx = q;
-      exports.jsxs = q;
-    }
-  });
-
-  // ../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js
-  var require_jsx_runtime = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js"(exports, module) {
-      "use strict";
-      if (true) {
-        module.exports = require_react_jsx_runtime_production_min();
-      } else {
-        module.exports = null;
-      }
-    }
-  });
-
-  // ../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/cjs/scheduler.production.min.js
   var require_scheduler_production_min = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
       "use strict";
       function f(a, b) {
         var c = a.length;
@@ -600,9 +885,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/scheduler/index.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/index.js
   var require_scheduler = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/scheduler/index.js"(exports, module) {
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_scheduler_production_min();
@@ -612,9 +897,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/cjs/react-dom.production.min.js
   var require_react_dom_production_min = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
       "use strict";
       var aa = require_react();
       var ca = require_scheduler();
@@ -7222,9 +7507,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react-dom/index.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/index.js
   var require_react_dom = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react-dom/index.js"(exports, module) {
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/index.js"(exports, module) {
       "use strict";
       function checkDCE() {
         if (typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ === "undefined" || typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE !== "function") {
@@ -7248,9 +7533,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react-dom/client.js
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/client.js
   var require_client = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react-dom/client.js"(exports) {
+    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/client.js"(exports) {
       "use strict";
       var m = require_react_dom();
       if (true) {
@@ -7279,7 +7564,7 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/src/utils/availabilityHorizon.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/availabilityHorizon.ts
   var AVAILABILITY_TIME_ZONE = "Australia/Melbourne";
   function melbourneDate(now = /* @__PURE__ */ new Date()) {
     return now.toLocaleDateString("en-CA", { timeZone: AVAILABILITY_TIME_ZONE });
@@ -7318,10 +7603,10 @@
     };
   }
 
-  // ../../tmp/prac-vite-build/src/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useAvailabilityPolicy.ts
   var import_react = __toESM(require_react());
 
-  // ../../tmp/prac-vite-build/src/practitionersData.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/practitionersData.ts
   var PRACTITIONERS_DATA = [
     {
       "id": 1,
@@ -11466,7 +11751,7 @@
       "therapist_type": "Counsellor",
       "fees": "B/H: $170\nA/H: $190",
       "medicare_rebate": "",
-      "gender": "",
+      "gender": "Male",
       "upcoming_leave_client_notice": "",
       "upcoming_leave_show_from": "",
       "upcoming_leave_hide_after": "",
@@ -11761,7 +12046,7 @@
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-11-27", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-11-28T00:00:00", "to": "2027-02-19T23:59:59" };
   var AVAILABILITY_LAST_UPDATED = "27 Nov 2026 6:04am";
 
-  // ../../tmp/prac-vite-build/src/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {
     const [now, setNow] = (0, import_react.useState)(() => /* @__PURE__ */ new Date());
     (0, import_react.useEffect)(() => {
@@ -11779,10 +12064,10 @@
     return { ...policy, now, compatible, description: `Current policy: ${policy.label} horizon (${policy.from.slice(0, 10)}\u2013${policy.to.slice(0, 10)}, Melbourne). Cached source window: ${AVAILABILITY_IMPORT_WINDOW.from.slice(0, 10)}\u2013${AVAILABILITY_IMPORT_WINDOW.to.slice(0, 10)} (${AVAILABILITY_IMPORT_WINDOW.days / 7} weeks).${compatible ? " Source is cached, not live; see last refreshed timestamp." : " Horizon changed: cached slots withheld until a fresh compatible import; no recurrence extrapolation."}` };
   }
 
-  // ../../tmp/prac-vite-build/src/App.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/App.tsx
   var import_react13 = __toESM(require_react());
 
-  // ../../tmp/prac-vite-build/src/utils/upcomingLeave.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/upcomingLeave.ts
   function melbourneDate2(now = /* @__PURE__ */ new Date()) {
     const parts = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const part = (type) => parts.find((p) => p.type === type).value;
@@ -11821,7 +12106,7 @@
   </td></tr></table>`;
   }
 
-  // ../../tmp/prac-vite-build/src/utils/useNoticeClock.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useNoticeClock.ts
   var import_react2 = __toESM(require_react());
   function useNoticeClock() {
     const [now, setNow] = (0, import_react2.useState)(Date.now());
@@ -11842,7 +12127,7 @@
     return now;
   }
 
-  // ../../tmp/prac-vite-build/src/utils/practitionerIntakePause.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/practitionerIntakePause.ts
   var KRISTA_INTAKE_PAUSED = true;
   function isKristaIntakePaused(name) {
     return KRISTA_INTAKE_PAUSED && (name ?? "").replace(/^Dr\.?\s+/i, "").trim().toLowerCase() === "krista de castella";
@@ -11857,7 +12142,7 @@
     return p;
   }
 
-  // ../../tmp/prac-vite-build/src/components/UpcomingLeave.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/UpcomingLeave.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var UpcomingLeave = ({ practitioner }) => {
     const now = useNoticeClock();
@@ -11868,7 +12153,7 @@
     ] }) : null;
   };
 
-  // ../../tmp/prac-vite-build/src/components/PractitionerNotes.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/PractitionerNotes.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function PractitionerNotes({ practitioner: original }) {
     const p = suppressKristaIntake(original);
@@ -11885,7 +12170,7 @@
     ] });
   }
 
-  // ../../tmp/prac-vite-build/src/components/StaffAccess.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/StaffAccess.tsx
   var import_react3 = __toESM(require_react());
   var import_jsx_runtime3 = __toESM(require_jsx_runtime());
   var ORIGIN = "https://pc-prac-availability.netlify.app";
@@ -12056,11 +12341,11 @@
     ] });
   };
 
-  // ../../tmp/prac-vite-build/src/FindPractitioner.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/FindPractitioner.tsx
   var import_react7 = __toESM(require_react());
 
   // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
-  var import_react4 = __toESM(require_react());
+  var import_react4 = __toESM(require_react2());
 
   // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/defaultAttributes.js
   var defaultAttributes = {
@@ -12168,10 +12453,10 @@
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ]);
 
-  // ../../tmp/prac-vite-build/src/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/SendClientModal.tsx
   var import_react5 = __toESM(require_react());
 
-  // ../../tmp/prac-vite-build/src/utils/afterHours.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/afterHours.ts
   var WEEKEND_DAYS = ["saturdays", "sundays"];
   var WEEKDAY_DAYS = ["mondays", "tuesdays", "wednesdays", "thursdays", "fridays"];
   function parseTimeMinutes(timeStr) {
@@ -12222,7 +12507,7 @@
     return false;
   }
 
-  // ../../tmp/prac-vite-build/src/emailTemplateConfig.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/emailTemplateConfig.ts
   var DEFAULT_EMAIL_TEMPLATE_CONFIG = {
     senders: ["Anna Donaldson", "Charlotte Davenport"],
     intro_text: "Thank you for reaching out to PsychologyCare. Based on your intake information, we've put together a list of practitioners we think could be a great fit for you.",
@@ -12288,7 +12573,7 @@
     return { ...DEFAULT_EMAIL_TEMPLATE_CONFIG };
   }
 
-  // ../../tmp/prac-vite-build/src/utils/emailBuilder.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/emailBuilder.ts
   var escapeWorkingHours = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/\r?\n/g, "<br />");
   function parseAvailability(text, includeMonthly = false) {
     const weekly = [];
@@ -12530,7 +12815,7 @@
     </div>`;
   }
 
-  // ../../tmp/prac-vite-build/src/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/SendClientModal.tsx
   var import_jsx_runtime4 = __toESM(require_jsx_runtime());
   var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
     const config = (0, import_react5.useMemo)(() => loadEmailTemplateConfig(), []);
@@ -12912,7 +13197,7 @@
   };
   var SendClientModal_default = SendClientModal;
 
-  // ../../tmp/prac-vite-build/src/components/MultiSelectDropdown.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/MultiSelectDropdown.tsx
   var import_react6 = __toESM(require_react());
   var import_jsx_runtime5 = __toESM(require_jsx_runtime());
   function MultiSelectDropdown({ label, options, selected, onChange, placeholder }) {
@@ -12996,7 +13281,7 @@
     ] });
   }
 
-  // ../../tmp/prac-vite-build/src/utils/kristaMatching.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/kristaMatching.ts
   var KRISTA_NAME = "Dr Krista De Castella";
   var INTEGRATION_PRESENTATION = "Difficult Psychedelic Experience / Bad-Trip Integration";
   function hasKristaClinicalSpecificity(modalities, presentations, nonComplexEmdrConfirmed, modalitiesMatchAll = false) {
@@ -13013,7 +13298,7 @@
     return p.name === KRISTA_NAME && !p.referral_only && sessionType === "Individual" && types.includes("Individual") && age !== null && age >= 16 && !(excludeFemaleOnly && p.client_gender_accepted === "Female Only");
   }
 
-  // ../../tmp/prac-vite-build/src/utils/selectedCriteria.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/selectedCriteria.ts
   function matchesPresentation(value, selected) {
     const text = (value == null ? "" : typeof value === "string" ? value : Array.isArray(value) ? value.join(" ") : String(value)).toLowerCase();
     return text.includes(selected.toLowerCase());
@@ -13032,7 +13317,7 @@
     };
   }
 
-  // ../../tmp/prac-vite-build/src/FindPractitioner.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/FindPractitioner.tsx
   var import_jsx_runtime6 = __toESM(require_jsx_runtime());
   var DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   var PRESENTATION_OPTIONS = [
@@ -14239,7 +14524,7 @@
     ] });
   }
 
-  // ../../tmp/prac-vite-build/src/Directory.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/Directory.tsx
   var import_react8 = __toESM(require_react());
   var import_jsx_runtime7 = __toESM(require_jsx_runtime());
   function Directory({ practitioners }) {
@@ -14426,7 +14711,7 @@
     ] });
   }
 
-  // ../../tmp/prac-vite-build/src/AvailabilitySnapshot.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/AvailabilitySnapshot.tsx
   var import_react9 = __toESM(require_react());
   var import_jsx_runtime8 = __toESM(require_jsx_runtime());
   function getAvailabilityLines(text, type) {
@@ -14522,7 +14807,7 @@
   };
   var AvailabilitySnapshot_default = AvailabilitySnapshot;
 
-  // ../../tmp/prac-vite-build/src/components/IntakeTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/IntakeTab.tsx
   var import_react10 = __toESM(require_react());
   var import_jsx_runtime9 = __toESM(require_jsx_runtime());
   var COLORS = {
@@ -15158,10 +15443,10 @@
     return lines.join("\n");
   }
 
-  // ../../tmp/prac-vite-build/src/ReferralNetwork.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/ReferralNetwork.tsx
   var import_react11 = __toESM(require_react());
 
-  // ../../tmp/prac-vite-build/src/constants.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/constants.ts
   var CANONICAL_PRESENTATIONS = [
     // Anxiety & Stress
     "Anxiety",
@@ -15405,7 +15690,7 @@
     "Trauma-Informed Care"
   ].sort();
 
-  // ../../tmp/prac-vite-build/src/ReferralNetwork.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/ReferralNetwork.tsx
   var import_jsx_runtime10 = __toESM(require_jsx_runtime());
   var BRAND = {
     lilac: "#7C6B9E",
@@ -16063,7 +16348,7 @@
   };
   var ReferralNetwork_default = ReferralNetwork;
 
-  // ../../tmp/prac-vite-build/src/Compare.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/Compare.tsx
   var import_react12 = __toESM(require_react());
   var import_jsx_runtime11 = __toESM(require_jsx_runtime());
   var NETLIFY_BASE2 = "https://practitioneravailabilitypsychologycar.netlify.app";
@@ -16394,7 +16679,7 @@
     );
   };
 
-  // ../../tmp/prac-vite-build/src/App.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/App.tsx
   var import_client = __toESM(require_client());
   var import_jsx_runtime12 = __toESM(require_jsx_runtime());
   var ErrorBoundary = class extends import_react13.Component {
@@ -16507,6 +16792,17 @@ react/cjs/react-jsx-runtime.production.min.js:
   (**
    * @license React
    * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
    *
    * Copyright (c) Facebook, Inc. and its affiliates.
    *

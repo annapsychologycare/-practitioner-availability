@@ -7279,7 +7279,7 @@
     }
   });
 
-  // ../../tmp/crm22-app/utils/availabilityHorizon.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/availabilityHorizon.ts
   var AVAILABILITY_TIME_ZONE = "Australia/Melbourne";
   function melbourneDate(now = /* @__PURE__ */ new Date()) {
     return now.toLocaleDateString("en-CA", { timeZone: AVAILABILITY_TIME_ZONE });
@@ -7318,10 +7318,10 @@
     };
   }
 
-  // ../../tmp/crm22-app/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useAvailabilityPolicy.ts
   var import_react = __toESM(require_react());
 
-  // ../../tmp/crm22-app/practitionersData.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/practitionersData.ts
   var PRACTITIONERS_DATA = [
     {
       "id": 1,
@@ -11466,7 +11466,7 @@
       "therapist_type": "Counsellor",
       "fees": "B/H: $170\nA/H: $190",
       "medicare_rebate": "",
-      "gender": "",
+      "gender": "Male",
       "upcoming_leave_client_notice": "",
       "upcoming_leave_show_from": "",
       "upcoming_leave_hide_after": "",
@@ -11761,7 +11761,7 @@
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-11-27", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-11-28T00:00:00", "to": "2027-02-19T23:59:59" };
   var AVAILABILITY_LAST_UPDATED = "27 Nov 2026 6:04am";
 
-  // ../../tmp/crm22-app/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {
     const [now, setNow] = (0, import_react.useState)(() => /* @__PURE__ */ new Date());
     (0, import_react.useEffect)(() => {
@@ -11779,10 +11779,10 @@
     return { ...policy, now, compatible, description: `Current policy: ${policy.label} horizon (${policy.from.slice(0, 10)}\u2013${policy.to.slice(0, 10)}, Melbourne). Cached source window: ${AVAILABILITY_IMPORT_WINDOW.from.slice(0, 10)}\u2013${AVAILABILITY_IMPORT_WINDOW.to.slice(0, 10)} (${AVAILABILITY_IMPORT_WINDOW.days / 7} weeks).${compatible ? " Source is cached, not live; see last refreshed timestamp." : " Horizon changed: cached slots withheld until a fresh compatible import; no recurrence extrapolation."}` };
   }
 
-  // ../../tmp/crm22-app/app.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/app.tsx
   var import_react19 = __toESM(require_react());
 
-  // ../../tmp/crm22-app/utils/upcomingLeave.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/upcomingLeave.ts
   function melbourneDate2(now = /* @__PURE__ */ new Date()) {
     const parts = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const part = (type) => parts.find((p) => p.type === type).value;
@@ -11821,7 +11821,7 @@
   </td></tr></table>`;
   }
 
-  // ../../tmp/crm22-app/utils/useNoticeClock.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useNoticeClock.ts
   var import_react2 = __toESM(require_react());
   function useNoticeClock() {
     const [now, setNow] = (0, import_react2.useState)(Date.now());
@@ -11842,7 +11842,7 @@
     return now;
   }
 
-  // ../../tmp/crm22-app/utils/practitionerIntakePause.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/practitionerIntakePause.ts
   var KRISTA_INTAKE_PAUSED = true;
   function isKristaIntakePaused(name) {
     return KRISTA_INTAKE_PAUSED && (name ?? "").replace(/^Dr\.?\s+/i, "").trim().toLowerCase() === "krista de castella";
@@ -11857,7 +11857,7 @@
     return p;
   }
 
-  // ../../tmp/crm22-app/components/UpcomingLeave.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/UpcomingLeave.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var UpcomingLeave = ({ practitioner }) => {
     const now = useNoticeClock();
@@ -11868,7 +11868,7 @@
     ] }) : null;
   };
 
-  // ../../tmp/crm22-app/components/PractitionerNotes.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/PractitionerNotes.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function PractitionerNotes({ practitioner: original }) {
     const p = suppressKristaIntake(original);
@@ -11885,7 +11885,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/components/StaffAccess.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/StaffAccess.tsx
   var import_react3 = __toESM(require_react());
   var import_jsx_runtime3 = __toESM(require_jsx_runtime());
   var ORIGIN = "https://pc-prac-availability.netlify.app";
@@ -12056,7 +12056,7 @@
     ] });
   };
 
-  // ../../tmp/crm22-app/FindPractitioner.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/FindPractitioner.tsx
   var import_react7 = __toESM(require_react());
 
   // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
@@ -12223,10 +12223,10 @@
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ]);
 
-  // ../../tmp/crm22-app/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/SendClientModal.tsx
   var import_react5 = __toESM(require_react());
 
-  // ../../tmp/crm22-app/utils/afterHours.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/afterHours.ts
   var WEEKEND_DAYS = ["saturdays", "sundays"];
   var WEEKDAY_DAYS = ["mondays", "tuesdays", "wednesdays", "thursdays", "fridays"];
   function parseTimeMinutes(timeStr) {
@@ -12277,7 +12277,7 @@
     return false;
   }
 
-  // ../../tmp/crm22-app/emailTemplateConfig.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/emailTemplateConfig.ts
   var DEFAULT_EMAIL_TEMPLATE_CONFIG = {
     senders: ["Anna Donaldson", "Charlotte Davenport"],
     intro_text: "Thank you for reaching out to PsychologyCare. Based on your intake information, we've put together a list of practitioners we think could be a great fit for you.",
@@ -12349,7 +12349,7 @@
     localStorage.removeItem(STORAGE_KEY);
   }
 
-  // ../../tmp/crm22-app/utils/emailBuilder.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/emailBuilder.ts
   var escapeWorkingHours = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/\r?\n/g, "<br />");
   function parseAvailability(text, includeMonthly = false) {
     const weekly = [];
@@ -12591,7 +12591,7 @@
     </div>`;
   }
 
-  // ../../tmp/crm22-app/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/SendClientModal.tsx
   var import_jsx_runtime4 = __toESM(require_jsx_runtime());
   var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
     const config = (0, import_react5.useMemo)(() => loadEmailTemplateConfig(), []);
@@ -12973,7 +12973,7 @@
   };
   var SendClientModal_default = SendClientModal;
 
-  // ../../tmp/crm22-app/components/MultiSelectDropdown.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/MultiSelectDropdown.tsx
   var import_react6 = __toESM(require_react());
   var import_jsx_runtime5 = __toESM(require_jsx_runtime());
   function MultiSelectDropdown({ label, options, selected, onChange, placeholder }) {
@@ -13057,7 +13057,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/utils/kristaMatching.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/kristaMatching.ts
   var KRISTA_NAME = "Dr Krista De Castella";
   var INTEGRATION_PRESENTATION = "Difficult Psychedelic Experience / Bad-Trip Integration";
   function hasKristaClinicalSpecificity(modalities, presentations, nonComplexEmdrConfirmed, modalitiesMatchAll = false) {
@@ -13074,7 +13074,7 @@
     return p.name === KRISTA_NAME && !p.referral_only && sessionType === "Individual" && types.includes("Individual") && age !== null && age >= 16 && !(excludeFemaleOnly && p.client_gender_accepted === "Female Only");
   }
 
-  // ../../tmp/crm22-app/utils/selectedCriteria.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/selectedCriteria.ts
   function matchesPresentation(value, selected) {
     const text = (value == null ? "" : typeof value === "string" ? value : Array.isArray(value) ? value.join(" ") : String(value)).toLowerCase();
     return text.includes(selected.toLowerCase());
@@ -13093,7 +13093,7 @@
     };
   }
 
-  // ../../tmp/crm22-app/FindPractitioner.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/FindPractitioner.tsx
   var import_jsx_runtime6 = __toESM(require_jsx_runtime());
   var DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   var PRESENTATION_OPTIONS = [
@@ -14300,7 +14300,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/Directory.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/Directory.tsx
   var import_react8 = __toESM(require_react());
   var import_jsx_runtime7 = __toESM(require_jsx_runtime());
   function Directory({ practitioners }) {
@@ -14487,7 +14487,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/AvailabilitySnapshot.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AvailabilitySnapshot.tsx
   var import_react9 = __toESM(require_react());
   var import_jsx_runtime8 = __toESM(require_jsx_runtime());
   function getAvailabilityLines(text, type) {
@@ -14583,7 +14583,7 @@
   };
   var AvailabilitySnapshot_default = AvailabilitySnapshot;
 
-  // ../../tmp/crm22-app/components/IntakeTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/IntakeTab.tsx
   var import_react10 = __toESM(require_react());
   var import_jsx_runtime9 = __toESM(require_jsx_runtime());
   var COLORS = {
@@ -15219,10 +15219,10 @@
     return lines.join("\n");
   }
 
-  // ../../tmp/crm22-app/ManageAvailability.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ManageAvailability.tsx
   var import_react12 = __toESM(require_react());
 
-  // ../../tmp/crm22-app/components/MultiSelect.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/MultiSelect.tsx
   var import_react11 = __toESM(require_react());
   var import_jsx_runtime10 = __toESM(require_jsx_runtime());
   var MultiSelect = ({
@@ -15379,7 +15379,7 @@
   };
   var MultiSelect_default = MultiSelect;
 
-  // ../../tmp/crm22-app/constants.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/constants.ts
   var CANONICAL_PRESENTATIONS = [
     // Anxiety & Stress
     "Anxiety",
@@ -15623,7 +15623,7 @@
     "Trauma-Informed Care"
   ].sort();
 
-  // ../../tmp/crm22-app/ManageAvailability.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ManageAvailability.tsx
   var import_jsx_runtime11 = __toESM(require_jsx_runtime());
   function toEditableString(val, sep = "; ") {
     if (!val) return "";
@@ -15957,7 +15957,7 @@
   };
   var ManageAvailability_default = ManageAvailability;
 
-  // ../../tmp/crm22-app/TaxonomyTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/TaxonomyTab.tsx
   var import_react13 = __toESM(require_react());
   var import_jsx_runtime12 = __toESM(require_jsx_runtime());
   var BRAND = {
@@ -16347,7 +16347,7 @@
   };
   var TaxonomyTab_default = TaxonomyTab;
 
-  // ../../tmp/crm22-app/EmailTemplateTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/EmailTemplateTab.tsx
   var import_react14 = __toESM(require_react());
   var import_jsx_runtime13 = __toESM(require_jsx_runtime());
   var SECTION_LABELS = [
@@ -16706,7 +16706,7 @@
   };
   var EmailTemplateTab_default = EmailTemplateTab;
 
-  // ../../tmp/crm22-app/ReferralNetwork.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ReferralNetwork.tsx
   var import_react15 = __toESM(require_react());
   var import_jsx_runtime14 = __toESM(require_jsx_runtime());
   var BRAND2 = {
@@ -17367,7 +17367,7 @@
   };
   var ReferralNetwork_default = ReferralNetwork;
 
-  // ../../tmp/crm22-app/AuditTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AuditTab.tsx
   var import_react16 = __toESM(require_react());
   var import_jsx_runtime15 = __toESM(require_jsx_runtime());
   function formatTimestamp(iso) {
@@ -17584,7 +17584,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/CRMSyncTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/CRMSyncTab.tsx
   var import_react17 = __toESM(require_react());
   var import_jsx_runtime16 = __toESM(require_jsx_runtime());
   var FIELD_SOURCES = [
@@ -19928,7 +19928,7 @@
     ] });
   }
 
-  // ../../tmp/crm22-app/AdHocAvailabilityTab.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AdHocAvailabilityTab.tsx
   var import_react18 = __toESM(require_react());
   var import_jsx_runtime17 = __toESM(require_jsx_runtime());
   var BRAND3 = "#2C244C";
@@ -20282,7 +20282,7 @@
   };
   var AdHocAvailabilityTab_default = AdHocAvailabilityTab;
 
-  // ../../tmp/crm22-app/app.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/app.tsx
   var import_client = __toESM(require_client());
   var import_jsx_runtime18 = __toESM(require_jsx_runtime());
   var DATA_PATH = "/tasklet/threads/a_cwa98xzh47ey9rcvmmh4/work/practitioners_data.json";
