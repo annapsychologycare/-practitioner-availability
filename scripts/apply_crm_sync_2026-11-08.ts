@@ -1,3 +1,4 @@
+import onboardingBaseline from './onboarded_classification_baseline.json';
 import {applyCrmWorkingHours} from './crm_working_hours';
 import approvedMembership from './internal_practitioners.json';
 import {isInternalPractitioner,assertInternalAppMembership} from './internal_practitioner_guard';
@@ -25,7 +26,7 @@ const apply=(p:any,field:string,value:any,source:string)=>{assert(Object.hasOwn(
 // Full reconciliation of verified fields. Preserve approved bios/service scope and existing field representation.
 const mappings:any={Education:{field:'qualifications',convert:(v:any)=>typeof v==='string'?v.trim():''},Religions_Groups_I_have_a_strong_understanding:{field:'religions_groups',convert:(v:any)=>(v??[]).join(', ')},Clinical_Interests:{field:'presentations',convert:(v:any)=>v},Modalities:{field:'modalities',convert:(v:any)=>(v??[]).map((m:string)=>m==='EMDR (Eye Movement Desensitisation and Reprocessing)'?'Eye Movement Desensitisation and Reprocessing (EMDR)':m)},Bio:{field:'bio',convert:(v:any)=>v?.trim()},Short_Bio:{field:'short_bio',convert:(v:any)=>v?.trim()},Pronouns:{field:'pronouns',convert:(v:any)=>v?.trim()},Client_Types:{field:'client_types',convert:(v:any)=>v},Ages:{field:'age_range',convert:(v:any)=>v},Languages_I_am_fluent_in:{field:'languages',convert:(v:any)=>v?.trim()},Style_of_Therapy:{field:'style',convert:(v:any)=>(v??[]).filter((s:string)=>!['female','male','non binary','transgender','agender'].includes(s.toLowerCase())).join(', ')}};
 for(const p of data){
- const found=records.filter((c:any)=>norm(c.Full_Name)===norm(p.name));assert.equal(found.length,1,`Unique CRM match required ${p.name}`);const c=found[0],prior=priorRecords.find((x:any)=>x.id===c.id);assert(prior);matched.push({name:p.name,crmName:c.Full_Name,id:c.id});
+ const found=records.filter((c:any)=>norm(c.Full_Name)===norm(p.name));assert.equal(found.length,1,`Unique CRM match required ${p.name}`);const c=found[0],prior=priorRecords.find((x:any)=>x.id===c.id)??onboardingBaseline.find((x:any)=>x.id===c.id);assert(prior);matched.push({name:p.name,crmName:c.Full_Name,id:c.id});
  for(const [source,mapping] of Object.entries(mappings) as any){
   if(p.name==='Nicholas Kleeman'&&source==='Short_Bio'){if(c[source]?.trim()!==p.short_bio)warnings.push({name:p.name,field:'short_bio',action:'Preserved approved app bio'});continue;}
   if(p.name==='Dr Krista De Castella'&&['Clinical_Interests','Modalities'].includes(source)){warnings.push({name:p.name,source,action:'Preserved approved service scope pending review'});continue;}

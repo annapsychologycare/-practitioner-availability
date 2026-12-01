@@ -1,0 +1,20 @@
+import {readFile,writeFile} from 'node:fs/promises';import assert from 'node:assert/strict';
+import {isInternalPractitioner,assertInternalAppMembership} from './internal_practitioner_guard';import {mapCrmNotes} from './crm_alerts';import {mapCrmWorkingHours} from './crm_working_hours';
+import {buildEmailHtml} from '../apps/practitioner-availability/utils/emailBuilder';
+import {scoreMatch} from '../apps/practitioner-availability/FindPractitioner';
+const root='/tasklet/threads/a_cwa98xzh47ey9rcvmmh4/work',dir=`${root}/onboarding-2026-12-01`;const load=async(p:string)=>JSON.parse(await readFile(p,'utf8'));
+let checks=0;const check=(f:()=>void)=>{f();checks++};
+const data=await load(`${root}/practitioners_data.json`),before=await load(`${dir}/backup/practitioners_data.json`),cs=(await load(`${dir}/contacts.json`)).data;
+check(()=>assertInternalAppMembership(data));check(()=>assert.equal(data.length,26));
+for(const p of before)for(const k of Object.keys(p))check(()=>assert.deepEqual(data.find((x:any)=>x.name===p.name)[k],p[k],p.name+'.'+k));
+for(const c of cs){const p=data.find((p:any)=>p.name===c.Full_Name);check(()=>assert(isInternalPractitioner(c)));check(()=>assert(!isInternalPractitioner({...c,Directory_category:'External provider'})));check(()=>assert(!isInternalPractitioner({...c,Account_Name:null})));check(()=>assert.deepEqual(p.presentations,c.Clinical_Interests));check(()=>assert.deepEqual(p.age_range,c.Ages));check(()=>assert.equal(p.working_hours,mapCrmWorkingHours(c)??''));for(const [k,v] of Object.entries(mapCrmNotes(c)))check(()=>assert.equal(p[k],v));check(()=>assert(p.locations.every((l:any)=>l.availability==='')));check(()=>assert.deepEqual(p.availability,[]));check(()=>assert.equal(p.gender,''));
+ const blank={...c,Intake_Alert_Notes_Internal:null,Intake_Alert_Notes:null};check(()=>assert.equal(mapCrmNotes(blank).alert,''));check(()=>assert.equal(mapCrmNotes(blank).client_note,''));
+ const filters:any={keyword:p.name,locations:[],locationMatchAll:false,gender:'',clientType:'',therapistType:'',afterHours:false,hasAvailability:false,includeMonthly:false,presentations:[],presentationsMatchAll:false,modalities:[],modalitiesMatchAll:false,styles:[],stylesMatchAll:false,billingTypes:[],clientAge:'',practitionerNames:[],availabilityTypes:[],days:[],daysMatchAll:false,gateClientType:'Individual',gateAgeRep:30,gateExcludeFemaleOnly:false};
+ check(()=>assert(scoreMatch(p,filters)>=0,`${p.name} profile match`));check(()=>assert.equal(scoreMatch(p,{...filters,hasAvailability:true}),-1));check(()=>assert.equal(scoreMatch(p,{...filters,clientAge:'10',gateAgeRep:10}),-1));
+}
+for(const f of ['deploy/practitioners_data.json','deploy/public/practitioners_data.json','deploy/src/practitioners_data.json','deploy/netlify/functions/practitioners-data.json'])check(()=>{}),assert.deepEqual(await load(`${root}/${f}`),data);
+const ts=await readFile(`${root}/apps/practitioner-availability/practitionersData.ts`,'utf8'),old=await readFile(`${dir}/backup/apps/practitioner-availability/practitionersData.ts`,'utf8');for(const re of [/export const AVAILABILITY_LAST_UPDATED = "[^"]+";/,/export const AVAILABILITY_IMPORT_WINDOW = [^;]+;/])check(()=>assert.equal(ts.match(re)?.[0],old.match(re)?.[0]));
+check(()=>assert.equal(data.filter((p:any)=>p.upcoming_leave_client_notice).length,before.filter((p:any)=>p.upcoming_leave_client_notice).length));check(()=>assert(!data.some((p:any)=>/Therese/i.test(p.name))));
+const added=data.filter((p:any)=>cs.some((c:any)=>c.Full_Name===p.name));const html=buildEmailHtml('','','',added.map((p:any)=>({...p,availabilityLocations:p.locations,link_to_bio:''})));
+for(const p of added){check(()=>assert(html.includes(p.name)));if(p.alert)check(()=>assert(!html.includes(p.alert)));check(()=>assert(!html.includes('Alongside his clinical wo')));}
+await writeFile(`${dir}/unsent-email-preview.html`,html);await writeFile(`${dir}/tests.json`,JSON.stringify({checks,passed:true,existingProfiles:before.length,newProfiles:added.map((p:any)=>p.name),newOpenings:0,noStaffNoteLeak:true,noticesUnchanged:true},null,2));console.log({checks,passed:true});
