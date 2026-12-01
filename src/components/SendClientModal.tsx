@@ -66,6 +66,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
             : p.locations;
         }
         return {
+          id: p.id,
           name: p.name,
           title: p.title,
           therapist_type: p.therapist_type,

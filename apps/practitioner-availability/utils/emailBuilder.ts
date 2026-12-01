@@ -6,6 +6,7 @@ import { suppressKristaIntake } from './practitionerIntakePause';
 import {UpcomingLeaveFields, upcomingLeaveEmailHtml} from './upcomingLeave';
 
 export interface PractitionerEmailData extends UpcomingLeaveFields {
+  id?: number;
   name: string;
   title: string;
   fees: string;
@@ -138,7 +139,12 @@ function buildPractitionerCard(original: PractitionerEmailData, config: EmailTem
   const c = config.colors;
   const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
   const feesInline = formatFeesInline(p.fees || "");
-  const medicareInline = formatMedicareInline(p.medicare_rebate || "");
+  // Explicit reviewed provider exception, not a title/discipline heuristic:
+  // accredited mental health social workers can also be Medicare eligible.
+  const isZiggy = p.id === 28 || (p.id == null && p.name.trim().toLowerCase() === 'ziggy razuki');
+  const medicareInline = isZiggy
+    ? 'Medicare rebates aren’t available for sessions with Ziggy. You can book directly—there’s no need to visit your GP for a referral.'
+    : formatMedicareInline(p.medicare_rebate || "");
 
   // Photo circle in header — use embedded base64 (avoids Gmail image blocking)
   const photoSrc = (p as any).photo_b64 || p.photo_url || null;

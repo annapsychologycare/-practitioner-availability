@@ -12379,7 +12379,8 @@
     const c = config.colors;
     const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
     const feesInline = formatFeesInline(p.fees || "");
-    const medicareInline = formatMedicareInline(p.medicare_rebate || "");
+    const isZiggy = p.id === 28 || p.id == null && p.name.trim().toLowerCase() === "ziggy razuki";
+    const medicareInline = isZiggy ? "Medicare rebates aren\u2019t available for sessions with Ziggy. You can book directly\u2014there\u2019s no need to visit your GP for a referral." : formatMedicareInline(p.medicare_rebate || "");
     const photoSrc = p.photo_b64 || p.photo_url || null;
     const photoHtml = photoSrc ? `<td width="84" valign="middle" style="padding-right:16px;">
         <img src="${photoSrc}" width="80" height="80"
@@ -12572,6 +12573,7 @@
           ) : p.locations;
         }
         return {
+          id: p.id,
           name: p.name,
           title: p.title,
           therapist_type: p.therapist_type,
