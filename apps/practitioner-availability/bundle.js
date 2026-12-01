@@ -11462,7 +11462,7 @@
     {
       "id": 28,
       "name": "Ziggy Razuki",
-      "title": "Counsellor, Other, Psychotherapist",
+      "title": "Counsellor, Psychotherapist",
       "therapist_type": "Counsellor",
       "fees": "B/H: $170\nA/H: $190",
       "medicare_rebate": "",
@@ -11470,8 +11470,8 @@
       "upcoming_leave_client_notice": "",
       "upcoming_leave_show_from": "",
       "upcoming_leave_hide_after": "",
-      "alert": "",
-      "client_note": "",
+      "alert": "Ziggy is a psychotherapist, counsellor and integrative coach\u2014not a registered psychologist. His services in these roles do not attract Medicare rebates, even if a client has a Mental Health Treatment Plan.\n\nHe offers lower-fee, privately funded sessions, with no GP referral required. When recommending Ziggy, focus on his suitability for the client\u2019s needs and explain the full session fee.",
+      "client_note": "Ziggy is a psychotherapist, counsellor and integrative coach offering a lower-fee option for therapy. You can get started without a GP visit, referral or Mental Health Treatment Plan. Sessions are privately funded, and Medicare rebates aren\u2019t available.",
       "presentations": [
         "Academic Pressure & Performance Stress",
         "Acute Stress Reaction",
@@ -11575,7 +11575,7 @@
         "18 Yrs +"
       ],
       "qualifications": "",
-      "bio": "",
+      "bio": "https://psychologycare.com.au/ziggy-razuki/",
       "short_bio": "Ziggy is a Therapist and Integrative Coach who combines psychology, psychotherapy and mindfulness-based practices to support clients in creating meaningful change. He has a particular interest in anxiety, stress, burnout, performance, life transitions and helping individuals develop a greater sense of connection, balance and purpose.",
       "pronouns": "He/Him",
       "billing_types": "Self Funded (Private paying)",
