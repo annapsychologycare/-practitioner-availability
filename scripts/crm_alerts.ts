@@ -1,18 +1,19 @@
+import {preserveJoshTelehealthRestriction} from './josh_telehealth_restriction';
 import {fetchInternalPractitioners, assertInternalAppMembership} from './internal_practitioner_guard';
 import { isKristaIntakePaused, applyIntakePauses } from './practitioner_intake_pause';
 import {mapCrmUpcomingLeave} from './crm_upcoming_leave';
 import {applyCrmWorkingHours} from './crm_working_hours';
 
-export function mapCrmNotes(crm: any): {alert: string; client_note: string; [key: string]: string} {
+export function mapCrmNotes(crm: any, now = new Date()): {alert: string; client_note: string; [key: string]: string} {
   const leave = mapCrmUpcomingLeave(crm);
   if(isKristaIntakePaused(crm.Full_Name))return {alert:'',client_note:'',upcoming_leave_client_notice:'',upcoming_leave_show_from:'',upcoming_leave_hide_after:''};
   // CRM is authoritative, including blank fields. Never retain local notes.
   if (!Object.hasOwn(crm, 'Intake_Alert_Notes') || !Object.hasOwn(crm, 'Intake_Alert_Notes_Internal')) throw new Error('CRM note fields missing from record');
-  return {
+  return preserveJoshTelehealthRestriction(crm.Full_Name, {
     ...leave,
     alert: typeof crm.Intake_Alert_Notes_Internal === 'string' ? crm.Intake_Alert_Notes_Internal.trim() : '',
     client_note: typeof crm.Intake_Alert_Notes === 'string' ? crm.Intake_Alert_Notes.trim() : '',
-  };
+  }, now);
 }
 
 const normalize = (s: string) => s.toLowerCase().replace(/^(dr\.?|mr\.?|ms\.?|mrs\.?)\s+/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().replace(/^nicholas burden$/, 'nick burden').replace(/^pete steele$/, 'peter steele');
