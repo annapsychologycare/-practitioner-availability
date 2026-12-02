@@ -74,7 +74,7 @@ export const PRACTITIONERS_DATA = [
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 12pm (Monthly: Starting 15th Jan)\nFridays at 9am (Monthly: Starting 11th Dec)\nTuesdays at 5:30pm (Monthly: Starting 8th Dec)",
+        "availability": "Fridays at 12pm (Monthly: Starting 15th Jan)\nFridays at 9am (Monthly: Starting 11th Dec)\nTuesdays at 5:30pm (Monthly: Starting 5th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -84,7 +84,7 @@ export const PRACTITIONERS_DATA = [
       "Wednesdays at 1:30pm (Monthly: Starting 27th Jan) — Telehealth",
       "Fridays at 12pm (Monthly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Fridays at 9am (Monthly: Starting 11th Dec) — Burke Rd, Camberwell",
-      "Tuesdays at 5:30pm (Monthly: Starting 8th Dec) — Burke Rd, Camberwell"
+      "Tuesdays at 5:30pm (Monthly: Starting 5th Jan) — Burke Rd, Camberwell"
     ],
     "short_bio": "Trauma-informed psychologist supporting adults across sectors with integrative EMDR, CBT, schema, and somatic therapies in neuroaffirming, sex-positive, LGBTQIA+ inclusive practice.",
     "weekly_availability": [],
@@ -571,7 +571,7 @@ export const PRACTITIONERS_DATA = [
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 10am (Weekly: Starting 4th Dec)\nMondays at 10am (Fortnightly: Starting 11th Jan)\nMondays at 1pm (Fortnightly: Starting 18th Jan)\nMondays at 9am (Fortnightly: Starting 11th Jan)\nFridays at 9am (Monthly: Starting 29th Jan)",
+        "availability": "Fridays at 10am (Weekly: Starting 15th Jan)\nMondays at 10am (Fortnightly: Starting 11th Jan)\nMondays at 1pm (Fortnightly: Starting 18th Jan)\nMondays at 9am (Fortnightly: Starting 11th Jan)\nFridays at 9am (Monthly: Starting 29th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       },
@@ -584,7 +584,7 @@ export const PRACTITIONERS_DATA = [
     ],
     "last_updated": "2026-07-19",
     "availability": [
-      "Fridays at 10am (Weekly: Starting 4th Dec) — Burke Rd, Camberwell",
+      "Fridays at 10am (Weekly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Mondays at 10am (Fortnightly: Starting 11th Jan) — Burke Rd, Camberwell",
       "Mondays at 1pm (Fortnightly: Starting 18th Jan) — Burke Rd, Camberwell",
       "Mondays at 9am (Fortnightly: Starting 11th Jan) — Burke Rd, Camberwell",
@@ -1666,7 +1666,7 @@ export const PRACTITIONERS_DATA = [
         "location": "Telehealth"
       },
       {
-        "availability": "Mondays at 11:30am (Weekly: Starting 7th Dec)\nMondays at 1:30pm (Fortnightly: Starting 21st Dec)\nMondays at 1:30pm (Monthly: Starting 25th Jan)\nTuesdays at 3:30pm (Monthly: Starting 12th Jan)\nThursdays at 12:30pm (Monthly: Starting 14th Jan)",
+        "availability": "Mondays at 11:30am (Weekly: Starting 7th Dec)\nMondays at 1:30pm (Fortnightly: Starting 21st Dec)\nThursdays at 8am (Monthly: Starting 28th Jan)\nMondays at 1:30pm (Monthly: Starting 25th Jan)\nTuesdays at 3:30pm (Monthly: Starting 12th Jan)\nThursdays at 12:30pm (Monthly: Starting 14th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Burke Rd, Camberwell"
@@ -1676,6 +1676,7 @@ export const PRACTITIONERS_DATA = [
     "availability": [
       "Mondays at 11:30am (Weekly: Starting 7th Dec) — Burke Rd, Camberwell",
       "Mondays at 1:30pm (Fortnightly: Starting 21st Dec) — Burke Rd, Camberwell",
+      "Thursdays at 8am (Monthly: Starting 28th Jan) — Burke Rd, Camberwell",
       "Mondays at 1:30pm (Monthly: Starting 25th Jan) — Burke Rd, Camberwell",
       "Tuesdays at 3:30pm (Monthly: Starting 12th Jan) — Burke Rd, Camberwell",
       "Thursdays at 12:30pm (Monthly: Starting 14th Jan) — Burke Rd, Camberwell"
@@ -1967,7 +1968,7 @@ export const PRACTITIONERS_DATA = [
     "locations": [
       {
         "location": "Greville St, Prahran",
-        "availability": "Fridays at 2:30pm (Fortnightly: Starting 8th Jan)\nSaturdays at 4pm (Fortnightly: Starting 30th Jan)\nWednesdays at 5:30pm (Fortnightly: Starting 3rd Feb)\nWednesdays at 6:30pm (Monthly: Starting 30th Dec)\nMondays at 12pm (Monthly: Starting 7th Dec)\nTuesdays at 10am (Monthly: Starting 22nd Dec)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 8th Dec)\nSaturdays at 10am (Monthly: Starting 12th Dec)",
+        "availability": "Fridays at 2:30pm (Fortnightly: Starting 8th Jan)\nSaturdays at 4pm (Fortnightly: Starting 13th Feb)\nWednesdays at 5:30pm (Fortnightly: Starting 3rd Feb)\nWednesdays at 6:30pm (Monthly: Starting 24th Feb)\nMondays at 12pm (Monthly: Starting 4th Jan)\nTuesdays at 10am (Monthly: Starting 22nd Dec)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 5th Jan)\nSaturdays at 10am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -1975,15 +1976,15 @@ export const PRACTITIONERS_DATA = [
     "last_updated": "2026-07-19",
     "availability": [
       "Fridays at 2:30pm (Fortnightly: Starting 8th Jan) — Greville St, Prahran",
-      "Saturdays at 4pm (Fortnightly: Starting 30th Jan) — Greville St, Prahran",
+      "Saturdays at 4pm (Fortnightly: Starting 13th Feb) — Greville St, Prahran",
       "Wednesdays at 5:30pm (Fortnightly: Starting 3rd Feb) — Greville St, Prahran",
-      "Wednesdays at 6:30pm (Monthly: Starting 30th Dec) — Greville St, Prahran",
-      "Mondays at 12pm (Monthly: Starting 7th Dec) — Greville St, Prahran",
+      "Wednesdays at 6:30pm (Monthly: Starting 24th Feb) — Greville St, Prahran",
+      "Mondays at 12pm (Monthly: Starting 4th Jan) — Greville St, Prahran",
       "Tuesdays at 10am (Monthly: Starting 22nd Dec) — Greville St, Prahran",
       "Tuesdays at 9am (Monthly: Starting 5th Jan) — Greville St, Prahran",
       "Mondays at 10am (Monthly: Starting 22nd Feb) — Greville St, Prahran",
-      "Tuesdays at 12pm (Monthly: Starting 8th Dec) — Greville St, Prahran",
-      "Saturdays at 10am (Monthly: Starting 12th Dec) — Greville St, Prahran"
+      "Tuesdays at 12pm (Monthly: Starting 5th Jan) — Greville St, Prahran",
+      "Saturdays at 10am (Monthly: Starting 9th Jan) — Greville St, Prahran"
     ],
     "short_bio": "Christine is a trauma specialist psychotherapist and psychoanalyst offering EMDR and depth therapy to help survivors reclaim and live with their stories.​",
     "weekly_availability": [
@@ -2287,7 +2288,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/chiara-killey/",
     "locations": [
       {
-        "availability": "Saturdays at 12pm (Weekly: Starting 19th Dec)\nSaturdays at 1pm (Fortnightly: Starting 26th Dec)\nSaturdays at 10am (Monthly: Starting 19th Dec)\nSaturdays at 11am (Monthly: Starting 12th Dec)",
+        "availability": "Saturdays at 12pm (Weekly: Starting 19th Dec)\nSaturdays at 1pm (Fortnightly: Starting 26th Dec)\nSaturdays at 10am (Monthly: Starting 19th Dec)\nSaturdays at 11am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Telehealth"
@@ -2298,7 +2299,7 @@ export const PRACTITIONERS_DATA = [
       "Saturdays at 12pm (Weekly: Starting 19th Dec) — Telehealth",
       "Saturdays at 1pm (Fortnightly: Starting 26th Dec) — Telehealth",
       "Saturdays at 10am (Monthly: Starting 19th Dec) — Telehealth",
-      "Saturdays at 11am (Monthly: Starting 12th Dec) — Telehealth"
+      "Saturdays at 11am (Monthly: Starting 9th Jan) — Telehealth"
     ],
     "short_bio": "Chiara is a neurodivergent, neuro-affirming clinical psychologist supporting adults with autism, ADHD and diverse needs using collaborative, family-inclusive, evidence-based therapies.",
     "weekly_availability": [],
@@ -2456,7 +2457,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/nicholas-kleeman/",
     "locations": [
       {
-        "availability": "Tuesdays at 1pm (Fortnightly: Starting 15th Dec)\nTuesdays at 4pm (Fortnightly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 22nd Dec)\nTuesdays at 10am (Monthly: Starting 15th Dec)\nTuesdays at 3pm (Monthly: Starting 8th Dec)\nTuesdays at 4pm (Monthly: Starting 8th Dec)",
+        "availability": "Tuesdays at 1pm (Fortnightly: Starting 15th Dec)\nTuesdays at 4pm (Fortnightly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 19th Jan)\nTuesdays at 10am (Monthly: Starting 15th Dec)\nTuesdays at 3pm (Monthly: Starting 8th Dec)\nTuesdays at 4pm (Monthly: Starting 8th Dec)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -2469,7 +2470,7 @@ export const PRACTITIONERS_DATA = [
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 2:30pm (Weekly: Starting 4th Dec)\nThursdays at 1:30pm (Fortnightly: Starting 3rd Dec)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nThursdays at 12:30pm (Fortnightly: Starting 3rd Dec)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 17th Dec)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 18th Dec)",
+        "availability": "Fridays at 2:30pm (Weekly: Starting 4th Dec)\nThursdays at 1:30pm (Fortnightly: Starting 17th Dec)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nThursdays at 12:30pm (Fortnightly: Starting 17th Dec)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 17th Dec)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 18th Dec)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -2477,10 +2478,10 @@ export const PRACTITIONERS_DATA = [
     "last_updated": "2026-07-19",
     "availability": [
       "Fridays at 2:30pm (Weekly: Starting 4th Dec) — Burke Rd, Camberwell",
-      "Thursdays at 1:30pm (Fortnightly: Starting 3rd Dec) — Burke Rd, Camberwell",
+      "Thursdays at 1:30pm (Fortnightly: Starting 17th Dec) — Burke Rd, Camberwell",
       "Thursdays at 10am (Fortnightly: Starting 14th Jan) — Burke Rd, Camberwell",
       "Wednesdays at 1pm (Fortnightly: Starting 13th Jan) — Burke Rd, Camberwell",
-      "Thursdays at 12:30pm (Fortnightly: Starting 3rd Dec) — Burke Rd, Camberwell",
+      "Thursdays at 12:30pm (Fortnightly: Starting 17th Dec) — Burke Rd, Camberwell",
       "Fridays at 1:30pm (Fortnightly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Thursdays at 8am (Fortnightly: Starting 17th Dec) — Burke Rd, Camberwell",
       "Thursdays at 12:30pm (Monthly: Starting 7th Jan) — Burke Rd, Camberwell",
@@ -2488,7 +2489,7 @@ export const PRACTITIONERS_DATA = [
       "Fridays at 9am (Monthly: Starting 18th Dec) — Burke Rd, Camberwell",
       "Tuesdays at 1pm (Fortnightly: Starting 15th Dec) — Greville St, Prahran",
       "Tuesdays at 4pm (Fortnightly: Starting 19th Jan) — Greville St, Prahran",
-      "Tuesdays at 9am (Monthly: Starting 22nd Dec) — Greville St, Prahran",
+      "Tuesdays at 9am (Monthly: Starting 19th Jan) — Greville St, Prahran",
       "Tuesdays at 10am (Monthly: Starting 15th Dec) — Greville St, Prahran",
       "Tuesdays at 3pm (Monthly: Starting 8th Dec) — Greville St, Prahran",
       "Tuesdays at 4pm (Monthly: Starting 8th Dec) — Greville St, Prahran"
@@ -2850,7 +2851,7 @@ export const PRACTITIONERS_DATA = [
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Tuesdays at 7pm (Fortnightly: Starting 8th Dec)\nWednesdays at 4:30pm (Fortnightly: Starting 9th Dec)\nThursdays at 4:30pm (Fortnightly: Starting 21st Jan)\nTuesdays at 4pm (Fortnightly: Starting 12th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 10th Dec)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
+        "availability": "Tuesdays at 7pm (Fortnightly: Starting 19th Jan)\nWednesdays at 4:30pm (Fortnightly: Starting 20th Jan)\nThursdays at 4:30pm (Fortnightly: Starting 21st Jan)\nTuesdays at 4pm (Fortnightly: Starting 12th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 21st Jan)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       },
@@ -2869,11 +2870,11 @@ export const PRACTITIONERS_DATA = [
     "short_bio": "Josh is a warm, research-active clinical psychologist supporting adolescents and adults with integrative, values-based therapy for trauma, neurodiversity and emotional difficulties.",
     "availability": [
       "Tuesdays at 8pm (Weekly: Starting 8th Dec) — Telehealth",
-      "Tuesdays at 7pm (Fortnightly: Starting 8th Dec) — Burke Rd, Camberwell",
-      "Wednesdays at 4:30pm (Fortnightly: Starting 9th Dec) — Burke Rd, Camberwell",
+      "Tuesdays at 7pm (Fortnightly: Starting 19th Jan) — Burke Rd, Camberwell",
+      "Wednesdays at 4:30pm (Fortnightly: Starting 20th Jan) — Burke Rd, Camberwell",
       "Thursdays at 4:30pm (Fortnightly: Starting 21st Jan) — Burke Rd, Camberwell",
       "Tuesdays at 4pm (Fortnightly: Starting 12th Jan) — Burke Rd, Camberwell",
-      "Thursdays at 7:30pm (Fortnightly: Starting 10th Dec) — Burke Rd, Camberwell",
+      "Thursdays at 7:30pm (Fortnightly: Starting 21st Jan) — Burke Rd, Camberwell",
       "Wednesdays at 2:30pm (Monthly: Starting 20th Jan) — Burke Rd, Camberwell"
     ],
     "weekly_availability": [],
@@ -3020,7 +3021,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/belinda-pacella/",
     "locations": [
       {
-        "availability": "Thursdays at 11:30am (Fortnightly: Starting 7th Jan)\nThursdays at 8am (Monthly: Starting 18th Feb)",
+        "availability": "Thursdays at 11:30am (Fortnightly: Starting 21st Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3028,8 +3029,7 @@ export const PRACTITIONERS_DATA = [
     ],
     "last_updated": "2026-07-19",
     "availability": [
-      "Thursdays at 11:30am (Fortnightly: Starting 7th Jan) — Greville St, Prahran",
-      "Thursdays at 8am (Monthly: Starting 18th Feb) — Greville St, Prahran"
+      "Thursdays at 11:30am (Fortnightly: Starting 21st Jan) — Greville St, Prahran"
     ],
     "short_bio": "Belinda is a collaborative clinical psychologist and supervisor using relational, emotion-focused ISTDP to foster deep self-understanding, emotional resilience and lasting change.",
     "weekly_availability": [
@@ -3208,7 +3208,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/poorna-selvaraja/",
     "locations": [
       {
-        "availability": "Mondays at 10am (Fortnightly: Starting 1st Feb)\nTuesdays at 9:30am (Fortnightly: Starting 19th Jan)\nMondays at 3pm (Monthly: Starting 8th Feb)\nTuesdays at 1:30pm (Monthly: Starting 19th Jan)\nTuesdays at 9:30am (Monthly: Starting 26th Jan)\nTuesdays at 10:30am (Monthly: Starting 2nd Feb)\nTuesdays at 8:30am (Monthly: Starting 2nd Feb)",
+        "availability": "Mondays at 10am (Fortnightly: Starting 1st Feb)\nTuesdays at 9:30am (Fortnightly: Starting 19th Jan)\nMondays at 3pm (Monthly: Starting 8th Feb)\nTuesdays at 1:30pm (Monthly: Starting 16th Feb)\nTuesdays at 9:30am (Monthly: Starting 26th Jan)\nTuesdays at 10:30am (Monthly: Starting 2nd Feb)\nTuesdays at 8:30am (Monthly: Starting 2nd Feb)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3223,7 +3223,7 @@ export const PRACTITIONERS_DATA = [
       "Mondays at 10am (Fortnightly: Starting 1st Feb) — Greville St, Prahran",
       "Tuesdays at 9:30am (Fortnightly: Starting 19th Jan) — Greville St, Prahran",
       "Mondays at 3pm (Monthly: Starting 8th Feb) — Greville St, Prahran",
-      "Tuesdays at 1:30pm (Monthly: Starting 19th Jan) — Greville St, Prahran",
+      "Tuesdays at 1:30pm (Monthly: Starting 16th Feb) — Greville St, Prahran",
       "Tuesdays at 9:30am (Monthly: Starting 26th Jan) — Greville St, Prahran",
       "Tuesdays at 10:30am (Monthly: Starting 2nd Feb) — Greville St, Prahran",
       "Tuesdays at 8:30am (Monthly: Starting 2nd Feb) — Greville St, Prahran",
@@ -3556,7 +3556,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/clare-tuttleby/",
     "locations": [
       {
-        "availability": "Tuesdays at 2:30pm (Weekly: Starting 5th Jan)\nTuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nTuesdays at 5:30pm (Monthly: Starting 22nd Dec)\nMondays at 6:30pm (Monthly: Starting 21st Dec)",
+        "availability": "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nTuesdays at 5:30pm (Monthly: Starting 22nd Dec)\nMondays at 6:30pm (Monthly: Starting 21st Dec)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3576,7 +3576,6 @@ export const PRACTITIONERS_DATA = [
     ],
     "last_updated": "2026-07-19",
     "availability": [
-      "Tuesdays at 2:30pm (Weekly: Starting 5th Jan) — Greville St, Prahran",
       "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan) — Greville St, Prahran",
       "Mondays at 2:30pm (Fortnightly: Starting 4th Jan) — Greville St, Prahran",
       "Mondays at 2:30pm (Monthly: Starting 25th Jan) — Greville St, Prahran",
@@ -3928,7 +3927,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/karen-pereira-york/",
     "locations": [
       {
-        "availability": "Thursdays at 8:30am (Fortnightly: Starting 18th Feb)\nThursdays at 9:30am (Fortnightly: Starting 14th Jan)\nWednesdays at 5:30pm (Monthly: Starting 23rd Dec)\nMondays at 10:30am (Monthly: Starting 4th Jan)\nTuesdays at 2:30pm (Monthly: Starting 23rd Feb)\nTuesdays at 4:30pm (Monthly: Starting 23rd Feb)",
+        "availability": "Wednesdays at 2pm (Fortnightly: Starting 10th Feb)\nThursdays at 8:30am (Fortnightly: Starting 18th Feb)\nThursdays at 9:30am (Fortnightly: Starting 14th Jan)\nWednesdays at 5:30pm (Monthly: Starting 23rd Dec)\nMondays at 10:30am (Monthly: Starting 4th Jan)\nTuesdays at 2:30pm (Monthly: Starting 23rd Feb)\nTuesdays at 4:30pm (Monthly: Starting 23rd Feb)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3936,6 +3935,7 @@ export const PRACTITIONERS_DATA = [
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Wednesdays at 2pm (Fortnightly: Starting 10th Feb) — Greville St, Prahran",
       "Thursdays at 8:30am (Fortnightly: Starting 18th Feb) — Greville St, Prahran",
       "Thursdays at 9:30am (Fortnightly: Starting 14th Jan) — Greville St, Prahran",
       "Wednesdays at 5:30pm (Monthly: Starting 23rd Dec) — Greville St, Prahran",
@@ -4297,6 +4297,6 @@ export const PRACTITIONERS_DATA = [
     "photo_b64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNmNWVkZjIiLz48dGV4dCB4PSI4MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmaWxsPSIjNzQ0NTY1Ij5BQTwvdGV4dD48L3N2Zz4="
   }
 ];
-export const AVAILABILITY_IMPORT_WINDOW = {"today":"2026-12-02","days":84,"weeks":12,"label":"12-week","from":"2026-12-03T00:00:00","to":"2027-02-24T23:59:59"};
+export const AVAILABILITY_IMPORT_WINDOW = {"today":"2026-12-03","days":84,"weeks":12,"label":"12-week","from":"2026-12-04T00:00:00","to":"2027-02-25T23:59:59"};
 export const practitionersData = PRACTITIONERS_DATA;
-export const AVAILABILITY_LAST_UPDATED = "2 Dec 2026 9:10am";
+export const AVAILABILITY_LAST_UPDATED = "3 Dec 2026 6:05am";
