@@ -56,7 +56,26 @@ interface MatchResult {
   ai_powered: boolean;
 }
 
-const NETLIFY_BASE = 'https://pc-prac-availability.netlify.app';
+const NETLIFY_BASE = typeof window !== 'undefined' && window.location.hostname === 'pc-prac-availability.netlify.app'
+  ? '' : 'https://pc-prac-availability.netlify.app';
+
+async function intakeRequest(endpoint: string, payload: object) {
+  let response: Response;
+  try {
+    response = await fetch(`${NETLIFY_BASE}/.netlify/functions/${endpoint}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+    });
+  } catch {
+    throw new Error('Could not reach the intake service. Your pasted notes have been kept. Please try the bookmarked Netlify app or retry shortly.');
+  }
+  const raw = await response.text();
+  let data: any;
+  try { data = JSON.parse(raw); } catch {
+    throw new Error(`The intake service returned an unexpected response (${response.status}). Your notes have been kept; please retry shortly.`);
+  }
+  if (!response.ok || data.error) throw new Error(data.error || `Intake service request failed (${response.status}). Please retry shortly.`);
+  return data;
+}
 
 const scoreColor = (score: string) => {
   if (score === 'Strong') return '#2e7d32';
@@ -89,6 +108,7 @@ export default function IntakeTab() {
     const ext = file.name.split('.').pop()?.toLowerCase();
 
     try {
+      if (file.size > 4 * 1024 * 1024) throw new Error('Please use a file smaller than 4 MB, or paste the document text instead.');
       if (ext === 'txt' || file.type === 'text/plain') {
         // TXT: read client-side
         const content = await new Promise<string>((resolve, reject) => {
@@ -106,12 +126,7 @@ export default function IntakeTab() {
         let binary = '';
         for (let i = 0; i < bytes.byteLength; i++) binary += String.fromCharCode(bytes[i]);
         const base64 = btoa(binary);
-        const res = await fetch(`${NETLIFY_BASE}/.netlify/functions/extract-text`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ fileBase64: base64, fileType: 'pdf' }),
-        });
-        const data = await res.json();
+        const data = await intakeRequest('extract-text', { fileBase64: base64, fileType: 'pdf' });
         if (data.error) {
           setFileError(`Extraction failed: ${data.error}`);
         } else {
@@ -125,12 +140,7 @@ export default function IntakeTab() {
         let binary2 = '';
         for (let i = 0; i < bytes2.byteLength; i++) binary2 += String.fromCharCode(bytes2[i]);
         const base64 = btoa(binary2);
-        const res = await fetch(`${NETLIFY_BASE}/.netlify/functions/extract-text`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ fileBase64: base64, fileType: 'docx' }),
-        });
-        const data = await res.json();
+        const data = await intakeRequest('extract-text', { fileBase64: base64, fileType: 'docx' });
         if (data.error) {
           setFileError(`Extraction failed: ${data.error}`);
         } else {
@@ -138,7 +148,7 @@ export default function IntakeTab() {
           setIntakeType('form');
         }
       } else {
-        setFileError('Unsupported file type. Please upload a PDF, DOCX, or TXT file.');
+        setFileError(ext === 'doc' ? 'Older .doc files are not supported. Please save as .docx or PDF, or paste the text.' : 'Unsupported file type. Please upload a PDF, DOCX, or TXT file.');
       }
     } catch (e: any) {
       setFileError(e.message || 'Failed to extract text from file');
@@ -155,12 +165,7 @@ export default function IntakeTab() {
     setResult(null);
     setError('');
     try {
-      const res = await fetch(`${NETLIFY_BASE}/.netlify/functions/match-intake`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text, intake_type: intakeType }),
-      });
-      const data = await res.json();
+      const data = await intakeRequest('match-intake', { text, intake_type: intakeType });
       if (data.error) {
         setError(data.error);
       } else {
@@ -326,7 +331,7 @@ export default function IntakeTab() {
         <div style={{ marginTop: 16, padding: 16, background: '#ffeaea', borderRadius: 8, color: '#c00', fontSize: 13 }}>
           <strong>⚠️ Matching unavailable</strong>
           <div style={{ marginTop: 6, color: '#800' }}>
-            Matching service error. Please try again or contact your Tasklet agent.
+            {error}
           </div>
           <details style={{ marginTop: 8 }}>
             <summary style={{ cursor: 'pointer', color: '#a00', fontSize: 12 }}>Technical detail</summary>
@@ -536,7 +541,7 @@ function SummaryDisplay({ summary }: { summary: IntakeSummary }) {
             ))}
           </div>
         ) : (
-          <div style={{ fontSize: 13, color: '#2e7d32' }}>✓ Nil identified</div>
+          <div style={{ fontSize: 13, color: '#856404' }}>No keyword flags detected. Safety screening is not verified; staff review is required.</div>
         )}
       </SummarySection>
 
@@ -761,7 +766,7 @@ function buildSummaryText(s: IntakeSummary): string {
     if (s.risk_substances) lines.push(`  Substances: ${s.risk_substances}`);
     if (s.risk_other) lines.push(`  Other: ${s.risk_other}`);
   } else {
-    lines.push('  Nil identified');
+    lines.push('  No keyword flags detected. Safety screening is not verified; staff review is required.');
   }
 
   lines.push('');

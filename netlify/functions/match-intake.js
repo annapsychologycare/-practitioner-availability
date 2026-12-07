@@ -72,13 +72,20 @@ function detectModality(textLower) {
 
 function checkAgeRange(clientAge, ageRange) {
   if (!ageRange || !clientAge) return true;
-  const minMatch = ageRange.match(/(\d+)\+/);
-  if (minMatch && clientAge < parseInt(minMatch[1])) return false;
-  const rangeMatch = ageRange.match(/(\d+)\s*[-–]\s*(\d+)/);
-  if (rangeMatch) {
-    if (clientAge < parseInt(rangeMatch[1]) || clientAge > parseInt(rangeMatch[2])) return false;
-  }
-  return true;
+  // CRM multi-select values are arrays, e.g. ["18 Yrs +", "25 Yrs +"].
+  // Each entry is an accepted alternative, not an additional minimum age.
+  const entries = Array.isArray(ageRange) ? ageRange : [ageRange];
+  const ranges = entries.flatMap(entry => {
+    const label = String(entry || '').trim();
+    const range = label.match(/(\d+)\s*[-–]\s*(\d+)/);
+    if (range) return [[Number(range[1]), Number(range[2])]];
+    const minimum = label.match(/(\d+)\s*(?:years?|yrs?)?\s*\+/i);
+    if (minimum) return [[Number(minimum[1]), Infinity]];
+    const under = label.match(/under\s*(\d+)/i);
+    if (under) return [[0, Number(under[1]) - 1]];
+    return [];
+  });
+  return !ranges.length || ranges.some(([min, max]) => clientAge >= min && clientAge <= max);
 }
 
 function extractSummary(text, textLower) {
@@ -397,7 +404,9 @@ Paragraph 4 (closing): "Below are the practitioners we feel may be a good fit fo
 
 IMPORTANT — IF ISTDP WAS REQUESTED BUT NOT MATCHED: If the client specifically requested ISTDP and an ISTDP note is provided in the user message, paragraph 3 MUST acknowledge this. For example: "We understand you expressed a strong preference for ISTDP. Unfortunately, [explain the specific reason from the ISTDP note]. We've matched you with practitioners who offer [name relevant modalities] which are well-suited to your needs." Do NOT silently ignore an ISTDP preference — always acknowledge it and explain the substitution.
 
-Keep it human and warm but professional. Mirror the language from the intake — use their words where possible. 3–4 sentences total across paragraphs 2–3. Do NOT mention practitioner names.`;
+Keep it human and warm but professional. Mirror the language from the intake — use their words where possible. 3–4 sentences total across paragraphs 2–3. Do NOT mention practitioner names.
+
+FACTUAL AND SAFETY OVERRIDES: These override any conflicting example above. Do not estimate age, infer sex/gender from names or pronouns, invent diagnoses, or infer an absence of supports from missing information. Use "Not provided" or "Not discussed" where appropriate. Distinguish historical self-harm, suicide attempts, and current suicidal thoughts/intent; denial of past attempts does not establish current safety. If current screening is missing, explicitly state "Current safety screening not completed/not documented — staff clarification required." Do not automatically declare private practice suitability or safety cleared; suitability remains for clinician/staff review. Keep risk history and clinical safety details out of the client email intro. Practitioner recommendations are tentative staff-review suggestions, not confirmed suitability or bookings.`;
 
   try {
     const requestBody = JSON.stringify({
@@ -430,11 +439,12 @@ Keep it human and warm but professional. Mirror the language from the intake —
           if (res.statusCode !== 200) {
             reject(new Error(`OpenAI HTTP ${res.statusCode}: ${body.slice(0, 200)}`));
           } else {
-            resolve(JSON.parse(body));
+            try { resolve(JSON.parse(body)); } catch { reject(new Error('Invalid summary response')); }
           }
         });
       });
       req.on('error', reject);
+      req.setTimeout(20000, () => req.destroy(new Error('Summary service timed out')));
       req.write(requestBody);
       req.end();
     });
@@ -635,7 +645,7 @@ exports.handler = async (event) => {
 
   try {
     const { text } = JSON.parse(event.body || '{}');
-    if (!text) return { statusCode: 400, body: JSON.stringify({ error: 'No text provided' }) };
+    if (typeof text !== 'string' || !text.trim()) return { statusCode: 400, headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify({ error: 'Please paste intake notes before matching.' }) };
 
     const dataPath = path.join(__dirname, 'practitioners-data.json');
     const practitioners = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
