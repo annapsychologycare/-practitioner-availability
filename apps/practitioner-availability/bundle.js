@@ -32868,7 +32868,7 @@ Please note: There are inherent confidentiality risks in communicating by email.
             }),
             /* @__PURE__ */ jsx_runtime9.jsx("p", {
               style: { color: "#666", fontSize: 13, marginBottom: 20 },
-              children: "Ranked by match strength based on presentations, client preferences, and current availability."
+              children: "Profile-based suggestions for staff review—not confirmed clinical suitability. Check practitioner type, requested location, days, start date and weekly/fortnightly frequency before selecting. Cards may include monthly-only or otherwise unsuitable times; those are not offers matching the client’s requirements."
             }),
             /* @__PURE__ */ jsx_runtime9.jsx("div", {
               style: { display: "flex", flexDirection: "column", gap: 20 },

@@ -171,6 +171,7 @@ function extractSummary(text, textLower) {
   // Client name
   let client_name = null;
   const namePatterns = [
+    /^(?:client|patient|name)[ \t]*:[ \t]*([A-Z][a-zA-Z'-]+(?:[ \t]+[A-Z][a-zA-Z'-]+)?)[ \t]*\r?$/im,
     // Structured notes: "Client: Daniel Smith" / "Name: Daniel"
     /(?:client|patient|name)[:\s]+([A-Z][a-zA-Z'-]+(?:\s+[A-Z][a-zA-Z'-]+)?)/,
     /(?:referral\s+for)[:\s]+([A-Z][a-zA-Z'-]+(?:\s+[A-Z][a-zA-Z'-]+)?)/,
@@ -509,18 +510,18 @@ function scorePractitioner(p, summary, textLower) {
 
   // 1. Clinician gender preference — strong signal
   if (summary.gender) {
-    const prefFemale = summary.gender.includes('female');
-    const prefMale = summary.gender.includes('male');
+    const prefFemale = /\bfemale\b/i.test(summary.gender);
+    const prefMale = /\bmale\b/i.test(summary.gender);
     const pracGender = (p.gender || '').toLowerCase();
-    if (prefFemale && pracGender.includes('female')) {
+    if (prefFemale && pracGender === 'female') {
       score += 3;
       reasons.push('Female clinician as requested');
-    } else if (prefMale && pracGender.includes('male')) {
+    } else if (prefMale && pracGender === 'male') {
       score += 3;
       reasons.push('Male clinician as requested');
-    } else if (prefFemale && !pracGender.includes('female')) {
+    } else if (prefFemale && pracGender !== 'female') {
       score -= 8;
-    } else if (prefMale && !pracGender.includes('male')) {
+    } else if (prefMale && pracGender !== 'male') {
       score -= 8;
     }
   }
@@ -659,7 +660,11 @@ exports.handler = async (event) => {
 
     const textLower = text.toLowerCase();
     const summary = extractSummary(text, textLower);
-    const scored = active.map(p => scorePractitioner(p, summary, textLower));
+    // Do not turn an explicit clinician-gender preference into its opposite.
+    const preferred = active.filter(p => !summary.gender ||
+      (/\bfemale\b/i.test(summary.gender) ? (p.gender || '').toLowerCase() === 'female' :
+      /\bmale\b/i.test(summary.gender) ? (p.gender || '').toLowerCase() === 'male' : true));
+    const scored = preferred.map(p => scorePractitioner(p, summary, textLower));
     scored.sort((a, b) => b.score - a.score);
 
     // Top 4, excluding extreme negatives (age/gender disqualified)

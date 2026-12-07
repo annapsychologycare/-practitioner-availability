@@ -378,7 +378,7 @@ export default function IntakeTab() {
           {/* Matches section */}
           <h3 style={{ color: COLORS.darkPurple, marginBottom: 4, fontSize: 18 }}>🎯 Suggested Practitioners</h3>
           <p style={{ color: '#666', fontSize: 13, marginBottom: 20 }}>
-            Ranked by match strength based on presentations, client preferences, and current availability.
+            Profile-based suggestions for staff review—not confirmed clinical suitability. Check practitioner type, requested location, days, start date and weekly/fortnightly frequency before selecting. Cards may include monthly-only or otherwise unsuitable times; those are not offers matching the client’s requirements.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
