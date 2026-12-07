@@ -21284,7 +21284,7 @@ Throughout our time together, rest assured that I understand and respect the tru
       link_to_bio: "https://psychologycare.com.au/chiara-killey/",
       locations: [
         {
-          availability: `Saturdays at 12pm (Weekly: Starting 26th Dec)
+          availability: `Saturdays at 12pm (Weekly: Starting 2nd Jan)
 Saturdays at 10am (Fortnightly: Starting 2nd Jan)
 Saturdays at 11am (Monthly: Starting 9th Jan)`,
           weekly_availability: [],
@@ -21294,7 +21294,7 @@ Saturdays at 11am (Monthly: Starting 9th Jan)`,
       ],
       last_updated: "2026-07-19",
       availability: [
-        "Saturdays at 12pm (Weekly: Starting 26th Dec) — Telehealth",
+        "Saturdays at 12pm (Weekly: Starting 2nd Jan) — Telehealth",
         "Saturdays at 10am (Fortnightly: Starting 2nd Jan) — Telehealth",
         "Saturdays at 11am (Monthly: Starting 9th Jan) — Telehealth"
       ],
@@ -23488,7 +23488,7 @@ Alongside his clinical wo`,
     }
   ];
   var AVAILABILITY_IMPORT_WINDOW = { today: "2026-12-08", days: 84, weeks: 12, label: "12-week", from: "2026-12-09T00:00:00", to: "2027-03-02T23:59:59" };
-  var AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am";
+  var AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am (full refresh); Chiara only: 8 Dec 2026 8:47am";
 
   // utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {

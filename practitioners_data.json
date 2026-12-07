@@ -2284,7 +2284,7 @@
     "link_to_bio": "https://psychologycare.com.au/chiara-killey/",
     "locations": [
       {
-        "availability": "Saturdays at 12pm (Weekly: Starting 26th Dec)\nSaturdays at 10am (Fortnightly: Starting 2nd Jan)\nSaturdays at 11am (Monthly: Starting 9th Jan)",
+        "availability": "Saturdays at 12pm (Weekly: Starting 2nd Jan)\nSaturdays at 10am (Fortnightly: Starting 2nd Jan)\nSaturdays at 11am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Telehealth"
@@ -2292,7 +2292,7 @@
     ],
     "last_updated": "2026-07-19",
     "availability": [
-      "Saturdays at 12pm (Weekly: Starting 26th Dec) — Telehealth",
+      "Saturdays at 12pm (Weekly: Starting 2nd Jan) — Telehealth",
       "Saturdays at 10am (Fortnightly: Starting 2nd Jan) — Telehealth",
       "Saturdays at 11am (Monthly: Starting 9th Jan) — Telehealth"
     ],

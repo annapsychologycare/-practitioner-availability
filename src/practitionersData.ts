@@ -2284,7 +2284,7 @@ export const PRACTITIONERS_DATA = [
     "link_to_bio": "https://psychologycare.com.au/chiara-killey/",
     "locations": [
       {
-        "availability": "Saturdays at 12pm (Weekly: Starting 26th Dec)\nSaturdays at 10am (Fortnightly: Starting 2nd Jan)\nSaturdays at 11am (Monthly: Starting 9th Jan)",
+        "availability": "Saturdays at 12pm (Weekly: Starting 2nd Jan)\nSaturdays at 10am (Fortnightly: Starting 2nd Jan)\nSaturdays at 11am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Telehealth"
@@ -2292,7 +2292,7 @@ export const PRACTITIONERS_DATA = [
     ],
     "last_updated": "2026-07-19",
     "availability": [
-      "Saturdays at 12pm (Weekly: Starting 26th Dec) — Telehealth",
+      "Saturdays at 12pm (Weekly: Starting 2nd Jan) — Telehealth",
       "Saturdays at 10am (Fortnightly: Starting 2nd Jan) — Telehealth",
       "Saturdays at 11am (Monthly: Starting 9th Jan) — Telehealth"
     ],
@@ -4292,4 +4292,4 @@ export const PRACTITIONERS_DATA = [
 ];
 export const AVAILABILITY_IMPORT_WINDOW = {"today":"2026-12-08","days":84,"weeks":12,"label":"12-week","from":"2026-12-09T00:00:00","to":"2027-03-02T23:59:59"};
 export const practitionersData = PRACTITIONERS_DATA;
-export const AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am";
+export const AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am (full refresh); Chiara only: 8 Dec 2026 8:47am";
