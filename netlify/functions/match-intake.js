@@ -225,6 +225,14 @@ function extractSummary(text, textLower) {
   for (const [modality, keywords] of Object.entries(MODALITY_KEYWORDS)) {
     if (keywords.some(kw => textLower.includes(kw))) allModalities.push(modality);
   }
+  // Retain explicit IFS qualifications instead of reducing them to bare IFS.
+  const ifsIndex = allModalities.indexOf('IFS');
+  if (ifsIndex >= 0) {
+    const family = '(?:ifs|internal family systems|parts work)';
+    const qualifier = '(?:level[\\s-]*[123](?:\\s+certified)?|certified(?:\\s+level[\\s-]*[123])?|informed)';
+    const qualified = textLower.match(new RegExp(`${family}[\\s():/–—-]{0,12}(${qualifier})|(${qualifier})[\\s():/–—-]{0,12}${family}`, 'i'));
+    if (qualified) allModalities[ifsIndex] = `IFS ${qualified[1] || qualified[2]}`;
+  }
   const modality_preference = allModalities.length ? allModalities.join(', ') : null;
 
   // Therapy style preference
@@ -350,6 +358,8 @@ async function generateAISummary(text, matchedPractitioners = [], istdp_note = n
   if (!apiKey) return null;
 
   const systemPrompt = `You are an intake coordinator at PsychologyCare, a psychology practice in Melbourne, Australia. You process intake call transcripts or notes and produce a formal clinical intake note (for the practitioner's client file) plus a warm client email intro.
+
+IFS qualifications: only Dr Krista De Castella, Niloo Danaei, Brigid Blanckenberg and Ruby Bouhadana are approved IFS-certified practitioners. IFS-informed or general IFS practice is NOT certification or Level 1 training. Never imply other matched practitioners are certified. Do not infer any other modality certification from a general modality listing.
 
 Return a JSON object with exactly two fields: "display_summary" and "email_intro".
 
@@ -504,6 +514,19 @@ function getAvailabilityNote(p) {
   return slots.join('; ');
 }
 
+const IFS_CERTIFIED_PRACTITIONERS = ['Dr Krista De Castella', 'Niloo Danaei', 'Brigid Blanckenberg', 'Ruby Bouhadana'];
+function matchesIFSRequest(p, requested) {
+  const tier = s => {
+    const text = s.toLowerCase();
+    if (/\binformed\b/.test(text)) return 'informed';
+    const level = text.match(/\blevel[\s-]*(\d+)\b/)?.[1];
+    return [level ? `level-${level}` : '', /\bcertified\b|\bcertification\b/.test(text) ? 'certified' : ''].filter(Boolean).join('-');
+  };
+  if (/\bcertified\b|\bcertification\b/i.test(requested) && !IFS_CERTIFIED_PRACTITIONERS.includes(p.name)) return false;
+  const required = tier(requested);
+  return (Array.isArray(p.modalities) ? p.modalities : []).some(m => /\binternal family systems\b|\bifs\b/i.test(m) && (!required || tier(m) === required || (required === 'certified' && /certified$/.test(tier(m)))));
+}
+
 function scorePractitioner(p, summary, textLower) {
   let score = 0;
   const reasons = [];
@@ -601,7 +624,11 @@ function scorePractitioner(p, summary, textLower) {
     const pracModalities = (Array.isArray(p.modalities) ? p.modalities : []).join(' ').toLowerCase();
     // Handle comma-separated list of requested modalities
     const requestedModalities = summary.modality_preference.split(',').map(m => m.trim().toLowerCase());
-    const matchedModalities = requestedModalities.filter(m => pracModalities.includes(m));
+    const isIFS = m => /\binternal family systems\b|\bifs\b|\bparts work\b/i.test(m);
+    const qualifiedIFS = requestedModalities.filter(m => isIFS(m) && /\binformed\b|\blevel[\s-]*\d|\bcertified\b|\bcertification\b/i.test(m));
+    // An explicitly qualified request cannot be compensated by unrelated scores.
+    if (qualifiedIFS.some(m => !matchesIFSRequest(p, m))) return { practitioner: p, score: -1000, reasons: ['Requested IFS qualification not listed/approved'] };
+    const matchedModalities = requestedModalities.filter(m => isIFS(m) ? matchesIFSRequest(p, m) : pracModalities.includes(m));
     if (matchedModalities.length > 0) {
       score += 8; // Strong bonus — client explicitly asked for this modality
       reasons.push(`Uses ${matchedModalities.map(m => m.toUpperCase()).join(', ')}`);
@@ -654,6 +681,8 @@ exports.handler = async (event) => {
     // Active practitioners only — no referral-only, no closed books
     const active = practitioners.filter(p => {
       if (p.referral_only) return false;
+      // Certification does not override Anna's existing intake pause.
+      if (p.intake_availability_notes_paused) return false;
       const alert = (p.alert || '').toLowerCase();
       return !alert.includes('not taking') && !alert.includes('closed') && !alert.includes('books closed');
     });

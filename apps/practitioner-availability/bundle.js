@@ -12950,7 +12950,7 @@
         return [level ? `level-${level}` : "", /\bcertified\b|\bcertification\b/.test(text) ? "certified" : ""].filter(Boolean).join("-");
       };
       const required = tier(selected);
-      return entries.some((m) => isIFS(m) && (!required || tier(m) === required));
+      return entries.some((m) => isIFS(m) && (!required || tier(m) === required || required === "certified" && /certified$/.test(tier(m))));
     }
     const key = selected.toLowerCase().replace(/^emdr.*/, "eye movement").replace(/^humanistic.*/, "humanistic").replace(/^trauma-informed.*/, "trauma").replace(/^intensive short.term dynamic.*/, "intensive short");
     return key.length > 15 && entries.join(" ").toLowerCase().includes(key);
