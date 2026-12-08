@@ -11,12 +11,17 @@ import { KRISTA_NAME, INTEGRATION_PRESENTATION, hasKristaClinicalSpecificity, is
 import { isKristaIntakePaused, suppressKristaIntake } from './utils/practitionerIntakePause';
 import { matchesPresentation, matchesModality, selectedCriteriaBreakdown } from './utils/selectedCriteria';
 
+import { KeywordSearch } from './components/KeywordSearch';
+import { keywordBreakdown, buildKeywordSuggestions } from './utils/keywordSearch';
+import { CANONICAL_PRESENTATIONS, CANONICAL_MODALITIES } from './constants';
+
 interface Props {
   practitioners: Practitioner[];
 }
 
 interface Filters {
   keyword: string;
+  keywordMatchAll?: boolean;
   locations: string[];
   locationMatchAll: boolean;
   gender: string;
@@ -281,17 +286,11 @@ export function scoreMatch(p: Practitioner, filters: Filters): number {
   if (p.name===KRISTA_NAME && filters.modalities.some(m=>/\(EMDR\)/i.test(m)) &&
       (filters.modalitiesMatchAll || filters.modalities.length===1) &&
       (!filters.nonComplexEmdrConfirmed || filters.presentations.some(p=>/complex|dissociat|developmental|childhood/i.test(p)))) return -1;
-  const kw = filters.keyword.trim().toLowerCase();
   let score = 0;
-
-  if (kw) {
-    const safeStr = (v: any): string => (v == null ? "" : typeof v === "string" ? v : Array.isArray(v) ? v.join(" ") : String(v));
-    const searchText = [p.name, p.presentations, p.modalities, p.title, p.therapist_type, p.languages, p.religions_groups, (p as any).style].map(safeStr).join(" ").toLowerCase();
-    const words = kw.split(/\s+/);
-    const matches = words.filter(w => searchText.includes(w)).length;
-    if (matches === 0) return -1;
-    const presMatches = words.filter(w => safeStr(p.presentations).toLowerCase().includes(w)).length;
-    score += matches + presMatches * 2;
+  const keywords = keywordBreakdown(p, filters.keyword);
+  if (keywords.total) {
+    if ((filters.keywordMatchAll !== false && keywords.notListed.length) || !keywords.matched.length) return -1;
+    score += keywords.matched.length * 3;
   }
 
   const pLocs = p.locations || [];
@@ -465,6 +464,7 @@ interface CardProps {
   gateClientType: string;
   selectedPresentations: string[];
   selectedModalities: string[];
+  keyword?: string;
   diaryVerified?: boolean;
   onDiaryVerify?: (verified:boolean)=>void;
 }
@@ -483,7 +483,7 @@ function parseAvailabilityColumns(text: string | string[]): { weekly: string[]; 
   return { weekly, fortnightly, monthly };
 }
 
-const PractitionerCard: React.FC<CardProps> = ({ p, locationFilter, isSelected, onToggleSelect, includeMonthly, gateClientType, selectedPresentations, selectedModalities, diaryVerified=false, onDiaryVerify }) => {
+const PractitionerCard: React.FC<CardProps> = ({ p, locationFilter, isSelected, onToggleSelect, includeMonthly, gateClientType, selectedPresentations, selectedModalities, keyword="", diaryVerified=false, onDiaryVerify }) => {
   const [expanded, setExpanded] = useState(false);
   const [copied, setCopied] = useState(false);
 
@@ -547,9 +547,15 @@ const PractitionerCard: React.FC<CardProps> = ({ p, locationFilter, isSelected, 
           </div>
         </div>
 
-        {(selectedPresentations.length > 0 || selectedModalities.length > 0) && (
+        {(keyword || selectedPresentations.length > 0 || selectedModalities.length > 0) && (
           <div className="rounded-lg border border-base-300 p-3 mt-2 space-y-2 text-sm" data-staff-criteria aria-label="Selected criteria matched — staff only">
             <div className="text-xs font-semibold text-base-content/50">STAFF ONLY — selected profile criteria</div>
+            {keyword && (()=>{const breakdown=keywordBreakdown(p,keyword);return <div data-keyword-breakdown>
+              <div className="font-semibold">Keywords matched ({breakdown.matched.length} of {breakdown.total})</div>
+              <div><span className="font-medium">Searched:</span> {[...breakdown.matched,...breakdown.notListed].join('; ')}</div>
+              <div><span className="font-medium">Matched:</span> {breakdown.matched.join('; ') || 'None'}</div>
+              {breakdown.notListed.length>0 && <div className="text-base-content/60"><span className="font-medium">Not listed in profile:</span> {breakdown.notListed.join('; ')}</div>}
+            </div>;})()}
             {[
               { label: 'Presentations', value: p.presentations, selected: selectedPresentations, matches: matchesPresentation },
               { label: 'Modalities', value: p.modalities, selected: selectedModalities, matches: (value: unknown, selected: string) => matchesModality(value, selected, p.name) },
@@ -775,6 +781,9 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
   const gateExcludeFemaleOnly = gateClientGender === "Male" || gateClientGender === "Non-binary / Other";
 
   const [keyword, setKeyword] = useState("");
+  const [keywordMatchAll, setKeywordMatchAll] = useState(true);
+  const [keywordReset, setKeywordReset] = useState(0);
+  const keywordOptions = useMemo(()=>buildKeywordSuggestions(practitioners, [...CANONICAL_PRESENTATIONS, ...CANONICAL_MODALITIES]),[practitioners]);
   const [selectedLocations, setSelectedLocations] = useState<string[]>([]);
   const [locationMatchAll, setLocationMatchAll] = useState(false);
   const [gender, setGender] = useState("");
@@ -801,19 +810,19 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
   const [cannotUseKristaSlots, setCannotUseKristaSlots] = useState(false);
   const [nonComplexEmdrConfirmed, setNonComplexEmdrConfirmed] = useState(false);
   const [kristaDiaryVerified, setKristaDiaryVerified] = useState(false);
-  useEffect(()=>{setKristaDiaryVerified(false);},[gateClientType,gateAgeRep,gateExcludeFemaleOnly,keyword,selectedLocations,locationMatchAll,gender,clientType,therapistType,afterHours,hasAvailability,includeMonthly,selectedPresentations,presentationsMatchAll,selectedModalities,modalitiesMatchAll,selectedStyles,stylesMatchAll,selectedBillingTypes,clientAge,selectedPractitionerNames,selectedAvailabilityTypes,selectedDays,daysMatchAll,cannotUseKristaSlots,nonComplexEmdrConfirmed]);
+  useEffect(()=>{setKristaDiaryVerified(false);},[gateClientType,gateAgeRep,gateExcludeFemaleOnly,keyword, keywordMatchAll,selectedLocations,locationMatchAll,gender,clientType,therapistType,afterHours,hasAvailability,includeMonthly,selectedPresentations,presentationsMatchAll,selectedModalities,modalitiesMatchAll,selectedStyles,stylesMatchAll,selectedBillingTypes,clientAge,selectedPractitionerNames,selectedAvailabilityTypes,selectedDays,daysMatchAll,cannotUseKristaSlots,nonComplexEmdrConfirmed]);
 
   const allPractitionerNames = useMemo(() => practitioners.map(p => p.name).sort(), [practitioners]);
 
   const results = useMemo(() => {
-    const filters: Filters = { keyword, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: selectedAvailabilityTypes, days: selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
+    const filters: Filters = { keyword, keywordMatchAll, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: selectedAvailabilityTypes, days: selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
     return practitioners
       .filter(p => !(p as any).referral_only)
       .filter(p => p.name !== KRISTA_NAME || !cannotUseKristaSlots)
       .map(p => ({ p, score: scoreMatch(p, filters) }))
       .filter(item => item.score >= 0)
       .sort((a, b) => b.score - a.score || a.p.name.localeCompare(b.p.name));
-  }, [practitioners, keyword, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
+  }, [practitioners, keyword, keywordMatchAll, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
 
   // Reuse ordinary clinical/demographic filters; relax only confirmed-slot constraints.
   // No keyword inference of EMDR complexity, and no generic-trauma contact matching.
@@ -822,14 +831,14 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
     if (!gateComplete || !hasKristaClinicalSpecificity(selectedModalities, selectedPresentations, nonComplexEmdrConfirmed, modalitiesMatchAll)) return null;
     const p=practitioners.find(p=>isKristaIndividualEligible(p,gateClientType,gateAgeRep,gateExcludeFemaleOnly));
     if (!p || (!cannotUseKristaSlots && results.some(r=>r.p.name===KRISTA_NAME))) return null;
-    const clinical: Filters={keyword,locations:selectedLocations,locationMatchAll,gender,clientType,therapistType,afterHours:false,hasAvailability:false,includeMonthly,presentations:selectedPresentations,presentationsMatchAll,modalities:selectedModalities,modalitiesMatchAll,styles:selectedStyles,stylesMatchAll,billingTypes:selectedBillingTypes,clientAge,practitionerNames:selectedPractitionerNames,availabilityTypes:[],days:[],daysMatchAll:false,gateClientType,gateAgeRep,gateExcludeFemaleOnly,nonComplexEmdrConfirmed};
+    const clinical: Filters={keyword, keywordMatchAll,locations:selectedLocations,locationMatchAll,gender,clientType,therapistType,afterHours:false,hasAvailability:false,includeMonthly,presentations:selectedPresentations,presentationsMatchAll,modalities:selectedModalities,modalitiesMatchAll,styles:selectedStyles,stylesMatchAll,billingTypes:selectedBillingTypes,clientAge,practitionerNames:selectedPractitionerNames,availabilityTypes:[],days:[],daysMatchAll:false,gateClientType,gateAgeRep,gateExcludeFemaleOnly,nonComplexEmdrConfirmed};
     return scoreMatch(p,clinical)>=0?p:null;
-  },[practitioners,gateComplete,selectedModalities,selectedPresentations,nonComplexEmdrConfirmed,gateClientType,gateAgeRep,gateExcludeFemaleOnly,cannotUseKristaSlots,results,keyword,selectedLocations,locationMatchAll,gender,clientType,therapistType,includeMonthly,presentationsMatchAll,modalitiesMatchAll,selectedStyles,stylesMatchAll,selectedBillingTypes,clientAge,selectedPractitionerNames]);
+  },[practitioners,gateComplete,selectedModalities,selectedPresentations,nonComplexEmdrConfirmed,gateClientType,gateAgeRep,gateExcludeFemaleOnly,cannotUseKristaSlots,results,keyword, keywordMatchAll,selectedLocations,locationMatchAll,gender,clientType,therapistType,includeMonthly,presentationsMatchAll,modalitiesMatchAll,selectedStyles,stylesMatchAll,selectedBillingTypes,clientAge,selectedPractitionerNames]);
 
   const clearFilters = () => {
     setCannotUseKristaSlots(false); setNonComplexEmdrConfirmed(false);
     setKristaDiaryVerified(false);
-    setKeyword(""); setSelectedLocations([]); setLocationMatchAll(false); setGender(""); setClientType("");
+    setKeyword(""); setKeywordMatchAll(true); setKeywordReset(n=>n+1); setSelectedLocations([]); setLocationMatchAll(false); setGender(""); setClientType("");
     setTherapistType(""); setAfterHours(false); setHasAvailability(false);
     setSelectedPresentations([]); setPresentationsMatchAll(false);
     setSelectedModalities([]); setModalitiesMatchAll(false);
@@ -990,17 +999,7 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
       <div className="card bg-white shadow-sm border mb-6" style={{ borderColor: "#CDA8BA" }}>
         <div className="card-body p-4">
           <h2 className="font-bold text-lg mb-3">Search and Filter</h2>
-          <div className="mb-3">
-            <label className="label label-text font-semibold pb-1">Keywords</label>
-            <input
-              type="text"
-              placeholder="e.g. trauma, EMDR, anxiety, LGBTQ, eating disorder..."
-              className="input input-bordered w-full"
-              value={keyword}
-              onChange={e => setKeyword(e.target.value)}
-            />
-            <div className="text-xs text-base-content/50 mt-1">Searches presentations, modalities, name and specialty</div>
-          </div>
+          <KeywordSearch key={keywordReset} value={keyword} onChange={setKeyword} options={keywordOptions} matchAll={keywordMatchAll} onMatchAll={setKeywordMatchAll} />
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mb-3">
             <div>
               <div className="flex items-center justify-between mb-1">
@@ -1239,6 +1238,7 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
                 gateClientType={gateClientType}
                 selectedPresentations={selectedPresentations}
                 selectedModalities={selectedModalities}
+                keyword={keyword}
                 diaryVerified={item.p.name===KRISTA_NAME && kristaDiaryVerified}
                 onDiaryVerify={verified=>{setKristaDiaryVerified(verified);if(!verified)setSelectedNames(n=>n.filter(x=>x!==KRISTA_NAME));}}
               />

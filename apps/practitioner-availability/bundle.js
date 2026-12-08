@@ -25,9 +25,9 @@
     mod
   ));
 
-  // ../../../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
+  // ../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
   var require_react_production_min = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js"(exports) {
+    "../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js"(exports) {
       "use strict";
       var l = Symbol.for("react.element");
       var n = Symbol.for("react.portal");
@@ -298,9 +298,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react/index.js
+  // ../../tmp/prac-vite-build/node_modules/react/index.js
   var require_react = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react/index.js"(exports, module) {
+    "../../tmp/prac-vite-build/node_modules/react/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_react_production_min();
@@ -310,9 +310,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js
+  // ../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js
   var require_react_jsx_runtime_production_min = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
+    "../../tmp/prac-vite-build/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
       "use strict";
       var f = require_react();
       var k = Symbol.for("react.element");
@@ -335,9 +335,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js
+  // ../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js
   var require_jsx_runtime = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js"(exports, module) {
+    "../../tmp/prac-vite-build/node_modules/react/jsx-runtime.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_react_jsx_runtime_production_min();
@@ -347,9 +347,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js
+  // ../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js
   var require_scheduler_production_min = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
+    "../../tmp/prac-vite-build/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
       "use strict";
       function f(a, b) {
         var c = a.length;
@@ -600,9 +600,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/scheduler/index.js
+  // ../../tmp/prac-vite-build/node_modules/scheduler/index.js
   var require_scheduler = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/scheduler/index.js"(exports, module) {
+    "../../tmp/prac-vite-build/node_modules/scheduler/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_scheduler_production_min();
@@ -612,9 +612,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js
+  // ../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js
   var require_react_dom_production_min = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
+    "../../tmp/prac-vite-build/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
       "use strict";
       var aa = require_react();
       var ca = require_scheduler();
@@ -7222,9 +7222,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react-dom/index.js
+  // ../../tmp/prac-vite-build/node_modules/react-dom/index.js
   var require_react_dom = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react-dom/index.js"(exports, module) {
+    "../../tmp/prac-vite-build/node_modules/react-dom/index.js"(exports, module) {
       "use strict";
       function checkDCE() {
         if (typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ === "undefined" || typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE !== "function") {
@@ -7248,9 +7248,9 @@
     }
   });
 
-  // ../../../../tmp/prac-vite-build/node_modules/react-dom/client.js
+  // ../../tmp/prac-vite-build/node_modules/react-dom/client.js
   var require_client = __commonJS({
-    "../../../../tmp/prac-vite-build/node_modules/react-dom/client.js"(exports) {
+    "../../tmp/prac-vite-build/node_modules/react-dom/client.js"(exports) {
       "use strict";
       var m = require_react_dom();
       if (true) {
@@ -7279,7 +7279,7 @@
     }
   });
 
-  // apps/practitioner-availability/utils/availabilityHorizon.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/availabilityHorizon.ts
   var AVAILABILITY_TIME_ZONE = "Australia/Melbourne";
   function melbourneDate(now = /* @__PURE__ */ new Date()) {
     return now.toLocaleDateString("en-CA", { timeZone: AVAILABILITY_TIME_ZONE });
@@ -7318,10 +7318,10 @@
     };
   }
 
-  // apps/practitioner-availability/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useAvailabilityPolicy.ts
   var import_react = __toESM(require_react());
 
-  // apps/practitioner-availability/practitionersData.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/practitionersData.ts
   var PRACTITIONERS_DATA = [
     {
       "id": 1,
@@ -11618,7 +11618,7 @@
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-12-08", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-12-09T00:00:00", "to": "2027-03-02T23:59:59" };
   var AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am (full refresh); Chiara only: 8 Dec 2026 8:47am";
 
-  // apps/practitioner-availability/utils/useAvailabilityPolicy.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {
     const [now, setNow] = (0, import_react.useState)(() => /* @__PURE__ */ new Date());
     (0, import_react.useEffect)(() => {
@@ -11636,10 +11636,10 @@
     return { ...policy, now, compatible, description: `Current policy: ${policy.label} horizon (${policy.from.slice(0, 10)}\u2013${policy.to.slice(0, 10)}, Melbourne). Cached source window: ${AVAILABILITY_IMPORT_WINDOW.from.slice(0, 10)}\u2013${AVAILABILITY_IMPORT_WINDOW.to.slice(0, 10)} (${AVAILABILITY_IMPORT_WINDOW.days / 7} weeks).${compatible ? " Source is cached, not live; see last refreshed timestamp." : " Horizon changed: cached slots withheld until a fresh compatible import; no recurrence extrapolation."}` };
   }
 
-  // apps/practitioner-availability/app.tsx
-  var import_react19 = __toESM(require_react());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/app.tsx
+  var import_react20 = __toESM(require_react());
 
-  // apps/practitioner-availability/utils/upcomingLeave.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/upcomingLeave.ts
   function melbourneDate2(now = /* @__PURE__ */ new Date()) {
     const parts = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const part = (type) => parts.find((p) => p.type === type).value;
@@ -11678,7 +11678,7 @@
   </td></tr></table>`;
   }
 
-  // apps/practitioner-availability/utils/useNoticeClock.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/useNoticeClock.ts
   var import_react2 = __toESM(require_react());
   function useNoticeClock() {
     const [now, setNow] = (0, import_react2.useState)(Date.now());
@@ -11699,7 +11699,7 @@
     return now;
   }
 
-  // apps/practitioner-availability/utils/practitionerIntakePause.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/practitionerIntakePause.ts
   var KRISTA_INTAKE_PAUSED = true;
   function isKristaIntakePaused(name) {
     return KRISTA_INTAKE_PAUSED && (name ?? "").replace(/^Dr\.?\s+/i, "").trim().toLowerCase() === "krista de castella";
@@ -11714,7 +11714,7 @@
     return p;
   }
 
-  // apps/practitioner-availability/components/UpcomingLeave.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/UpcomingLeave.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var UpcomingLeave = ({ practitioner }) => {
     const now = useNoticeClock();
@@ -11725,7 +11725,7 @@
     ] }) : null;
   };
 
-  // apps/practitioner-availability/components/PractitionerNotes.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/PractitionerNotes.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function PractitionerNotes({ practitioner: original }) {
     const p = suppressKristaIntake(original);
@@ -11742,7 +11742,7 @@
     ] });
   }
 
-  // apps/practitioner-availability/components/StaffAccess.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/StaffAccess.tsx
   var import_react3 = __toESM(require_react());
   var import_jsx_runtime3 = __toESM(require_jsx_runtime());
   var ORIGIN = "https://pc-prac-availability.netlify.app";
@@ -11913,13 +11913,13 @@
     ] });
   };
 
-  // apps/practitioner-availability/FindPractitioner.tsx
-  var import_react7 = __toESM(require_react());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/FindPractitioner.tsx
+  var import_react8 = __toESM(require_react());
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
   var import_react4 = __toESM(require_react());
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/defaultAttributes.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/defaultAttributes.js
   var defaultAttributes = {
     xmlns: "http://www.w3.org/2000/svg",
     width: 24,
@@ -11932,10 +11932,10 @@
     strokeLinejoin: "round"
   };
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/shared/src/utils.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/shared/src/utils.js
   var toKebabCase = (string) => string.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
   var createLucideIcon = (iconName, iconNode) => {
     const Component = (0, import_react4.forwardRef)(
       ({
@@ -11970,23 +11970,23 @@
     return Component;
   };
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/arrow-left.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/arrow-left.js
   var ArrowLeft = createLucideIcon("ArrowLeft", [
     ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
     ["path", { d: "M19 12H5", key: "x3x0zl" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/chevron-down.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/chevron-down.js
   var ChevronDown = createLucideIcon("ChevronDown", [
     ["path", { d: "m6 9 6 6 6-6", key: "qrunsl" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/chevron-right.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/chevron-right.js
   var ChevronRight = createLucideIcon("ChevronRight", [
     ["path", { d: "m9 18 6-6-6-6", key: "mthhwq" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard-check.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard-check.js
   var ClipboardCheck = createLucideIcon("ClipboardCheck", [
     ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
     [
@@ -11999,7 +11999,7 @@
     ["path", { d: "m9 14 2 2 4-4", key: "df797q" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard.js
   var Clipboard = createLucideIcon("Clipboard", [
     ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
     [
@@ -12011,7 +12011,7 @@
     ]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye-off.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye-off.js
   var EyeOff = createLucideIcon("EyeOff", [
     ["path", { d: "M9.88 9.88a3 3 0 1 0 4.24 4.24", key: "1jxqfv" }],
     [
@@ -12028,44 +12028,44 @@
     ["line", { x1: "2", x2: "22", y1: "2", y2: "22", key: "a6p6uj" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye.js
   var Eye = createLucideIcon("Eye", [
     ["path", { d: "M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z", key: "rwhkz3" }],
     ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/plus.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/plus.js
   var Plus = createLucideIcon("Plus", [
     ["path", { d: "M5 12h14", key: "1ays0h" }],
     ["path", { d: "M12 5v14", key: "s699le" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/rotate-ccw.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/rotate-ccw.js
   var RotateCcw = createLucideIcon("RotateCcw", [
     ["path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", key: "1357e3" }],
     ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/save.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/save.js
   var Save = createLucideIcon("Save", [
     ["path", { d: "M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z", key: "1owoqh" }],
     ["polyline", { points: "17 21 17 13 7 13 7 21", key: "1md35c" }],
     ["polyline", { points: "7 3 7 8 15 8", key: "8nz8an" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/send.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/send.js
   var Send = createLucideIcon("Send", [
     ["path", { d: "m22 2-7 20-4-9-9-4Z", key: "1q3vgg" }],
     ["path", { d: "M22 2 11 13", key: "nzbqef" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/square-check-big.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/square-check-big.js
   var SquareCheckBig = createLucideIcon("SquareCheckBig", [
     ["path", { d: "m9 11 3 3L22 4", key: "1pflzl" }],
     ["path", { d: "M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", key: "1jnkn4" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/trash-2.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/trash-2.js
   var Trash2 = createLucideIcon("Trash2", [
     ["path", { d: "M3 6h18", key: "d0wm0j" }],
     ["path", { d: "M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6", key: "4alrt4" }],
@@ -12074,16 +12074,16 @@
     ["line", { x1: "14", x2: "14", y1: "11", y2: "17", key: "xtxkd" }]
   ]);
 
-  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/x.js
+  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/x.js
   var X = createLucideIcon("X", [
     ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ]);
 
-  // apps/practitioner-availability/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/SendClientModal.tsx
   var import_react5 = __toESM(require_react());
 
-  // apps/practitioner-availability/utils/afterHours.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/afterHours.ts
   var WEEKEND_DAYS = ["saturdays", "sundays"];
   var WEEKDAY_DAYS = ["mondays", "tuesdays", "wednesdays", "thursdays", "fridays"];
   function parseTimeMinutes(timeStr) {
@@ -12134,7 +12134,7 @@
     return false;
   }
 
-  // apps/practitioner-availability/emailTemplateConfig.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/emailTemplateConfig.ts
   var DEFAULT_EMAIL_TEMPLATE_CONFIG = {
     senders: ["Anna Donaldson", "Charlotte Davenport"],
     intro_text: "Thank you for reaching out to PsychologyCare. Based on your intake information, we've put together a list of practitioners we think could be a great fit for you.",
@@ -12206,7 +12206,7 @@
     localStorage.removeItem(STORAGE_KEY);
   }
 
-  // apps/practitioner-availability/utils/emailBuilder.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/emailBuilder.ts
   var escapeWorkingHours = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/\r?\n/g, "<br />");
   function parseAvailability(text, includeMonthly = false) {
     const weekly = [];
@@ -12448,7 +12448,7 @@
     </div>`;
   }
 
-  // apps/practitioner-availability/components/SendClientModal.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/SendClientModal.tsx
   var import_jsx_runtime4 = __toESM(require_jsx_runtime());
   var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
     const config = (0, import_react5.useMemo)(() => loadEmailTemplateConfig(), []);
@@ -12830,7 +12830,7 @@
   };
   var SendClientModal_default = SendClientModal;
 
-  // apps/practitioner-availability/components/MultiSelectDropdown.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/MultiSelectDropdown.tsx
   var import_react6 = __toESM(require_react());
   var import_jsx_runtime5 = __toESM(require_jsx_runtime());
   function MultiSelectDropdown({ label, options, selected, onChange, placeholder }) {
@@ -12914,7 +12914,7 @@
     ] });
   }
 
-  // apps/practitioner-availability/utils/kristaMatching.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/kristaMatching.ts
   var KRISTA_NAME = "Dr Krista De Castella";
   var INTEGRATION_PRESENTATION = "Difficult Psychedelic Experience / Bad-Trip Integration";
   function hasKristaClinicalSpecificity(modalities, presentations, nonComplexEmdrConfirmed, modalitiesMatchAll = false) {
@@ -12931,7 +12931,7 @@
     return p.name === KRISTA_NAME && !p.referral_only && sessionType === "Individual" && types.includes("Individual") && age !== null && age >= 16 && !(excludeFemaleOnly && p.client_gender_accepted === "Female Only");
   }
 
-  // apps/practitioner-availability/utils/selectedCriteria.ts
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/selectedCriteria.ts
   function matchesPresentation(value, selected) {
     const text = (value == null ? "" : typeof value === "string" ? value : Array.isArray(value) ? value.join(" ") : String(value)).toLowerCase();
     return text.includes(selected.toLowerCase());
@@ -12963,8 +12963,408 @@
     };
   }
 
-  // apps/practitioner-availability/FindPractitioner.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/KeywordSearch.tsx
+  var import_react7 = __toESM(require_react());
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/utils/keywordSearch.ts
+  var normalizeKeyword = (s) => s.normalize("NFKC").toLowerCase().replace(/[’']/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
+  var list = (v) => Array.isArray(v) ? v.filter((x) => typeof x === "string") : typeof v === "string" ? v.split(/[,;\n]/).map((x) => x.trim()).filter(Boolean) : [];
+  function keywordKey(s) {
+    if (/\bifs\b|internal family systems/i.test(s)) {
+      const level = s.match(/level[ -]*(\d+)/i)?.[1];
+      return ["ifs", /informed/i.test(s) ? "informed" : [level ? `level ${level}` : "", /certified|certification/i.test(s) ? "certified" : ""].filter(Boolean).join(" ") || "general"].join(" ");
+    }
+    if (!/informed|certif|level/i.test(s)) {
+      for (const [key, pattern] of [
+        ["emdr", /^(?:emdr|eye movement desensiti[sz]ation and reprocessing(?: \(emdr\))?)$/i],
+        ["cbt", /^(?:cbt|cognitive behavio[u]?ral therapy(?: \(cbt\))?)$/i],
+        ["act", /^(?:act|acceptance and commitment therapy(?: \(act\))?)$/i],
+        ["dbt", /^(?:dbt|dialectical behavio[u]?r therapy(?: \(dbt\))?)$/i]
+      ]) if (pattern.test(s.trim())) return key;
+    }
+    return normalizeKeyword(s);
+  }
+  function parseKeywords(value) {
+    const seen = /* @__PURE__ */ new Set();
+    return value.split(",").map((s) => s.trim()).filter((s) => {
+      const k = keywordKey(s);
+      if (!k || seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+  }
+  function searchableEntries(p) {
+    return [p.name, p.title, ...list(p.therapist_type), ...list(p.presentations), ...list(p.modalities), ...list(p.style), ...list(p.languages), ...list(p.religions_groups)].filter(Boolean);
+  }
+  function matchesKeyword(p, term) {
+    if (/\bifs\b|internal family systems/i.test(term)) {
+      const remainder = normalizeKeyword(term).replace(/\b(internal|family|systems|ifs|parts|work|informed|level|certified|certification|\d+)\b/g, "").trim();
+      if (remainder || /informed/i.test(term) && /certif/i.test(term)) return false;
+      return matchesModality(p.modalities, term, p.name);
+    }
+    const wanted = normalizeKeyword(term);
+    if (!wanted) return false;
+    const words = wanted.split(" ");
+    return searchableEntries(p).some((raw) => {
+      const text = normalizeKeyword(raw);
+      if (text === wanted && /\bnot\b|\bnon certified\b|\buncertified\b/.test(wanted)) return true;
+      if (/\bcertified\b|\bcertification\b/.test(wanted) && /\binformed\b|\bnot\b|\bnon certified\b|\buncertified\b/.test(text)) return false;
+      const tokens = text.split(" ");
+      return words.every((w) => tokens.includes(w));
+    });
+  }
+  function keywordBreakdown(p, value) {
+    const terms = parseKeywords(value);
+    return { matched: terms.filter((t) => matchesKeyword(p, t)), notListed: terms.filter((t) => !matchesKeyword(p, t)), total: terms.length };
+  }
+  function buildKeywordSuggestions(practitioners, canonical = []) {
+    const seen = /* @__PURE__ */ new Set();
+    return [...canonical, ...practitioners.flatMap(searchableEntries)].filter((s) => {
+      const key = keywordKey(s);
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    }).sort((a, b) => a.localeCompare(b));
+  }
+  function suggestKeywords(options, draft, selected) {
+    const words = normalizeKeyword(draft).split(" ").filter(Boolean);
+    if (!words.length) return [];
+    const keys = new Set(selected.map(keywordKey));
+    return options.filter((s) => !keys.has(keywordKey(s)) && words.every((w) => normalizeKeyword(s).includes(w))).sort((a, b) => Number(normalizeKeyword(b).startsWith(normalizeKeyword(draft))) - Number(normalizeKeyword(a).startsWith(normalizeKeyword(draft))) || a.localeCompare(b)).slice(0, 8);
+  }
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/KeywordSearch.tsx
   var import_jsx_runtime6 = __toESM(require_jsx_runtime());
+  var KeywordSearch = ({ value, onChange, options, matchAll, onMatchAll }) => {
+    const [draft, setDraft] = (0, import_react7.useState)("");
+    const [active, setActive] = (0, import_react7.useState)(-1);
+    const [open, setOpen] = (0, import_react7.useState)(false);
+    const id = (0, import_react7.useId)();
+    const terms = parseKeywords(value);
+    const suggestions = suggestKeywords(options, draft, terms);
+    const commit = (text) => {
+      onChange(parseKeywords([...terms, text].join(",")).join(", "));
+      setDraft("");
+      setActive(-1);
+      setOpen(false);
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "mb-3 relative", "data-keyword-search": true, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between gap-2 mb-1", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { htmlFor: `${id}-input`, className: "label-text font-semibold", children: "Keywords" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", role: "group", "aria-label": "Keyword matching", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { type: "button", "aria-pressed": !matchAll, onClick: () => onMatchAll(false), className: `px-2 py-0.5 ${!matchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any keyword" }),
+          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { type: "button", "aria-pressed": matchAll, onClick: () => onMatchAll(true), className: `px-2 py-0.5 ${matchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all keywords" })
+        ] })
+      ] }),
+      !!terms.length && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex flex-wrap gap-2 mb-2", "aria-label": "Selected keywords", children: [
+        terms.map((term) => /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "badge badge-lg h-auto py-1 gap-1", style: { backgroundColor: "#F3E8EF", color: "#2C244C" }, children: [
+          term,
+          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { type: "button", className: "px-1", "aria-label": `Remove keyword ${term}`, onClick: () => onChange(terms.filter((t) => t !== term).join(", ")), children: "\xD7" })
+        ] }, term)),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { type: "button", className: "btn btn-ghost btn-xs", onClick: () => {
+          onChange("");
+          setDraft("");
+        }, children: "Clear keywords" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+        "input",
+        {
+          id: `${id}-input`,
+          type: "text",
+          role: "combobox",
+          "aria-label": "Keywords",
+          "aria-autocomplete": "list",
+          "aria-expanded": open && suggestions.length > 0,
+          "aria-controls": `${id}-options`,
+          "aria-activedescendant": open && active >= 0 ? `${id}-option-${active}` : void 0,
+          placeholder: "Add a phrase, e.g. IFS Certified, ADHD, childhood trauma",
+          className: "input input-bordered w-full",
+          value: draft,
+          onFocus: () => setOpen(true),
+          onBlur: () => setOpen(false),
+          onChange: (e) => {
+            const text = e.target.value;
+            if (text.includes(",")) {
+              const parts = text.split(",");
+              const tail = parts.pop() || "";
+              onChange(parseKeywords([...terms, ...parts].join(",")).join(", "));
+              setDraft(tail.trimStart());
+            } else setDraft(text);
+            setActive(-1);
+            setOpen(true);
+          },
+          onKeyDown: (e) => {
+            if (e.nativeEvent.isComposing) return;
+            if (e.key === "ArrowDown") {
+              e.preventDefault();
+              setOpen(true);
+              setActive((a) => suggestions.length ? (a + 1) % suggestions.length : -1);
+            } else if (e.key === "ArrowUp") {
+              e.preventDefault();
+              setOpen(true);
+              setActive((a) => suggestions.length ? (a - 1 + suggestions.length) % suggestions.length : -1);
+            } else if (e.key === "Enter" || e.key === ",") {
+              e.preventDefault();
+              if (open && active >= 0 && suggestions[active]) commit(suggestions[active]);
+              else if (draft.trim()) commit(draft);
+            } else if (e.key === "Escape") {
+              setOpen(false);
+              setActive(-1);
+            } else if (e.key === "Backspace" && !draft && terms.length) onChange(terms.slice(0, -1).join(", "));
+          }
+        }
+      ),
+      open && suggestions.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("ul", { id: `${id}-options`, role: "listbox", "aria-label": "Keyword suggestions", className: "absolute z-30 mt-1 w-full bg-white border rounded-lg shadow-lg max-h-64 overflow-auto", children: suggestions.map((option, i) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("li", { id: `${id}-option-${i}`, role: "option", "aria-selected": active === i, className: `px-3 py-2 cursor-pointer text-sm ${active === i ? "bg-purple-100" : ""}`, onMouseDown: (e) => e.preventDefault(), onMouseEnter: () => setActive(i), onClick: () => commit(option), children: option }, option)) }),
+      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/60 mt-1", children: "Choose a suggestion, or press Enter / comma to add a custom phrase. All words in each phrase must be listed together; qualified IFS terms keep their level. Searches profile listings, not clinical credential verification." })
+    ] });
+  };
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/constants.ts
+  var CANONICAL_PRESENTATIONS = [
+    // Anxiety & Stress
+    "Anxiety",
+    "Generalized Anxiety Disorder (GAD)",
+    "Health Anxiety",
+    "Health Anxiety/ Medical Trauma",
+    "Social anxiety disorder / Social Phobia",
+    "Separation anxiety disorder",
+    "Panic Disorder & Panic Attacks",
+    "Agoraphobia",
+    "Claustrophobia",
+    "Phobias",
+    "Perfectionism",
+    "Perfectionism or Imposter Syndrome",
+    "Imposter Syndrome",
+    "Fear of Failure",
+    "Stress",
+    "Work Stress",
+    "Workplace stress",
+    "Occupational stress or burnout",
+    "Burnout",
+    "Work-life balance challenges",
+    "Academic pressure / performance stress",
+    "Compassion fatigue / vicarious trauma",
+    // Mood & Depression
+    "Depression",
+    "Clinical Depression (Major Depressive Disorder)",
+    "Major Depressive Disorder",
+    "Persistent Depressive Disorder (Dysthymia)",
+    "Bipolar Disorder",
+    "Seasonal Affective Disorder",
+    "Disruptive Mood Dysregulation Disorder",
+    "Emotion Dysregulation / Impulsivity",
+    "Emotional suppression / anger issues",
+    "Intermittent Explosive Disorder (Uncontrolled Anger)",
+    // Trauma
+    "Trauma",
+    "Complex Trauma",
+    "Post Traumatic Stress Disorder (PTSD)",
+    "Intergenerational Trauma",
+    "Childhood Abuse and Neglect",
+    "Sexual Abuse / Assault",
+    "Domestic or Family Violence",
+    "Interpersonal trauma or betrayal",
+    "Pregnancy loss or birth trauma",
+    // Eating & Body
+    "Eating Disorders",
+    "Eating Disorders (Not Current)",
+    "Eating Disorders (Recent Diagnosis or Suspected)",
+    "Anorexia Nervosa",
+    "Anorexia Nervosa ( not current)",
+    "Anorexia Nervosa (Recent Diagnosis or suspected)",
+    "Bulimia Nervosa",
+    "Bulimia Nervosa ( NOT CURRENT)",
+    "Bulimia Nervosa (Recent Diagnosis or suspected)",
+    "Binge-Eating Disorder",
+    "Binge-Eating Disorder (Not Current)",
+    "Binge-Eating Disorder (Recent Diagnosis or suspected)",
+    "Body Dysmorphic Disorder",
+    "Body issues",
+    "Emotional Eating",
+    // Addictions & Substance
+    "Addictions",
+    "Substance Misuse",
+    "Alcohol Dependence",
+    "Alcohol Dependence (Not Current)",
+    "Alcohol Dependence (Recent Diagnosis or suspected)",
+    "Cannabis Dependence",
+    "Cannabis Dependence ( Not Current)",
+    "Cannabis Dependence (Recent diagnoisis or Suspected)",
+    "Drug Dependence (Not Current)",
+    "Drug Dependence (Recent Diagnosis or Suspected)",
+    "Addictions - Gambling",
+    "Addictions - Gaming",
+    "Compulsive Pornography use",
+    "Hypersexuality (Sex Addiction)",
+    "Compulsive Shopping",
+    // Relationships & Family
+    "Couples and Marriage Difficulties",
+    "Relationship Concerns",
+    "Relationship breakdown",
+    "Separation / divorce adjustment",
+    "Communication and boundary issues",
+    "Codependency or people-pleasing",
+    "Intimacy and trust difficulties",
+    "Sex and intimacy",
+    "Non-Monogomy/ Polyamory",
+    "Family conflict or parental separation adjustment",
+    "Family Conflict/ belnded family stress",
+    "Erectile Dysfunction",
+    "Sexual problems",
+    // Self & Identity
+    "Self esteem",
+    "Low self esteem",
+    "Self-Esteem & Confidence",
+    "Confidence",
+    "Vulnerability",
+    "Identity exploration (gender / sexual orientation / cultural / spiritual)",
+    "LGBTQIA+ affirmative therapy",
+    "LGBTIQA+",
+    "Gender Dysphoria (form. Gender Identity Disorder)",
+    "Sexuality and Gender",
+    "Queer",
+    "Refugees / migrants / asylum seekers",
+    "Culturally and linguistically diverse clients",
+    // Self-Harm & Crisis
+    "Self-Harm or Suicidal Ideation (Non-Crisis Support)",
+    "Self-Harm (Cutting)",
+    "Self-harm or risky behaviours",
+    "Suicidal Ideation",
+    // Neurodevelopmental & Cognitive
+    "ADD and ADHD",
+    "ADHD",
+    "Autism Spectrum Disorders (ASD)",
+    "Asperger Syndrome",
+    "Learning Difficulties",
+    "Executive functioning challenges",
+    "Sensory processing differences",
+    "Cognitive decline / memory concerns",
+    "Intellectual Development Disorder (form. Mental Retardation)",
+    // Personality Disorders
+    "Borderline Personality Disorder (BPD)",
+    "Borderline Personality Disorder",
+    "Narcissistic Personality Disorder",
+    "Narcissistic traits or trauma recovery from narcissistic abuse",
+    "Avoidant Personality Disorder",
+    "Antisocial Personality Disorder",
+    "Personality Disorder",
+    "DDNOS",
+    "Dissociative Identity Disorder",
+    "Dissociative Identity Disorder (Multiple Personality Disorder)",
+    "Depersonalization Disorder",
+    // OCD & Intrusive Thoughts
+    "Obsessive-Compulsive Disorder (OCD)",
+    "Perfectionistic / obsessive personality patterns",
+    // Perinatal & Parenting
+    "Pregnancy and Postnatal Depression",
+    "Pregnancy and Postnatal Depression Anxiety",
+    "Perinatal Anxiety and Depression",
+    "Fertility / IVF stress",
+    "Balancing multiple roles (career / parenting / caregiving)",
+    "Relationship or parenting stress",
+    // Life Transitions & Existential
+    "Life Transitions",
+    "Career transition",
+    "Career dissatisfaction or change adjustment",
+    "Life transitions (career change / relocation / retirement / ageing)",
+    "Adjusting to fatherhood or retirement",
+    "Menopause adjustment",
+    'Midlife crisis or "stuck" feelings',
+    "Existential concerns / loss of meaning",
+    "Life review and meaning-making",
+    "Personal growth and self-development goals",
+    "Friendship difficulties / social isolation",
+    "Social isolation",
+    "Loneliness and social isolation",
+    // Grief & Loss
+    "Grief & Loss",
+    "Bereavement",
+    "Grief and bereavement",
+    "Loss",
+    // Physical & Medical
+    "Chronic Pain and illness",
+    "Chronic illness or loss of independence",
+    "Adjustment to health conditions",
+    "Pain Management",
+    "Psychosomatic symptoms",
+    "Insomnia Disorder",
+    "Sleep terror disorder",
+    // Adjustment
+    "Adjustment Disorder",
+    "General Adaptation Disorder (Adjustment Disorder)",
+    // Attachment
+    "Attachment Disorder",
+    // Psychosis & Severe Mental Health
+    "Psychosis",
+    "Schizophrenia",
+    "Hearing Voices and Paranoia",
+    // Children & Adolescents
+    "Bullying / peer difficulties",
+    "Emotional regulation / behavioural difficulties",
+    "school refusal or perfectionism",
+    "Oppositional Defiant Disorder (ODD)",
+    "Social skill development needs",
+    // Professional & Workplace
+    "Bullying / workplace conflict",
+    "Executive and Professional Coaching",
+    "Professional identity and role strain",
+    "Identity or career pressures",
+    "Carers and support workers"
+  ].sort();
+  var CANONICAL_MODALITIES = [
+    "Acceptance and Commitment Therapy (ACT)",
+    "Acceptance-Based Couples Therapy",
+    "Attachment-Based Therapy",
+    "Behavioural Activation (BA)",
+    "Circle of Security (COS)",
+    "Coaching Psychology",
+    "Cognitive Behavioural Therapy (CBT)",
+    "Collaborative Problem Solving (CPS)",
+    "Compassion-Focused Therapy (CFT)",
+    "Compassionate Inquiry",
+    "Couples Counselling",
+    "Dialectical Behaviour Therapy (DBT)",
+    "Eclectic / Integrative Therapy",
+    "Emotionally Focused Therapy (EFT)",
+    "Existential Therapy",
+    "Exposure and Response Prevention (ERP)",
+    "Eye Movement Desensitisation and Reprocessing (EMDR)",
+    "Family Systems Therapy",
+    "Gestalt Therapy",
+    "Gottman Method Couples Therapy",
+    "Humanistic / Person-Centred Therapy",
+    "Intensive Short Term Dynamic Psychotherapy (ISTDP)",
+    "Internal Family Systems (IFS) / Parts Work - Certified Level 1",
+    "Internal Family Systems (IFS) / Parts Work - Informed",
+    "Interpersonal Therapy (IPT)",
+    "LGBTQIA+ Informed Therapies",
+    "Mindfulness",
+    "Mindfulness-Based Cognitive Therapy (MBCT)",
+    "Motivational Interviewing (MI)",
+    "Narrative Exposure Therapy (NET)",
+    "Narrative Therapy",
+    "Play Therapy",
+    "Polyvagal-Informed Therapy",
+    "Positive Psychology Coaching",
+    "Psychedelic-Assisted Psychotherapy (research/emerging)",
+    "Psychoanalytic Psychotherapy",
+    "Psychodynamic Psychotherapy",
+    "Psychoeducation and Skills Training",
+    "Relational Life Therapy",
+    "Schema Therapy",
+    "Sensorimotor Psychotherapy",
+    "Sex Therapy",
+    "Solution-Focused Brief Therapy (SFBT)",
+    "Somatic Experiencing",
+    "Somatic Psychotherapy",
+    "Supportive Therapy",
+    "Transpersonal Psychology",
+    "Trauma-Focused Cognitive Behavioural Therapy (TF-CBT)",
+    "Trauma-Informed Care"
+  ].sort();
+
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/FindPractitioner.tsx
+  var import_jsx_runtime7 = __toESM(require_jsx_runtime());
   var DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   var PRESENTATION_OPTIONS = [
     INTEGRATION_PRESENTATION,
@@ -13233,16 +13633,11 @@
   ];
   function scoreMatch(p, filters) {
     if (p.name === KRISTA_NAME && filters.modalities.some((m) => /\(EMDR\)/i.test(m)) && (filters.modalitiesMatchAll || filters.modalities.length === 1) && (!filters.nonComplexEmdrConfirmed || filters.presentations.some((p2) => /complex|dissociat|developmental|childhood/i.test(p2)))) return -1;
-    const kw = filters.keyword.trim().toLowerCase();
     let score = 0;
-    if (kw) {
-      const safeStr = (v) => v == null ? "" : typeof v === "string" ? v : Array.isArray(v) ? v.join(" ") : String(v);
-      const searchText = [p.name, p.presentations, p.modalities, p.title, p.therapist_type, p.languages, p.religions_groups, p.style].map(safeStr).join(" ").toLowerCase();
-      const words = kw.split(/\s+/);
-      const matches = words.filter((w) => searchText.includes(w)).length;
-      if (matches === 0) return -1;
-      const presMatches = words.filter((w) => safeStr(p.presentations).toLowerCase().includes(w)).length;
-      score += matches + presMatches * 2;
+    const keywords = keywordBreakdown(p, filters.keyword);
+    if (keywords.total) {
+      if (filters.keywordMatchAll !== false && keywords.notListed.length || !keywords.matched.length) return -1;
+      score += keywords.matched.length * 3;
     }
     const pLocs = p.locations || [];
     if (filters.locations.length > 0) {
@@ -13378,9 +13773,9 @@
     }
     return { weekly, fortnightly, monthly };
   }
-  var PractitionerCard = ({ p, locationFilter, isSelected, onToggleSelect, includeMonthly, gateClientType, selectedPresentations, selectedModalities, diaryVerified = false, onDiaryVerify }) => {
-    const [expanded, setExpanded] = (0, import_react7.useState)(false);
-    const [copied, setCopied] = (0, import_react7.useState)(false);
+  var PractitionerCard = ({ p, locationFilter, isSelected, onToggleSelect, includeMonthly, gateClientType, selectedPresentations, selectedModalities, keyword = "", diaryVerified = false, onDiaryVerify }) => {
+    const [expanded, setExpanded] = (0, import_react8.useState)(false);
+    const [copied, setCopied] = (0, import_react8.useState)(false);
     const safeLocs = p.locations || [];
     const displayLocs = locationFilter.length > 0 ? safeLocs.filter((l) => locationFilter.some((f) => (l.location || "").toLowerCase().includes(f.toLowerCase()))) : safeLocs;
     const hasAvail = displayLocs.some((l) => l.availability && l.availability.trim());
@@ -13396,10 +13791,10 @@
       setCopied(true);
       setTimeout(() => setCopied(false), 2e3);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "card bg-white shadow-sm border mb-4 transition-all", style: { borderColor: isSelected ? "#8D5273" : "#CDA8BA", boxShadow: isSelected ? "0 0 0 1px #8D5273" : void 0 }, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "card-body p-4", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex flex-wrap gap-2 items-start justify-between", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-start gap-3 flex-1 min-w-0", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card bg-white shadow-sm border mb-4 transition-all", style: { borderColor: isSelected ? "#8D5273" : "#CDA8BA", boxShadow: isSelected ? "0 0 0 1px #8D5273" : void 0 }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "card-body p-4", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-wrap gap-2 items-start justify-between", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-start gap-3 flex-1 min-w-0", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
             "input",
             {
               type: "checkbox",
@@ -13410,38 +13805,65 @@
               title: "Select for sending to client"
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex-1 min-w-0", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2 flex-wrap", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("h3", { className: "text-lg font-bold", style: { color: "#2C244C" }, children: [
-                p.link_to_bio ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: p.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "hover:underline", children: p.name }) : p.name,
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(StaffAge, { id: p.id })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex-1 min-w-0", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2 flex-wrap", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("h3", { className: "text-lg font-bold", style: { color: "#2C244C" }, children: [
+                p.link_to_bio ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("a", { href: p.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "hover:underline", children: p.name }) : p.name,
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(StaffAge, { id: p.id })
               ] }),
-              p.pronouns && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-xs text-base-content/50", children: [
+              p.pronouns && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-xs text-base-content/50", children: [
                 "(",
                 p.pronouns,
                 ")"
               ] }),
-              p.pap_clinician === "Yes" && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#8D5273" }, children: "PAP" }),
-              hasAfterHoursAvailability((p.locations || []).map((l) => ({ availability: l.availability }))) && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#52A3BA" }, children: "After Hours" }),
-              p.accepts_couples && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#366188" }, children: "Couples" })
+              p.pap_clinician === "Yes" && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#8D5273" }, children: "PAP" }),
+              hasAfterHoursAvailability((p.locations || []).map((l) => ({ availability: l.availability }))) && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#52A3BA" }, children: "After Hours" }),
+              p.accepts_couples && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-sm text-white", style: { backgroundColor: "#366188" }, children: "Couples" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-sm text-base-content/70 font-medium", children: p.title })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-sm text-base-content/70 font-medium", children: p.title })
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex gap-2 flex-shrink-0", children: [
-          p.link_to_bio && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: p.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost btn-xs", children: "Bio" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setExpanded(!expanded), className: "btn btn-ghost btn-xs", children: expanded ? "Less" : "More" })
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex gap-2 flex-shrink-0", children: [
+          p.link_to_bio && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("a", { href: p.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost btn-xs", children: "Bio" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setExpanded(!expanded), className: "btn btn-ghost btn-xs", children: expanded ? "Less" : "More" })
         ] })
       ] }),
-      (selectedPresentations.length > 0 || selectedModalities.length > 0) && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg border border-base-300 p-3 mt-2 space-y-2 text-sm", "data-staff-criteria": true, "aria-label": "Selected criteria matched \u2014 staff only", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-semibold text-base-content/50", children: "STAFF ONLY \u2014 selected profile criteria" }),
+      (keyword || selectedPresentations.length > 0 || selectedModalities.length > 0) && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg border border-base-300 p-3 mt-2 space-y-2 text-sm", "data-staff-criteria": true, "aria-label": "Selected criteria matched \u2014 staff only", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-semibold text-base-content/50", children: "STAFF ONLY \u2014 selected profile criteria" }),
+        keyword && (() => {
+          const breakdown = keywordBreakdown(p, keyword);
+          return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { "data-keyword-breakdown": true, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "font-semibold", children: [
+              "Keywords matched (",
+              breakdown.matched.length,
+              " of ",
+              breakdown.total,
+              ")"
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: "Searched:" }),
+              " ",
+              [...breakdown.matched, ...breakdown.notListed].join("; ")
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: "Matched:" }),
+              " ",
+              breakdown.matched.join("; ") || "None"
+            ] }),
+            breakdown.notListed.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-base-content/60", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: "Not listed in profile:" }),
+              " ",
+              breakdown.notListed.join("; ")
+            ] })
+          ] });
+        })(),
         [
           { label: "Presentations", value: p.presentations, selected: selectedPresentations, matches: matchesPresentation },
           { label: "Modalities", value: p.modalities, selected: selectedModalities, matches: (value, selected) => matchesModality(value, selected, p.name) }
         ].filter((group) => group.selected.length > 0).map((group) => {
           const breakdown = selectedCriteriaBreakdown(group.value, group.selected, group.matches);
-          return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "font-semibold", children: [
+          return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "font-semibold", children: [
               group.label,
               " matched (",
               breakdown.matched.length,
@@ -13449,160 +13871,160 @@
               breakdown.total,
               ")"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: "Matched:" }),
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: "Matched:" }),
               " ",
               breakdown.matched.join("; ") || "None"
             ] }),
-            breakdown.notListed.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-base-content/60", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: "Not listed in profile:" }),
+            breakdown.notListed.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-base-content/60", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: "Not listed in profile:" }),
               " ",
               breakdown.notListed.join("; ")
             ] })
           ] }, group.label);
         }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/50", children: "Based on the current profile and matching rules; not listed does not mean the practitioner cannot treat it." })
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs text-base-content/50", children: "Based on the current profile and matching rules; not listed does not mean the practitioner cannot treat it." })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(PractitionerNotes, { practitioner: p }),
-      p.requires_diary_verification && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "border rounded p-3 mt-2 text-sm", style: { borderColor: "#8D5273" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("strong", { children: "STAFF ONLY: Confirmed recurring options \u2014 not checked live diary availability." }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("p", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(PractitionerNotes, { practitioner: p }),
+      p.requires_diary_verification && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "border rounded p-3 mt-2 text-sm", style: { borderColor: "#8D5273" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("strong", { children: "STAFF ONLY: Confirmed recurring options \u2014 not checked live diary availability." }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("p", { children: [
           "Before offering either slot, check every relevant fortnightly occurrence over the next ",
           availabilityHorizon().weeks,
           " weeks against booked appointments and diary/PAP/room blocks. Review Pending, Confirmed and Completed appointments and the full 90-minute appointment plus 15-minute break (8:30\u201310:15am / 12\u20131:45pm). A booked occurrence requires review; it does not automatically remove the recurring option. No automatic overlap check has been performed."
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("label", { className: "flex gap-2 mt-2", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("input", { type: "checkbox", checked: diaryVerified, onChange: (e) => onDiaryVerify?.(e.target.checked) }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "flex gap-2 mt-2", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("input", { type: "checkbox", checked: diaryVerified, onChange: (e) => onDiaryVerify?.(e.target.checked) }),
           "I have checked Krista\u2019s Zanda diary and room availability for these recurring appointments, including relevant occurrences and buffers, and confirmed the options for this client."
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex flex-wrap gap-4 text-sm mt-2", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base-content/60", children: "Fees:" }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-wrap gap-4 text-sm mt-2", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base-content/60", children: "Fees:" }),
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "whitespace-pre-line", children: p.fees })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "whitespace-pre-line", children: p.fees })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base-content/60", children: "Medicare:" }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base-content/60", children: "Medicare:" }),
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "whitespace-pre-line", children: p.medicare_rebate })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "whitespace-pre-line", children: p.medicare_rebate })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base-content/60", children: "Gender:" }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base-content/60", children: "Gender:" }),
           " ",
           p.gender || "--"
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base-content/60", children: "Ages:" }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base-content/60", children: "Ages:" }),
           " ",
           p.age_range || "--"
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base-content/60", children: "Clients:" }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base-content/60", children: "Clients:" }),
           " ",
           p.client_types || "--"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "mt-2 flex items-center gap-1 flex-wrap", children: (p.locations || []).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "badge badge-outline badge-sm", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "mt-2 flex items-center gap-1 flex-wrap", children: (p.locations || []).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "badge badge-outline badge-sm", children: [
         "\u{1F4CD}",
         " ",
         loc.location
       ] }, i)) }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "mt-3 rounded-lg p-3", style: { backgroundColor: "#F0EEF7" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-2", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-sm", children: "Availability" }),
-          hasAvail && (!p.requires_diary_verification || diaryVerified) && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: copyAvailability, className: "btn btn-xs " + (copied ? "btn-success" : "btn-primary"), children: copied ? "Copied!" : "Copy" })
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mt-3 rounded-lg p-3", style: { backgroundColor: "#F0EEF7" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-2", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-sm", children: "Availability" }),
+          hasAvail && (!p.requires_diary_verification || diaryVerified) && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: copyAvailability, className: "btn btn-xs " + (copied ? "btn-success" : "btn-primary"), children: copied ? "Copied!" : "Copy" })
         ] }),
-        gateClientType === "Supervision" ? p.supervision_availability?.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "mt-2", children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(54,97,136,0.08)" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#366188" }, children: "\u{1F393} Supervision Slots (Weekly \xB7 Telehealth)" }),
-          p.supervision_availability.map((loc, li) => /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-            p.supervision_availability.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs text-base-content/50 mb-1", children: [
+        gateClientType === "Supervision" ? p.supervision_availability?.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "mt-2", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(54,97,136,0.08)" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#366188" }, children: "\u{1F393} Supervision Slots (Weekly \xB7 Telehealth)" }),
+          p.supervision_availability.map((loc, li) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+            p.supervision_availability.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs text-base-content/50 mb-1", children: [
               "\u{1F4CD} ",
               loc.location
             ] }),
-            loc.days.map((d, di) => /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: d.day }),
+            loc.days.map((d, di) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: d.day }),
               ": ",
               d.times.join(", ")
             ] }, di))
           ] }, li))
-        ] }) }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No supervision availability listed" }) : displayLocs.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No availability listed" }) : displayLocs.map((loc, i) => {
+        ] }) }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No supervision availability listed" }) : displayLocs.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No availability listed" }) : displayLocs.map((loc, i) => {
           const { weekly, fortnightly, monthly } = parseAvailabilityColumns(loc.availability || "");
           const hasLocAvail = weekly.length > 0 || fortnightly.length > 0 || monthly.length > 0;
-          return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: displayLocs.length > 1 ? "mb-3" : "", children: [
-            displayLocs.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs font-semibold text-base-content/50 uppercase tracking-wide mb-2", children: [
+          return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: displayLocs.length > 1 ? "mb-3" : "", children: [
+            displayLocs.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold text-base-content/50 uppercase tracking-wide mb-2", children: [
               "\u{1F4CD} ",
               loc.location
             ] }),
-            !hasLocAvail ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No availability listed" }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: `grid gap-2 ${includeMonthly ? "grid-cols-3" : "grid-cols-2"}`, children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(54,97,136,0.08)" }, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#366188" }, children: "\u25CF Weekly" }),
-                weekly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("ul", { className: "space-y-1", children: weekly.map((line, j) => {
+            !hasLocAvail ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "No availability listed" }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: `grid gap-2 ${includeMonthly ? "grid-cols-3" : "grid-cols-2"}`, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(54,97,136,0.08)" }, children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#366188" }, children: "\u25CF Weekly" }),
+                weekly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("ul", { className: "space-y-1", children: weekly.map((line, j) => {
                   const label = line.replace(/\s*\(Weekly:.*\)/i, "").trim();
                   const startMatch = line.match(/Starting ([^)]+)/i);
-                  return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: label }),
-                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-base-content/50 block", children: [
+                  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: label }),
+                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-base-content/50 block", children: [
                       "from ",
                       startMatch[1]
                     ] })
                   ] }, j);
-                }) }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
+                }) }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(82,163,186,0.08)" }, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#52A3BA" }, children: "\u25CF Fortnightly" }),
-                fortnightly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("ul", { className: "space-y-1", children: fortnightly.map((line, j) => {
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(82,163,186,0.08)" }, children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#52A3BA" }, children: "\u25CF Fortnightly" }),
+                fortnightly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("ul", { className: "space-y-1", children: fortnightly.map((line, j) => {
                   const label = line.replace(/\s*\(Fortnightly:.*\)/i, "").trim();
                   const startMatch = line.match(/Starting ([^)]+)/i);
-                  return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: label }),
-                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-base-content/50 block", children: [
+                  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: label }),
+                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-base-content/50 block", children: [
                       "from ",
                       startMatch[1]
                     ] })
                   ] }, j);
-                }) }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
+                }) }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
               ] }),
-              includeMonthly && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(141,82,115,0.08)" }, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#8D5273" }, children: "\u25CF Monthly" }),
-                monthly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("ul", { className: "space-y-1", children: monthly.map((line, j) => {
+              includeMonthly && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg p-2", style: { backgroundColor: "rgba(141,82,115,0.08)" }, children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold mb-1", style: { color: "#8D5273" }, children: "\u25CF Monthly" }),
+                monthly.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("ul", { className: "space-y-1", children: monthly.map((line, j) => {
                   const label = line.replace(/\s*\(Monthly:.*\)/i, "").trim();
                   const startMatch = line.match(/Starting ([^)]+)/i);
-                  return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-medium", children: label }),
-                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-base-content/50 block", children: [
+                  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("li", { className: "text-xs text-base-content leading-snug", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-medium", children: label }),
+                    startMatch && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-base-content/50 block", children: [
                       "from ",
                       startMatch[1]
                     ] })
                   ] }, j);
-                }) }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
+                }) }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs text-base-content/30 italic", children: "\u2014" })
               ] })
             ] })
           ] }, i);
         })
       ] }),
-      expanded && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "mt-3 space-y-3 border-t border-base-300 pt-3", children: [
-        p.style && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Therapist Style" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "flex flex-wrap gap-1", children: p.style.split(",").map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "badge badge-sm badge-outline", style: { borderColor: "#8D5273", color: "#8D5273" }, children: s.trim() }, i)) })
+      expanded && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mt-3 space-y-3 border-t border-base-300 pt-3", children: [
+        p.style && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Therapist Style" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "flex flex-wrap gap-1", children: p.style.split(",").map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-sm badge-outline", style: { borderColor: "#8D5273", color: "#8D5273" }, children: s.trim() }, i)) })
         ] }),
-        p.presentations && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Presentations" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/80", children: p.presentations })
+        p.presentations && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Presentations" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/80", children: p.presentations })
         ] }),
-        p.modalities && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Modalities" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/80", children: p.modalities })
+        p.modalities && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Modalities" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/80", children: p.modalities })
         ] }),
-        p.billing_types && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Billing" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm", children: p.billing_types })
+        p.billing_types && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Billing" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm", children: p.billing_types })
         ] }),
-        p.religions_groups && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Cultural / Religious" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm", children: p.religions_groups })
+        p.religions_groups && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Cultural / Religious" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm", children: p.religions_groups })
         ] }),
-        p.last_updated && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs text-base-content/40", children: [
+        p.last_updated && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs text-base-content/40", children: [
           "Last updated: ",
           p.last_updated
         ] })
@@ -13610,11 +14032,11 @@
     ] }) });
   };
   function FindPractitioner({ practitioners: sourcePractitioners }) {
-    const practitioners = (0, import_react7.useMemo)(() => sourcePractitioners.map(suppressKristaIntake), [sourcePractitioners]);
-    const [gateClientType, setGateClientType] = (0, import_react7.useState)("");
-    const [gateAgeBracket, setGateAgeBracket] = (0, import_react7.useState)("");
-    const [gateClientGender, setGateClientGender] = (0, import_react7.useState)("");
-    const [includeMonthly, setIncludeMonthly] = (0, import_react7.useState)(false);
+    const practitioners = (0, import_react8.useMemo)(() => sourcePractitioners.map(suppressKristaIntake), [sourcePractitioners]);
+    const [gateClientType, setGateClientType] = (0, import_react8.useState)("");
+    const [gateAgeBracket, setGateAgeBracket] = (0, import_react8.useState)("");
+    const [gateClientGender, setGateClientGender] = (0, import_react8.useState)("");
+    const [includeMonthly, setIncludeMonthly] = (0, import_react8.useState)(false);
     const gateComplete = !!gateClientType && (gateClientType === "Supervision" || !!gateAgeBracket && !!gateClientGender);
     const AGE_BRACKET_MAP = {
       "Under 12": 10,
@@ -13626,53 +14048,58 @@
     };
     const gateAgeRep = gateAgeBracket ? AGE_BRACKET_MAP[gateAgeBracket] ?? null : null;
     const gateExcludeFemaleOnly = gateClientGender === "Male" || gateClientGender === "Non-binary / Other";
-    const [keyword, setKeyword] = (0, import_react7.useState)("");
-    const [selectedLocations, setSelectedLocations] = (0, import_react7.useState)([]);
-    const [locationMatchAll, setLocationMatchAll] = (0, import_react7.useState)(false);
-    const [gender, setGender] = (0, import_react7.useState)("");
-    const [clientType, setClientType] = (0, import_react7.useState)("");
-    const [therapistType, setTherapistType] = (0, import_react7.useState)("");
-    const [afterHours, setAfterHours] = (0, import_react7.useState)(false);
-    const [hasAvailability, setHasAvailability] = (0, import_react7.useState)(true);
-    const [selectedPresentations, setSelectedPresentations] = (0, import_react7.useState)([]);
-    const [presentationsMatchAll, setPresentationsMatchAll] = (0, import_react7.useState)(false);
-    const [selectedModalities, setSelectedModalities] = (0, import_react7.useState)([]);
-    const [modalitiesMatchAll, setModalitiesMatchAll] = (0, import_react7.useState)(false);
-    const [selectedStyles, setSelectedStyles] = (0, import_react7.useState)([]);
-    const [stylesMatchAll, setStylesMatchAll] = (0, import_react7.useState)(false);
-    const [clientAge, setClientAge] = (0, import_react7.useState)("");
-    const [selectedPractitionerNames, setSelectedPractitionerNames] = (0, import_react7.useState)([]);
-    const [selectedAvailabilityTypes, setSelectedAvailabilityTypes] = (0, import_react7.useState)([]);
-    const [selectedDays, setSelectedDays] = (0, import_react7.useState)([]);
-    const [daysMatchAll, setDaysMatchAll] = (0, import_react7.useState)(false);
-    const [selectedBillingTypes, setSelectedBillingTypes] = (0, import_react7.useState)([]);
-    const [selectedNames, setSelectedNames] = (0, import_react7.useState)([]);
-    const [showSendModal, setShowSendModal] = (0, import_react7.useState)(false);
-    const [sentSuccess, setSentSuccess] = (0, import_react7.useState)(false);
-    const [cannotUseKristaSlots, setCannotUseKristaSlots] = (0, import_react7.useState)(false);
-    const [nonComplexEmdrConfirmed, setNonComplexEmdrConfirmed] = (0, import_react7.useState)(false);
-    const [kristaDiaryVerified, setKristaDiaryVerified] = (0, import_react7.useState)(false);
-    (0, import_react7.useEffect)(() => {
+    const [keyword, setKeyword] = (0, import_react8.useState)("");
+    const [keywordMatchAll, setKeywordMatchAll] = (0, import_react8.useState)(true);
+    const [keywordReset, setKeywordReset] = (0, import_react8.useState)(0);
+    const keywordOptions = (0, import_react8.useMemo)(() => buildKeywordSuggestions(practitioners, [...CANONICAL_PRESENTATIONS, ...CANONICAL_MODALITIES]), [practitioners]);
+    const [selectedLocations, setSelectedLocations] = (0, import_react8.useState)([]);
+    const [locationMatchAll, setLocationMatchAll] = (0, import_react8.useState)(false);
+    const [gender, setGender] = (0, import_react8.useState)("");
+    const [clientType, setClientType] = (0, import_react8.useState)("");
+    const [therapistType, setTherapistType] = (0, import_react8.useState)("");
+    const [afterHours, setAfterHours] = (0, import_react8.useState)(false);
+    const [hasAvailability, setHasAvailability] = (0, import_react8.useState)(true);
+    const [selectedPresentations, setSelectedPresentations] = (0, import_react8.useState)([]);
+    const [presentationsMatchAll, setPresentationsMatchAll] = (0, import_react8.useState)(false);
+    const [selectedModalities, setSelectedModalities] = (0, import_react8.useState)([]);
+    const [modalitiesMatchAll, setModalitiesMatchAll] = (0, import_react8.useState)(false);
+    const [selectedStyles, setSelectedStyles] = (0, import_react8.useState)([]);
+    const [stylesMatchAll, setStylesMatchAll] = (0, import_react8.useState)(false);
+    const [clientAge, setClientAge] = (0, import_react8.useState)("");
+    const [selectedPractitionerNames, setSelectedPractitionerNames] = (0, import_react8.useState)([]);
+    const [selectedAvailabilityTypes, setSelectedAvailabilityTypes] = (0, import_react8.useState)([]);
+    const [selectedDays, setSelectedDays] = (0, import_react8.useState)([]);
+    const [daysMatchAll, setDaysMatchAll] = (0, import_react8.useState)(false);
+    const [selectedBillingTypes, setSelectedBillingTypes] = (0, import_react8.useState)([]);
+    const [selectedNames, setSelectedNames] = (0, import_react8.useState)([]);
+    const [showSendModal, setShowSendModal] = (0, import_react8.useState)(false);
+    const [sentSuccess, setSentSuccess] = (0, import_react8.useState)(false);
+    const [cannotUseKristaSlots, setCannotUseKristaSlots] = (0, import_react8.useState)(false);
+    const [nonComplexEmdrConfirmed, setNonComplexEmdrConfirmed] = (0, import_react8.useState)(false);
+    const [kristaDiaryVerified, setKristaDiaryVerified] = (0, import_react8.useState)(false);
+    (0, import_react8.useEffect)(() => {
       setKristaDiaryVerified(false);
-    }, [gateClientType, gateAgeRep, gateExcludeFemaleOnly, keyword, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
-    const allPractitionerNames = (0, import_react7.useMemo)(() => practitioners.map((p) => p.name).sort(), [practitioners]);
-    const results = (0, import_react7.useMemo)(() => {
-      const filters = { keyword, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: selectedAvailabilityTypes, days: selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
+    }, [gateClientType, gateAgeRep, gateExcludeFemaleOnly, keyword, keywordMatchAll, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
+    const allPractitionerNames = (0, import_react8.useMemo)(() => practitioners.map((p) => p.name).sort(), [practitioners]);
+    const results = (0, import_react8.useMemo)(() => {
+      const filters = { keyword, keywordMatchAll, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: selectedAvailabilityTypes, days: selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
       return practitioners.filter((p) => !p.referral_only).filter((p) => p.name !== KRISTA_NAME || !cannotUseKristaSlots).map((p) => ({ p, score: scoreMatch(p, filters) })).filter((item) => item.score >= 0).sort((a, b) => b.score - a.score || a.p.name.localeCompare(b.p.name));
-    }, [practitioners, keyword, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
-    const potentialKrista = (0, import_react7.useMemo)(() => {
+    }, [practitioners, keyword, keywordMatchAll, selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours, hasAvailability, includeMonthly, selectedPresentations, presentationsMatchAll, selectedModalities, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames, selectedAvailabilityTypes, selectedDays, daysMatchAll, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, nonComplexEmdrConfirmed]);
+    const potentialKrista = (0, import_react8.useMemo)(() => {
       if (isKristaIntakePaused(KRISTA_NAME)) return null;
       if (!gateComplete || !hasKristaClinicalSpecificity(selectedModalities, selectedPresentations, nonComplexEmdrConfirmed, modalitiesMatchAll)) return null;
       const p = practitioners.find((p2) => isKristaIndividualEligible(p2, gateClientType, gateAgeRep, gateExcludeFemaleOnly));
       if (!p || !cannotUseKristaSlots && results.some((r) => r.p.name === KRISTA_NAME)) return null;
-      const clinical = { keyword, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours: false, hasAvailability: false, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: [], days: [], daysMatchAll: false, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
+      const clinical = { keyword, keywordMatchAll, locations: selectedLocations, locationMatchAll, gender, clientType, therapistType, afterHours: false, hasAvailability: false, includeMonthly, presentations: selectedPresentations, presentationsMatchAll, modalities: selectedModalities, modalitiesMatchAll, styles: selectedStyles, stylesMatchAll, billingTypes: selectedBillingTypes, clientAge, practitionerNames: selectedPractitionerNames, availabilityTypes: [], days: [], daysMatchAll: false, gateClientType, gateAgeRep, gateExcludeFemaleOnly, nonComplexEmdrConfirmed };
       return scoreMatch(p, clinical) >= 0 ? p : null;
-    }, [practitioners, gateComplete, selectedModalities, selectedPresentations, nonComplexEmdrConfirmed, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, results, keyword, selectedLocations, locationMatchAll, gender, clientType, therapistType, includeMonthly, presentationsMatchAll, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames]);
+    }, [practitioners, gateComplete, selectedModalities, selectedPresentations, nonComplexEmdrConfirmed, gateClientType, gateAgeRep, gateExcludeFemaleOnly, cannotUseKristaSlots, results, keyword, keywordMatchAll, selectedLocations, locationMatchAll, gender, clientType, therapistType, includeMonthly, presentationsMatchAll, modalitiesMatchAll, selectedStyles, stylesMatchAll, selectedBillingTypes, clientAge, selectedPractitionerNames]);
     const clearFilters = () => {
       setCannotUseKristaSlots(false);
       setNonComplexEmdrConfirmed(false);
       setKristaDiaryVerified(false);
       setKeyword("");
+      setKeywordMatchAll(true);
+      setKeywordReset((n) => n + 1);
       setSelectedLocations([]);
       setLocationMatchAll(false);
       setGender("");
@@ -13716,15 +14143,15 @@
       setSentSuccess(true);
       setTimeout(() => setSentSuccess(false), 4e3);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "pb-24", children: [
-      sentSuccess && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "alert alert-success mb-4", children: /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { children: "\u2713 Email sent successfully to the client!" }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-xl mb-5 px-6 py-5", style: { backgroundColor: "#f0edf5" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between gap-2 mb-4", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded text-white", style: { backgroundColor: "#2C244C" }, children: "Required" }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-semibold text-base", style: { color: "#2C244C" }, children: "Tell us about the client first" })
+    return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "pb-24", children: [
+      sentSuccess && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "alert alert-success mb-4", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { children: "\u2713 Email sent successfully to the client!" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-xl mb-5 px-6 py-5", style: { backgroundColor: "#f0edf5" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between gap-2 mb-4", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded text-white", style: { backgroundColor: "#2C244C" }, children: "Required" }),
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold text-base", style: { color: "#2C244C" }, children: "Tell us about the client first" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
             "button",
             {
               onClick: resetAll,
@@ -13735,13 +14162,13 @@
             }
           )
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex flex-wrap gap-10 mb-5", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-wrap gap-10 mb-5", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
               "Session type ",
-              gateClientType && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
+              gateClientType && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Individual", "Couples", "Supervision"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Individual", "Couples", "Supervision"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               "button",
               {
                 onClick: () => {
@@ -13758,12 +14185,12 @@
               opt
             )) })
           ] }),
-          gateClientType !== "Supervision" && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
+          gateClientType !== "Supervision" && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
               "Client's age ",
-              gateAgeBracket && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
+              gateAgeBracket && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Under 12", "12\u201315", "16\u201317", "18\u201324", "25+", "60+"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Under 12", "12\u201315", "16\u201317", "18\u201324", "25+", "60+"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               "button",
               {
                 onClick: () => setGateAgeBracket(opt),
@@ -13775,12 +14202,12 @@
             )) })
           ] })
         ] }),
-        gateClientType !== "Supervision" && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
+        gateClientType !== "Supervision" && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
             "Client's gender ",
-            gateClientGender && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
+            gateClientGender && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-green-600 ml-1", children: "\u2713" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Male", "Female", "Non-binary / Other"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "flex gap-2 flex-wrap", children: ["Male", "Female", "Non-binary / Other"].map((opt) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
             "button",
             {
               onClick: () => setGateClientGender(opt),
@@ -13790,16 +14217,16 @@
             },
             opt
           )) }),
-          (gateClientGender === "Male" || gateClientGender === "Non-binary / Other") && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs mt-2", style: { color: "#8D5273" }, children: "\u26A0\uFE0F Alex Barry, Chiara Killey and Clare Tuttleby accept female clients only." })
+          (gateClientGender === "Male" || gateClientGender === "Non-binary / Other") && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs mt-2", style: { color: "#8D5273" }, children: "\u26A0\uFE0F Alex Barry, Chiara Killey and Clare Tuttleby accept female clients only." })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "mt-4 pt-4", style: { borderTop: "1px solid #CDA8BA" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mt-4 pt-4", style: { borderTop: "1px solid #CDA8BA" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold mb-2", style: { color: "#2C244C" }, children: [
             "Include monthly availability?",
             " ",
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "font-normal", style: { color: "#8D5273" }, children: "Only for low risk or approved clients" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-normal", style: { color: "#8D5273" }, children: "Only for low risk or approved clients" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex gap-2 flex-wrap items-center", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex gap-2 flex-wrap items-center", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               "button",
               {
                 onClick: () => setIncludeMonthly(false),
@@ -13808,7 +14235,7 @@
                 children: "No (default)"
               }
             ),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               "button",
               {
                 onClick: () => setIncludeMonthly(true),
@@ -13817,37 +14244,24 @@
                 children: "\u2713 Yes \u2014 include monthly slots"
               }
             ),
-            includeMonthly && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs", style: { color: "#8D5273" }, children: "Monthly availability will be shown on all cards" })
+            includeMonthly && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs", style: { color: "#8D5273" }, children: "Monthly availability will be shown on all cards" })
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)(import_jsx_runtime6.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "card bg-white shadow-sm border mb-6", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "card-body p-4", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("h2", { className: "font-bold text-lg mb-3", children: "Search and Filter" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "mb-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Keywords" }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
-              "input",
-              {
-                type: "text",
-                placeholder: "e.g. trauma, EMDR, anxiety, LGBTQ, eating disorder...",
-                className: "input input-bordered w-full",
-                value: keyword,
-                onChange: (e) => setKeyword(e.target.value)
-              }
-            ),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/50 mt-1", children: "Searches presentations, modalities, name and specialty" })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mb-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Location" }),
-                selectedLocations.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setLocationMatchAll(false), className: `px-2 py-0.5 ${!locationMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setLocationMatchAll(true), className: `px-2 py-0.5 ${locationMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(import_jsx_runtime7.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card bg-white shadow-sm border mb-6", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "card-body p-4", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { className: "font-bold text-lg mb-3", children: "Search and Filter" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(KeywordSearch, { value: keyword, onChange: setKeyword, options: keywordOptions, matchAll: keywordMatchAll, onMatchAll: setKeywordMatchAll }, keywordReset),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mb-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Location" }),
+                selectedLocations.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setLocationMatchAll(false), className: `px-2 py-0.5 ${!locationMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setLocationMatchAll(true), className: `px-2 py-0.5 ${locationMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 MultiSelectDropdown,
                 {
                   label: "",
@@ -13858,40 +14272,40 @@
                 }
               )
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Gender" }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("select", { className: "select select-bordered w-full select-sm", value: gender, onChange: (e) => setGender(e.target.value), children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "", children: "Any gender" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Female", children: "Female" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Male", children: "Male" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Gender" }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("select", { className: "select select-bordered w-full select-sm", value: gender, onChange: (e) => setGender(e.target.value), children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "", children: "Any gender" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Female", children: "Female" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Male", children: "Male" })
               ] })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Client Type" }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("select", { className: "select select-bordered w-full select-sm", value: clientType, onChange: (e) => setClientType(e.target.value), children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "", children: "Any" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Individual", children: "Individual" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Couples", children: "Couples" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Client Type" }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("select", { className: "select select-bordered w-full select-sm", value: clientType, onChange: (e) => setClientType(e.target.value), children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "", children: "Any" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Individual", children: "Individual" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Couples", children: "Couples" })
               ] })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Therapist Type" }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("select", { className: "select select-bordered w-full select-sm", value: therapistType, onChange: (e) => setTherapistType(e.target.value), children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "", children: "Any type" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Clinical Psychologist", children: "Clinical Psychologist" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Psychologist", children: "Psychologist" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Social Worker", children: "Social Worker" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Psychotherapist", children: "Psychotherapist" }),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("option", { value: "Counsellor", children: "Counsellor" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Therapist Type" }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("select", { className: "select select-bordered w-full select-sm", value: therapistType, onChange: (e) => setTherapistType(e.target.value), children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "", children: "Any type" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Clinical Psychologist", children: "Clinical Psychologist" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Psychologist", children: "Psychologist" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Social Worker", children: "Social Worker" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Psychotherapist", children: "Psychotherapist" }),
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "Counsellor", children: "Counsellor" })
               ] })
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-3 mb-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Presentations" }),
-                selectedPresentations.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-3 mb-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Presentations" }),
+                selectedPresentations.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                     "button",
                     {
                       onClick: () => setPresentationsMatchAll(false),
@@ -13899,7 +14313,7 @@
                       children: "Match any"
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                     "button",
                     {
                       onClick: () => setPresentationsMatchAll(true),
@@ -13909,7 +14323,7 @@
                   )
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 MultiSelectDropdown,
                 {
                   label: "",
@@ -13920,11 +14334,11 @@
                 }
               )
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Modalities" }),
-                selectedModalities.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Modalities" }),
+                selectedModalities.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                     "button",
                     {
                       onClick: () => setModalitiesMatchAll(false),
@@ -13932,7 +14346,7 @@
                       children: "Match any"
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                     "button",
                     {
                       onClick: () => setModalitiesMatchAll(true),
@@ -13942,7 +14356,7 @@
                   )
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 MultiSelectDropdown,
                 {
                   label: "",
@@ -13953,15 +14367,15 @@
                 }
               )
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Therapist Style" }),
-                selectedStyles.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setStylesMatchAll(false), className: `px-2 py-0.5 ${!stylesMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setStylesMatchAll(true), className: `px-2 py-0.5 ${stylesMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Therapist Style" }),
+                selectedStyles.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setStylesMatchAll(false), className: `px-2 py-0.5 ${!stylesMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setStylesMatchAll(true), className: `px-2 py-0.5 ${stylesMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 MultiSelectDropdown,
                 {
                   label: "",
@@ -13972,7 +14386,7 @@
                 }
               )
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               MultiSelectDropdown,
               {
                 label: "Billing / Funding",
@@ -13983,10 +14397,10 @@
               }
             )
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-3 mb-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Client Age" }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-3 mb-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("label", { className: "label label-text font-semibold pb-1", children: "Client Age" }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 "input",
                 {
                   type: "number",
@@ -13998,9 +14412,9 @@
                   onChange: (e) => setClientAge(e.target.value)
                 }
               ),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs text-base-content/50 mt-1", children: "Filters to practitioners who accept this age" })
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs text-base-content/50 mt-1", children: "Filters to practitioners who accept this age" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               MultiSelectDropdown,
               {
                 label: "Practitioner Name",
@@ -14010,7 +14424,7 @@
                 placeholder: "Any practitioner"
               }
             ),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               MultiSelectDropdown,
               {
                 label: "Availability Type",
@@ -14020,15 +14434,15 @@
                 placeholder: "Any type"
               }
             ),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Day of Week" }),
-                selectedDays.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setDaysMatchAll(false), className: `px-2 py-0.5 ${!daysMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setDaysMatchAll(true), className: `px-2 py-0.5 ${daysMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-1", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide", children: "Day of Week" }),
+                selectedDays.length > 1 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex rounded overflow-hidden border border-purple-200 text-xs", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setDaysMatchAll(false), className: `px-2 py-0.5 ${!daysMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match any" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setDaysMatchAll(true), className: `px-2 py-0.5 ${daysMatchAll ? "bg-purple-600 text-white" : "bg-white text-purple-600"}`, children: "Match all" })
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
                 MultiSelectDropdown,
                 {
                   label: "",
@@ -14040,56 +14454,56 @@
               )
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex flex-wrap gap-4 items-center", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("label", { className: "cursor-pointer flex items-center gap-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("input", { type: "checkbox", className: "checkbox checkbox-sm checkbox-primary", checked: hasAvailability, onChange: (e) => setHasAvailability(e.target.checked) }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-sm font-medium", children: "Has current availability" })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-wrap gap-4 items-center", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "cursor-pointer flex items-center gap-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("input", { type: "checkbox", className: "checkbox checkbox-sm checkbox-primary", checked: hasAvailability, onChange: (e) => setHasAvailability(e.target.checked) }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-sm font-medium", children: "Has current availability" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("label", { className: "cursor-pointer flex items-center gap-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("input", { type: "checkbox", className: "checkbox checkbox-sm checkbox-accent", checked: afterHours, onChange: (e) => setAfterHours(e.target.checked) }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { className: "text-sm font-medium", children: "After hours" })
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "cursor-pointer flex items-center gap-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("input", { type: "checkbox", className: "checkbox checkbox-sm checkbox-accent", checked: afterHours, onChange: (e) => setAfterHours(e.target.checked) }),
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-sm font-medium", children: "After hours" })
             ] }),
-            hasFilters && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: clearFilters, className: "btn btn-ghost btn-xs ml-auto", children: "Clear filters" })
+            hasFilters && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: clearFilters, className: "btn btn-ghost btn-xs ml-auto", children: "Clear filters" })
           ] })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center justify-between mb-4", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("h2", { className: "font-bold text-lg", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center justify-between mb-4", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("h2", { className: "font-bold text-lg", children: [
             results.length,
             " Practitioner",
             results.length !== 1 ? "s" : "",
             hasFilters ? " matched" : ""
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2", children: [
-            keyword && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-sm text-base-content/60", children: "Sorted by relevance" }),
-            selectedNames.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-sm text-base-content/60", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2", children: [
+            keyword && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/60", children: "Sorted by relevance" }),
+            selectedNames.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-sm text-base-content/60", children: [
                 selectedNames.length,
                 " selected"
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: () => setSelectedNames([]), className: "btn btn-ghost btn-xs", children: "Clear" })
+              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setSelectedNames([]), className: "btn btn-ghost btn-xs", children: "Clear" })
             ] })
           ] })
         ] }),
-        gateComplete && gateClientType === "Individual" && !isKristaIntakePaused(KRISTA_NAME) && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "rounded-lg border p-3 mb-4 text-sm", style: { borderColor: "#CDA8BA" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "font-semibold", children: "Krista \u2014 staff referral checks" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("label", { className: "flex gap-2 mt-2", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("input", { type: "checkbox", checked: cannotUseKristaSlots, onChange: (e) => {
+        gateComplete && gateClientType === "Individual" && !isKristaIntakePaused(KRISTA_NAME) && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg border p-3 mb-4 text-sm", style: { borderColor: "#CDA8BA" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "font-semibold", children: "Krista \u2014 staff referral checks" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "flex gap-2 mt-2", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("input", { type: "checkbox", checked: cannotUseKristaSlots, onChange: (e) => {
               setCannotUseKristaSlots(e.target.checked);
               setSelectedNames((n) => n.filter((x) => x !== KRISTA_NAME));
             } }),
             "Client cannot attend Krista\u2019s confirmed fortnightly Monday 8:30am\u201310am or 12pm\u20131:30pm slots (from 19 October 2026)."
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("label", { className: "flex gap-2 mt-2", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("input", { type: "checkbox", checked: nonComplexEmdrConfirmed, onChange: (e) => setNonComplexEmdrConfirmed(e.target.checked) }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "flex gap-2 mt-2", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("input", { type: "checkbox", checked: nonComplexEmdrConfirmed, onChange: (e) => setNonComplexEmdrConfirmed(e.target.checked) }),
             "For Krista EMDR referrals: staff have confirmed the presentation is non-complex. Generic trauma/PTSD is not sufficient."
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-xs mt-2", children: "Select an IFS modality, non-complex EMDR, or difficult psychedelic experience / bad-trip integration presentation for contact-only matching. Psychedelic-assisted therapy is not offered here." })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-xs mt-2", children: "Select an IFS modality, non-complex EMDR, or difficult psychedelic experience / bad-trip integration presentation for contact-only matching. Psychedelic-assisted therapy is not offered here." })
         ] }),
-        !gateComplete ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "card bg-white shadow-sm border", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "card-body text-center py-12", children: /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-base font-medium", style: { color: "#2C244C" }, children: "Complete the required questions above to see matching practitioners" }) }) }) : results.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "card bg-white shadow-sm border", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "card-body text-center py-12", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-lg", style: { color: "#36454F" }, children: "No practitioners match your search" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-sm", style: { color: "#CDA8BA" }, children: "Try removing some filters" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { onClick: clearFilters, className: "btn btn-sm mt-4 mx-auto text-white", style: { backgroundColor: "#2C244C" }, children: "Clear Filters" })
-        ] }) }) : /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { children: results.map((item, idx) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+        !gateComplete ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card bg-white shadow-sm border", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card-body text-center py-12", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-base font-medium", style: { color: "#2C244C" }, children: "Complete the required questions above to see matching practitioners" }) }) }) : results.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card bg-white shadow-sm border", style: { borderColor: "#CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "card-body text-center py-12", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-lg", style: { color: "#36454F" }, children: "No practitioners match your search" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-sm", style: { color: "#CDA8BA" }, children: "Try removing some filters" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: clearFilters, className: "btn btn-sm mt-4 mx-auto text-white", style: { backgroundColor: "#2C244C" }, children: "Clear Filters" })
+        ] }) }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { children: results.map((item, idx) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
           PractitionerCard,
           {
             p: item.p,
@@ -14100,6 +14514,7 @@
             gateClientType,
             selectedPresentations,
             selectedModalities,
+            keyword,
             diaryVerified: item.p.name === KRISTA_NAME && kristaDiaryVerified,
             onDiaryVerify: (verified) => {
               setKristaDiaryVerified(verified);
@@ -14107,31 +14522,31 @@
             }
           }
         ) }, idx)) }),
-        potentialKrista && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("section", { className: "rounded-lg border p-4 mt-4", style: { borderColor: "#8D5273", backgroundColor: "#fdf8fb" }, "aria-label": "Potential match \u2014 contact Krista", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("h3", { className: "font-bold", children: "Potential match \u2014 contact Krista" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-bold mt-1", children: "STAFF ONLY \u2014 NOT BOOKABLE / NOT FOR CLIENT EMAIL" }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("p", { className: "text-sm mt-2", children: [
+        potentialKrista && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { className: "rounded-lg border p-4 mt-4", style: { borderColor: "#8D5273", backgroundColor: "#fdf8fb" }, "aria-label": "Potential match \u2014 contact Krista", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h3", { className: "font-bold", children: "Potential match \u2014 contact Krista" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold mt-1", children: "STAFF ONLY \u2014 NOT BOOKABLE / NOT FOR CLIENT EMAIL" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("p", { className: "text-sm mt-2", children: [
             potentialKrista.name,
             " may clinically fit. Contact Krista to discuss an individual referral and confirm a suitable time. No appointment outside the two fixed slots is confirmed. Tuesdays are telehealth only; extra Monday afternoon appointments require Anna\u2019s room approval."
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "text-sm mt-2", children: "IFS; non-complex EMDR only (new to EMDR); difficult psychedelic experience integration; interest in long-term work. Do not offer psychedelic-assisted therapy." })
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-sm mt-2", children: "IFS; non-complex EMDR only (new to EMDR); difficult psychedelic experience integration; interest in long-term work. Do not offer psychedelic-assisted therapy." })
         ] }),
-        selectedPractitioners.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "fixed bottom-0 left-0 right-0 z-50 p-4 bg-white shadow-lg", style: { borderTop: "2px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "max-w-4xl mx-auto flex items-center justify-between gap-4", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(SquareCheckBig, { size: 18, style: { color: "#8D5273" } }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "font-semibold", children: [
+        selectedPractitioners.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "fixed bottom-0 left-0 right-0 z-50 p-4 bg-white shadow-lg", style: { borderTop: "2px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "max-w-4xl mx-auto flex items-center justify-between gap-4", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(SquareCheckBig, { size: 18, style: { color: "#8D5273" } }),
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "font-semibold", children: [
               selectedPractitioners.length,
               " practitioner",
               selectedPractitioners.length !== 1 ? "s" : "",
               " selected"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { className: "text-base-content/50 text-sm hidden sm:inline", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-base-content/50 text-sm hidden sm:inline", children: [
               "\u2014 ",
               selectedPractitioners.map((p) => p.name.split(" ")[0]).join(", ")
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "flex items-center gap-2", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex items-center gap-2", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
               "button",
               {
                 onClick: () => setSelectedNames([]),
@@ -14140,21 +14555,21 @@
                 children: "\u2715 Clear All"
               }
             ),
-            /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)(
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(
               "button",
               {
                 onClick: () => setShowSendModal(true),
                 className: "btn gap-2 text-white",
                 style: { backgroundColor: "#2C244C" },
                 children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Send, { size: 16 }),
+                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Send, { size: 16 }),
                   "Send to Client"
                 ]
               }
             )
           ] })
         ] }) }),
-        showSendModal && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+        showSendModal && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
           SendClientModal_default,
           {
             selected: selectedPractitioners,
@@ -14170,24 +14585,24 @@
     ] });
   }
 
-  // apps/practitioner-availability/Directory.tsx
-  var import_react8 = __toESM(require_react());
-  var import_jsx_runtime7 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/Directory.tsx
+  var import_react9 = __toESM(require_react());
+  var import_jsx_runtime8 = __toESM(require_jsx_runtime());
   function Directory({ practitioners }) {
-    const [search, setSearch] = (0, import_react8.useState)("");
-    const [sortBy, setSortBy] = (0, import_react8.useState)("name");
-    const [selected, setSelected] = (0, import_react8.useState)(null);
-    const filtered = (0, import_react8.useMemo)(() => {
+    const [search, setSearch] = (0, import_react9.useState)("");
+    const [sortBy, setSortBy] = (0, import_react9.useState)("name");
+    const [selected, setSelected] = (0, import_react9.useState)(null);
+    const filtered = (0, import_react9.useMemo)(() => {
       const q = search.toLowerCase();
       return practitioners.map((p) => suppressKristaIntake(p)).filter((p) => !p.referral_only).filter((p) => !q || p.name.toLowerCase().includes(q) || (p.title || "").toLowerCase().includes(q) || (p.therapist_type || "").toLowerCase().includes(q)).sort((a, b) => {
         if (sortBy === "name") return a.name.localeCompare(b.name);
         return a.therapist_type.localeCompare(b.therapist_type) || a.name.localeCompare(b.name);
       });
     }, [practitioners, search, sortBy]);
-    return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-      selected && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4", onClick: () => setSelected(null), children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto", onClick: (e) => e.stopPropagation(), children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { style: { background: "linear-gradient(135deg,#2C244C 0%,#8D5273 100%)", borderRadius: "16px 16px 0 0", padding: "20px 24px" }, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 16 }, children: [
-          selected.photo_url ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+      selected && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4", onClick: () => setSelected(null), children: /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto", onClick: (e) => e.stopPropagation(), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { style: { background: "linear-gradient(135deg,#2C244C 0%,#8D5273 100%)", borderRadius: "16px 16px 0 0", padding: "20px 24px" }, children: /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 16 }, children: [
+          selected.photo_url ? /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
             "img",
             {
               src: `./public/photos/${selected.photo_url.split("/").pop()}`,
@@ -14195,91 +14610,91 @@
               height: 72,
               style: { borderRadius: "50%", border: "3px solid rgba(255,255,255,0.35)", objectFit: "cover", width: 72, height: 72, flexShrink: 0 }
             }
-          ) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { style: { width: 72, height: 72, borderRadius: "50%", background: "rgba(255,255,255,0.2)", border: "3px solid rgba(255,255,255,0.35)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 28, color: "#fff", flexShrink: 0 }, children: selected.name.charAt(0) }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { style: { flex: 1 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h3", { style: { fontSize: 20, fontWeight: 700, color: "#fff", margin: 0 }, children: selected.name }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { style: { fontSize: 13, color: "#e8d4e4", margin: "2px 0 0" }, children: selected.title }),
-            selected.qualifications && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { style: { fontSize: 11, color: "rgba(255,255,255,0.6)", margin: "2px 0 0", fontStyle: "italic" }, children: selected.qualifications }),
-            selected.pronouns && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { style: { fontSize: 11, color: "rgba(255,255,255,0.5)", margin: "2px 0 0" }, children: selected.pronouns })
+          ) : /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { style: { width: 72, height: 72, borderRadius: "50%", background: "rgba(255,255,255,0.2)", border: "3px solid rgba(255,255,255,0.35)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 28, color: "#fff", flexShrink: 0 }, children: selected.name.charAt(0) }),
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { style: { flex: 1 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h3", { style: { fontSize: 20, fontWeight: 700, color: "#fff", margin: 0 }, children: selected.name }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { style: { fontSize: 13, color: "#e8d4e4", margin: "2px 0 0" }, children: selected.title }),
+            selected.qualifications && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { style: { fontSize: 11, color: "rgba(255,255,255,0.6)", margin: "2px 0 0", fontStyle: "italic" }, children: selected.qualifications }),
+            selected.pronouns && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { style: { fontSize: 11, color: "rgba(255,255,255,0.5)", margin: "2px 0 0" }, children: selected.pronouns })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { onClick: () => setSelected(null), style: { color: "#fff", background: "rgba(255,255,255,0.15)", border: "none", borderRadius: "50%", width: 32, height: 32, cursor: "pointer", fontSize: 16, flexShrink: 0, lineHeight: "32px" }, children: "\u2715" })
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("button", { onClick: () => setSelected(null), style: { color: "#fff", background: "rgba(255,255,255,0.15)", border: "none", borderRadius: "50%", width: 32, height: 32, cursor: "pointer", fontSize: 16, flexShrink: 0, lineHeight: "32px" }, children: "\u2715" })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "p-6", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(PractitionerNotes, { practitioner: selected }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "grid grid-cols-2 gap-3 mb-4 text-sm", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Fees:" }),
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "whitespace-pre-line", children: selected.fees })
+        /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "p-6", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(PractitionerNotes, { practitioner: selected }),
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "grid grid-cols-2 gap-3 mb-4 text-sm", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Fees:" }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "whitespace-pre-line", children: selected.fees })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Medicare:" }),
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "whitespace-pre-line", children: selected.medicare_rebate })
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Medicare:" }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "whitespace-pre-line", children: selected.medicare_rebate })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Gender:" }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Gender:" }),
               " ",
               selected.gender || "\u2014"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Ages:" }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Ages:" }),
               " ",
               selected.age_range || "\u2014"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Clients:" }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Clients:" }),
               " ",
               selected.client_types || "\u2014"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Languages:" }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Languages:" }),
               " ",
               selected.languages || "English"
             ] }),
-            selected.billing_types && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "col-span-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Billing:" }),
+            selected.billing_types && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "col-span-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Billing:" }),
               " ",
               selected.billing_types
             ] }),
-            selected.after_hours && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "col-span-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "After hours:" }),
+            selected.after_hours && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "col-span-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "After hours:" }),
               " ",
               selected.after_hours
             ] }),
-            selected.religions_groups && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "col-span-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "font-semibold", children: "Cultural/Religious:" }),
+            selected.religions_groups && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "col-span-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-semibold", children: "Cultural/Religious:" }),
               " ",
               selected.religions_groups
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "space-y-3", children: [
-            selected.presentations && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Presentations" }),
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm", children: selected.presentations })
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "space-y-3", children: [
+            selected.presentations && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Presentations" }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-sm", children: selected.presentations })
             ] }),
-            selected.modalities && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Modalities" }),
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm", children: selected.modalities })
+            selected.modalities && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Modalities" }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-sm", children: selected.modalities })
             ] }),
-            !isKristaIntakePaused(selected.name) && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Availability" }),
-              (selected.locations || []).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mb-2", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-xs font-semibold text-base-content/60", children: [
+            !isKristaIntakePaused(selected.name) && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-1", children: "Availability" }),
+              (selected.locations || []).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "mb-2", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "text-xs font-semibold text-base-content/60", children: [
                   "\u{1F4CD} ",
                   loc.location
                 ] }),
-                loc.availability ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm whitespace-pre-line", style: { color: "#366188" }, children: Array.isArray(loc.availability) ? loc.availability.join("\n") : loc.availability }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "None listed" })
+                loc.availability ? /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-sm whitespace-pre-line", style: { color: "#366188" }, children: Array.isArray(loc.availability) ? loc.availability.join("\n") : loc.availability }) : /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-sm text-base-content/40 italic", children: "None listed" })
               ] }, i))
             ] })
           ] }),
-          selected.bio && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mt-4", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-2", children: "About" }),
-            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "text-sm text-base-content/80 whitespace-pre-line leading-relaxed", children: selected.bio })
+          selected.bio && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "mt-4", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-bold text-base-content/50 uppercase tracking-wide mb-2", children: "About" }),
+            /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-sm text-base-content/80 whitespace-pre-line leading-relaxed", children: selected.bio })
           ] }),
-          selected.link_to_bio && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "mt-4", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("a", { href: selected.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "btn btn-primary btn-sm", children: "View Full Bio \u2197" }) })
+          selected.link_to_bio && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "mt-4", children: /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("a", { href: selected.link_to_bio, target: "_blank", rel: "noopener noreferrer", className: "btn btn-primary btn-sm", children: "View Full Bio \u2197" }) })
         ] })
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mb-4 flex gap-3 items-center", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "mb-4 flex gap-3 items-center", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
           "input",
           {
             type: "text",
@@ -14289,30 +14704,30 @@
             onChange: (e) => setSearch(e.target.value)
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("select", { className: "select select-bordered select-sm", value: sortBy, onChange: (e) => setSortBy(e.target.value), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "name", children: "Sort by name" }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("option", { value: "type", children: "Sort by type" })
+        /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("select", { className: "select select-bordered select-sm", value: sortBy, onChange: (e) => setSortBy(e.target.value), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("option", { value: "name", children: "Sort by name" }),
+          /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("option", { value: "type", children: "Sort by type" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-sm text-base-content/60 whitespace-nowrap", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "text-sm text-base-content/60 whitespace-nowrap", children: [
           filtered.length,
           " practitioners"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3", children: filtered.map((p) => {
+      /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3", children: filtered.map((p) => {
         const hasAvail = (p.locations || []).some((l) => {
           if (!l.availability) return false;
           if (Array.isArray(l.availability)) return l.availability.length > 0;
           return l.availability.trim().length > 0;
         });
-        return /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
+        return /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
           "div",
           {
             className: "card bg-white shadow-sm cursor-pointer hover:shadow-md transition-all",
             style: { border: "1px solid #CDA8BA" },
             onClick: () => setSelected(p),
-            children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "card-body p-0 overflow-hidden", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { style: { background: "linear-gradient(135deg,#2C244C 0%,#8D5273 100%)", padding: "12px 14px", display: "flex", alignItems: "center", gap: 10 }, children: [
-                p.photo_url ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
+            children: /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "card-body p-0 overflow-hidden", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { style: { background: "linear-gradient(135deg,#2C244C 0%,#8D5273 100%)", padding: "12px 14px", display: "flex", alignItems: "center", gap: 10 }, children: [
+                p.photo_url ? /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
                   "img",
                   {
                     src: `./public/photos/${p.photo_url.split("/").pop()}`,
@@ -14320,30 +14735,30 @@
                     height: 48,
                     style: { borderRadius: "50%", border: "2px solid rgba(255,255,255,0.4)", objectFit: "cover", width: 48, height: 48, flexShrink: 0 }
                   }
-                ) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { style: { width: 48, height: 48, borderRadius: "50%", background: "rgba(255,255,255,0.2)", border: "2px solid rgba(255,255,255,0.4)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 20, color: "#fff", flexShrink: 0 }, children: p.name.charAt(0) }),
-                /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { style: { fontWeight: 700, color: "#fff", fontSize: 14, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }, children: p.name }),
-                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { style: { fontSize: 11, color: "#e8d4e4" }, children: p.title })
+                ) : /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { style: { width: 48, height: 48, borderRadius: "50%", background: "rgba(255,255,255,0.2)", border: "2px solid rgba(255,255,255,0.4)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 20, color: "#fff", flexShrink: 0 }, children: p.name.charAt(0) }),
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { style: { fontWeight: 700, color: "#fff", fontSize: 14, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }, children: p.name }),
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { style: { fontSize: 11, color: "#e8d4e4" }, children: p.title })
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-col gap-1 items-end", children: [
-                  !isKristaIntakePaused(p.name) && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: `badge badge-sm ${hasAvail ? "badge-success" : "badge-ghost"}`, children: hasAvail ? "Available" : "Waitlist" }),
-                  p.accepts_couples && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-info badge-xs", children: "Couples" }),
-                  p.alert && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { style: { backgroundColor: "#00B8C8", color: "white", borderRadius: "999px", padding: "1px 8px", fontSize: "11px", fontWeight: 700, marginLeft: "4px" }, children: "\u{1F6A8} Note" })
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex flex-col gap-1 items-end", children: [
+                  !isKristaIntakePaused(p.name) && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: `badge badge-sm ${hasAvail ? "badge-success" : "badge-ghost"}`, children: hasAvail ? "Available" : "Waitlist" }),
+                  p.accepts_couples && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "badge badge-info badge-xs", children: "Couples" }),
+                  p.alert && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { style: { backgroundColor: "#00B8C8", color: "white", borderRadius: "999px", padding: "1px 8px", fontSize: "11px", fontWeight: 700, marginLeft: "4px" }, children: "\u{1F6A8} Note" })
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { style: { padding: "10px 14px 12px" }, children: [
-                /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex gap-1 flex-wrap mb-1", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-outline badge-xs", children: p.gender || "\u2014" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-outline badge-xs", children: p.age_range }),
-                  p.pap_clinician === "Yes" && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-secondary badge-xs", children: "PAP" }),
-                  p.after_hours && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "badge badge-accent badge-xs", children: "AH" })
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { style: { padding: "10px 14px 12px" }, children: [
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex gap-1 flex-wrap mb-1", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "badge badge-outline badge-xs", children: p.gender || "\u2014" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "badge badge-outline badge-xs", children: p.age_range }),
+                  p.pap_clinician === "Yes" && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "badge badge-secondary badge-xs", children: "PAP" }),
+                  p.after_hours && /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "badge badge-accent badge-xs", children: "AH" })
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex gap-1 flex-wrap", children: [
-                  (p.locations || []).slice(0, 2).map((l, i) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-xs text-base-content/50 truncate", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex gap-1 flex-wrap", children: [
+                  (p.locations || []).slice(0, 2).map((l, i) => /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("span", { className: "text-xs text-base-content/50 truncate", children: [
                     "\u{1F4CD} ",
                     l.location
                   ] }, i)),
-                  (p.locations || []).length > 2 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "text-xs text-base-content/40", children: [
+                  (p.locations || []).length > 2 && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("span", { className: "text-xs text-base-content/40", children: [
                     "+",
                     (p.locations || []).length - 2
                   ] })
@@ -14357,9 +14772,9 @@
     ] });
   }
 
-  // apps/practitioner-availability/AvailabilitySnapshot.tsx
-  var import_react9 = __toESM(require_react());
-  var import_jsx_runtime8 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AvailabilitySnapshot.tsx
+  var import_react10 = __toESM(require_react());
+  var import_jsx_runtime9 = __toESM(require_jsx_runtime());
   function getAvailabilityLines(text, type) {
     if (!text) return [];
     const lines = Array.isArray(text) ? text : text.split("\n");
@@ -14379,9 +14794,9 @@
     return { time, type, date };
   }
   var AvailabilitySnapshot = ({ practitioners }) => {
-    const [filter, setFilter] = (0, import_react9.useState)("all");
-    const [search, setSearch] = (0, import_react9.useState)("");
-    const visible = (0, import_react9.useMemo)(() => {
+    const [filter, setFilter] = (0, import_react10.useState)("all");
+    const [search, setSearch] = (0, import_react10.useState)("");
+    const visible = (0, import_react10.useMemo)(() => {
       const q = search.toLowerCase();
       return [...practitioners].sort((a, b) => a.name.localeCompare(b.name)).map((prac) => {
         const locs = (prac.locations || []).map((loc) => ({
@@ -14402,9 +14817,9 @@
       { key: "weekly", label: "Weekly" },
       { key: "fortnightly", label: "Fortnightly" }
     ];
-    return /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex flex-wrap items-center gap-3 mb-5", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("label", { className: "input input-bordered flex items-center gap-2 flex-1 min-w-48", children: /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex flex-wrap items-center gap-3 mb-5", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("label", { className: "input input-bordered flex items-center gap-2 flex-1 min-w-48", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
           "input",
           {
             type: "search",
@@ -14414,7 +14829,7 @@
             onChange: (e) => setSearch(e.target.value)
           }
         ) }),
-        /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "join", children: FILTERS.map((f) => /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "join", children: FILTERS.map((f) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
           "button",
           {
             className: "join-item btn btn-sm",
@@ -14424,24 +14839,24 @@
           },
           f.key
         )) }),
-        /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("span", { className: "text-base-content/50 text-sm whitespace-nowrap", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { className: "text-base-content/50 text-sm whitespace-nowrap", children: [
           visible.length,
           " practitioner",
           visible.length !== 1 ? "s" : ""
         ] })
       ] }),
-      visible.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-center text-base-content/40 py-16 text-sm", children: "No availability found matching your filters." }) : /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "grid grid-cols-2 gap-3", children: visible.map(({ prac, locs }) => /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "card bg-white shadow-sm", style: { border: "1px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "card-body p-4 gap-2", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h3", { className: "font-bold text-base text-base-content", children: prac.name }),
-        locs.map((loc) => /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "mt-1", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "text-xs font-semibold text-base-content/50 uppercase tracking-wide mb-1", children: [
+      visible.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "text-center text-base-content/40 py-16 text-sm", children: "No availability found matching your filters." }) : /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "grid grid-cols-2 gap-3", children: visible.map(({ prac, locs }) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "card bg-white shadow-sm", style: { border: "1px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "card-body p-4 gap-2", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h3", { className: "font-bold text-base text-base-content", children: prac.name }),
+        locs.map((loc) => /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "mt-1", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "text-xs font-semibold text-base-content/50 uppercase tracking-wide mb-1", children: [
             "\u{1F4CD} ",
             loc.location
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("ul", { className: "space-y-1", children: loc.lines.map((line, i) => {
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("ul", { className: "space-y-1", children: loc.lines.map((line, i) => {
             const { time, type, date } = formatLine(line);
-            return /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("li", { className: "text-sm text-base-content flex items-baseline gap-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { children: time }),
-              type && /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("span", { className: "text-xs font-semibold px-1.5 py-0.5 rounded", style: { backgroundColor: type.toLowerCase() === "weekly" ? "rgba(54,97,136,0.12)" : "rgba(82,163,186,0.12)", color: type.toLowerCase() === "weekly" ? "#366188" : "#52A3BA" }, children: [
+            return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("li", { className: "text-sm text-base-content flex items-baseline gap-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { children: time }),
+              type && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { className: "text-xs font-semibold px-1.5 py-0.5 rounded", style: { backgroundColor: type.toLowerCase() === "weekly" ? "rgba(54,97,136,0.12)" : "rgba(82,163,186,0.12)", color: type.toLowerCase() === "weekly" ? "#366188" : "#52A3BA" }, children: [
                 type,
                 date ? ` \xB7 from ${date}` : ""
               ] })
@@ -14453,9 +14868,9 @@
   };
   var AvailabilitySnapshot_default = AvailabilitySnapshot;
 
-  // apps/practitioner-availability/components/IntakeTab.tsx
-  var import_react10 = __toESM(require_react());
-  var import_jsx_runtime9 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/IntakeTab.tsx
+  var import_react11 = __toESM(require_react());
+  var import_jsx_runtime10 = __toESM(require_jsx_runtime());
   var COLORS = {
     darkPurple: "#2C244C",
     mauve: "#8D5273",
@@ -14497,15 +14912,15 @@
     return "#f8e8ef";
   };
   function IntakeTab() {
-    const [text, setText] = (0, import_react10.useState)("");
-    const [intakeType, setIntakeType] = (0, import_react10.useState)("notes");
-    const [loading, setLoading] = (0, import_react10.useState)(false);
-    const [result, setResult] = (0, import_react10.useState)(null);
-    const [error, setError] = (0, import_react10.useState)("");
-    const [copied, setCopied] = (0, import_react10.useState)(false);
-    const [extracting, setExtracting] = (0, import_react10.useState)(false);
-    const [fileError, setFileError] = (0, import_react10.useState)("");
-    const fileInputRef = (0, import_react10.useRef)(null);
+    const [text, setText] = (0, import_react11.useState)("");
+    const [intakeType, setIntakeType] = (0, import_react11.useState)("notes");
+    const [loading, setLoading] = (0, import_react11.useState)(false);
+    const [result, setResult] = (0, import_react11.useState)(null);
+    const [error, setError] = (0, import_react11.useState)("");
+    const [copied, setCopied] = (0, import_react11.useState)(false);
+    const [extracting, setExtracting] = (0, import_react11.useState)(false);
+    const [fileError, setFileError] = (0, import_react11.useState)("");
+    const fileInputRef = (0, import_react11.useRef)(null);
     const handleFileUpload = async (file) => {
       if (!file) return;
       setFileError("");
@@ -14606,17 +15021,17 @@
         setTimeout(() => setCopied(false), 2500);
       }
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { maxWidth: 800, margin: "0 auto", padding: "24px 16px" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 4 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h2", { style: { color: COLORS.darkPurple, margin: 0 }, children: "\u{1F4DD} Intake & Practitioner Matching" }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { style: { fontSize: 12, color: "#6b5b8a", background: "#f0eef7", padding: "4px 10px", borderRadius: 20, whiteSpace: "nowrap" }, children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { maxWidth: 800, margin: "0 auto", padding: "24px 16px" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 4 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("h2", { style: { color: COLORS.darkPurple, margin: 0 }, children: "\u{1F4DD} Intake & Practitioner Matching" }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("span", { style: { fontSize: 12, color: "#6b5b8a", background: "#f0eef7", padding: "4px 10px", borderRadius: 20, whiteSpace: "nowrap" }, children: [
           "\u{1F4C5} Availability updated ",
           AVAILABILITY_LAST_UPDATED
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { style: { color: "#666", marginBottom: 24, fontSize: 14 }, children: "Paste intake notes, a form response, or a call transcript. Get an instant summary and practitioner match suggestions." }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }, children: [
-        ["form", "transcript", "notes"].map((t) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("p", { style: { color: "#666", marginBottom: 24, fontSize: 14 }, children: "Paste intake notes, a form response, or a call transcript. Get an instant summary and practitioner match suggestions." }),
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }, children: [
+        ["form", "transcript", "notes"].map((t) => /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
           "button",
           {
             onClick: () => setIntakeType(t),
@@ -14635,7 +15050,7 @@
           },
           t
         )),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
           "input",
           {
             ref: fileInputRef,
@@ -14648,7 +15063,7 @@
             }
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
           "button",
           {
             onClick: () => fileInputRef.current?.click(),
@@ -14668,11 +15083,11 @@
           }
         )
       ] }),
-      fileError && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginBottom: 8, fontSize: 12, color: "#c00", fontStyle: "italic" }, children: [
+      fileError && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginBottom: 8, fontSize: 12, color: "#c00", fontStyle: "italic" }, children: [
         "\u26A0\uFE0F ",
         fileError
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
         "textarea",
         {
           value: text,
@@ -14692,7 +15107,7 @@
           }
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
         "button",
         {
           onClick: handleSubmit,
@@ -14711,26 +15126,26 @@
           children: loading ? "\u23F3 Matching..." : "\u2728 Summarise & Match Practitioners"
         }
       ),
-      loading && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { style: { color: COLORS.mauve, marginTop: 12, fontSize: 13 }, children: "Matching against practitioner roster\u2026" }),
-      error && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginTop: 16, padding: 16, background: "#ffeaea", borderRadius: 8, color: "#c00", fontSize: 13 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("strong", { children: "\u26A0\uFE0F Matching unavailable" }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { marginTop: 6, color: "#800" }, children: error }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("details", { style: { marginTop: 8 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("summary", { style: { cursor: "pointer", color: "#a00", fontSize: 12 }, children: "Technical detail" }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { marginTop: 4, fontSize: 12, fontFamily: "monospace" }, children: error })
+      loading && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("p", { style: { color: COLORS.mauve, marginTop: 12, fontSize: 13 }, children: "Matching against practitioner roster\u2026" }),
+      error && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginTop: 16, padding: 16, background: "#ffeaea", borderRadius: 8, color: "#c00", fontSize: 13 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("strong", { children: "\u26A0\uFE0F Matching unavailable" }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { marginTop: 6, color: "#800" }, children: error }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("details", { style: { marginTop: 8 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("summary", { style: { cursor: "pointer", color: "#a00", fontSize: 12 }, children: "Technical detail" }),
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { marginTop: 4, fontSize: 12, fontFamily: "monospace" }, children: error })
         ] })
       ] }),
-      result && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginTop: 32 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: {
+      result && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginTop: 32 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: {
           background: COLORS.lightLilac,
           borderRadius: 12,
           padding: 20,
           marginBottom: 32,
           borderLeft: `4px solid ${COLORS.mauve}`
         }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h3", { style: { margin: 0, color: COLORS.darkPurple, fontSize: 16 }, children: "\u{1F4CB} Intake Summary" }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("h3", { style: { margin: 0, color: COLORS.darkPurple, fontSize: 16 }, children: "\u{1F4CB} Intake Summary" }),
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
               "button",
               {
                 onClick: handleCopy,
@@ -14748,35 +15163,35 @@
               }
             )
           ] }),
-          result.ai_display_summary ? /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(AISummaryDisplay, { text: result.ai_display_summary }) : /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryDisplay, { summary: result.summary })
+          result.ai_display_summary ? /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(AISummaryDisplay, { text: result.ai_display_summary }) : /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryDisplay, { summary: result.summary })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h3", { style: { color: COLORS.darkPurple, marginBottom: 4, fontSize: 18 }, children: "\u{1F3AF} Suggested Practitioners" }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { style: { color: "#666", fontSize: 13, marginBottom: 20 }, children: "Profile-based suggestions for staff review\u2014not confirmed clinical suitability. Check practitioner type, requested location, days, start date and weekly/fortnightly frequency before selecting. Cards may include monthly-only or otherwise unsuitable times; those are not offers matching the client\u2019s requirements." }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 20 }, children: result.matches.map((match, i) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(MatchCard, { match, rank: i + 1 }, i)) }),
-        result.email_intro && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(EmailIntroBox, { intro: result.email_intro, clientName: result.summary.client_name })
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("h3", { style: { color: COLORS.darkPurple, marginBottom: 4, fontSize: 18 }, children: "\u{1F3AF} Suggested Practitioners" }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("p", { style: { color: "#666", fontSize: 13, marginBottom: 20 }, children: "Profile-based suggestions for staff review\u2014not confirmed clinical suitability. Check practitioner type, requested location, days, start date and weekly/fortnightly frequency before selecting. Cards may include monthly-only or otherwise unsuitable times; those are not offers matching the client\u2019s requirements." }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 20 }, children: result.matches.map((match, i) => /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(MatchCard, { match, rank: i + 1 }, i)) }),
+        result.email_intro && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(EmailIntroBox, { intro: result.email_intro, clientName: result.summary.client_name })
       ] })
     ] });
   }
   function SummaryField({ label, value, highlight }) {
     if (!value || Array.isArray(value) && value.length === 0) return null;
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", gap: 8, fontSize: 13, marginBottom: 4 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { style: { color: COLORS.mauve, fontWeight: 600, minWidth: 140, flexShrink: 0 }, children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", gap: 8, fontSize: 13, marginBottom: 4 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("span", { style: { color: COLORS.mauve, fontWeight: 600, minWidth: 140, flexShrink: 0 }, children: [
         label,
         ":"
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { color: highlight ? "#c00" : "#333", fontWeight: highlight ? 600 : 400 }, children: Array.isArray(value) ? value.join(", ") : value })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { color: highlight ? "#c00" : "#333", fontWeight: highlight ? 600 : 400 }, children: Array.isArray(value) ? value.join(", ") : value })
     ] });
   }
   function SummarySection({ title, children }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginBottom: 14 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontWeight: 700, color: COLORS.darkPurple, fontSize: 12, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 6, borderBottom: `1px solid ${COLORS.lightMauve}`, paddingBottom: 3 }, children: title }),
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginBottom: 14 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontWeight: 700, color: COLORS.darkPurple, fontSize: 12, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 6, borderBottom: `1px solid ${COLORS.lightMauve}`, paddingBottom: 3 }, children: title }),
       children
     ] });
   }
   function AISummaryDisplay({ text }) {
     const lines = text.split("\n");
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { display: "flex", alignItems: "center", gap: 6, marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: {
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { display: "flex", alignItems: "center", gap: 6, marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: {
         background: "linear-gradient(135deg, #7c3aed, #a855f7)",
         color: "white",
         fontSize: 10,
@@ -14785,11 +15200,11 @@
         padding: "2px 8px",
         borderRadius: 10
       }, children: "\u2728 AI Summary" }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontSize: 13.5, lineHeight: 1.7, color: "#333" }, children: lines.map((line, i) => {
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontSize: 13.5, lineHeight: 1.7, color: "#333" }, children: lines.map((line, i) => {
         const trimmed = line.trim();
-        if (!trimmed) return /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { height: 5 } }, i);
+        if (!trimmed) return /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { height: 5 } }, i);
         if (/^INTAKE SUMMARY/i.test(trimmed)) {
-          return /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: {
+          return /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: {
             fontWeight: 700,
             color: COLORS.darkPurple,
             fontSize: 15,
@@ -14800,7 +15215,7 @@
         }
         const isAllCaps = /^[A-Z][A-Z\s\/\-&,\.]+$/.test(trimmed) && trimmed.length > 4 && !/^\d/.test(trimmed);
         if (isAllCaps) {
-          return /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: {
+          return /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: {
             fontWeight: 700,
             color: COLORS.darkPurple,
             fontSize: 11.5,
@@ -14813,22 +15228,22 @@
         }
         const kvMatch = trimmed.match(/^([A-Za-z][A-Za-z\s]{1,40}?):\s+(.+)$/);
         if (kvMatch && !trimmed.startsWith("\u2022") && !trimmed.startsWith("-") && kvMatch[1].split(" ").length <= 5) {
-          return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", gap: 6, marginBottom: 4, flexWrap: "wrap" }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { style: { fontWeight: 600, color: COLORS.mauve, minWidth: 190, flexShrink: 0 }, children: [
+          return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", gap: 6, marginBottom: 4, flexWrap: "wrap" }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("span", { style: { fontWeight: 600, color: COLORS.mauve, minWidth: 190, flexShrink: 0 }, children: [
               kvMatch[1],
               ":"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { flex: 1 }, children: kvMatch[2] })
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { flex: 1 }, children: kvMatch[2] })
           ] }, i);
         }
         if (trimmed.startsWith("\u2022") || trimmed.startsWith("- ") || trimmed.startsWith("-	")) {
           const content = trimmed.startsWith("\u2022") ? trimmed.slice(1).trim() : trimmed.slice(1).trim();
-          return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", gap: 7, marginBottom: 4 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { color: COLORS.mauve, flexShrink: 0, marginTop: 1 }, children: "\u2022" }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { children: content })
+          return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", gap: 7, marginBottom: 4 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { color: COLORS.mauve, flexShrink: 0, marginTop: 1 }, children: "\u2022" }),
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { children: content })
           ] }, i);
         }
-        return /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { marginBottom: 4 }, children: trimmed }, i);
+        return /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { marginBottom: 4 }, children: trimmed }, i);
       }) })
     ] });
   }
@@ -14841,40 +15256,40 @@
       summary.risk_other ? `Other: ${summary.risk_other}` : null
     ].filter(Boolean);
     const hasRisk = riskFields.length > 0;
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(SummarySection, { title: "\u{1F464} Client", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Name", value: summary.client_name }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Age", value: summary.age }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Sex", value: summary.sex }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Referral source", value: summary.referral_source })
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(SummarySection, { title: "\u{1F464} Client", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Name", value: summary.client_name }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Age", value: summary.age }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Sex", value: summary.sex }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Referral source", value: summary.referral_source })
       ] }),
-      summary.presenting_issues?.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummarySection, { title: "\u{1F3AF} Presenting Issues", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontSize: 13, color: "#333" }, children: summary.presenting_issues.map((issue, i) => /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginBottom: 2 }, children: [
+      summary.presenting_issues?.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummarySection, { title: "\u{1F3AF} Presenting Issues", children: /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontSize: 13, color: "#333" }, children: summary.presenting_issues.map((issue, i) => /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginBottom: 2 }, children: [
         "\u2022 ",
         issue
       ] }, i)) }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummarySection, { title: "\u26A0\uFE0F Risk", children: hasRisk ? /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { background: "#fff3cd", borderRadius: 6, padding: "8px 12px", border: "1px solid #ffc107" }, children: riskFields.map((r, i) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontSize: 13, color: "#856404", fontWeight: 600, marginBottom: 2 }, children: r }, i)) }) : /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontSize: 13, color: "#856404" }, children: "No keyword flags detected. Safety screening is not verified; staff review is required." }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(SummarySection, { title: "\u{1F9E0} Modalities & Approach", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Preferred modalities", value: summary.modality_preference || "Not specified" }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Therapy style", value: summary.therapy_style }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Clinician gender pref", value: summary.gender }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Specific practitioner", value: summary.specific_practitioner })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummarySection, { title: "\u26A0\uFE0F Risk", children: hasRisk ? /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { background: "#fff3cd", borderRadius: 6, padding: "8px 12px", border: "1px solid #ffc107" }, children: riskFields.map((r, i) => /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontSize: 13, color: "#856404", fontWeight: 600, marginBottom: 2 }, children: r }, i)) }) : /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontSize: 13, color: "#856404" }, children: "No keyword flags detected. Safety screening is not verified; staff review is required." }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(SummarySection, { title: "\u{1F9E0} Modalities & Approach", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Preferred modalities", value: summary.modality_preference || "Not specified" }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Therapy style", value: summary.therapy_style }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Clinician gender pref", value: summary.gender }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Specific practitioner", value: summary.specific_practitioner })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(SummarySection, { title: "\u{1F3E5} Background", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Diagnoses", value: summary.diagnosis }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Medication", value: summary.medication }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Previous therapy", value: summary.previous_therapy })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(SummarySection, { title: "\u{1F3E5} Background", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Diagnoses", value: summary.diagnosis }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Medication", value: summary.medication }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Previous therapy", value: summary.previous_therapy })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(SummarySection, { title: "\u{1F4CD} Location & Availability", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Location", value: summary.location_preference }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Days/times", value: summary.timing }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Frequency", value: summary.frequency })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(SummarySection, { title: "\u{1F4CD} Location & Availability", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Location", value: summary.location_preference }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Days/times", value: summary.timing }),
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Frequency", value: summary.frequency })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummarySection, { title: "\u{1F4B0} Funding", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Funding", value: summary.funding || "Not discussed", highlight: !!summary.funding?.includes("\u26A0\uFE0F") }) }),
-      summary.additional_notes && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummarySection, { title: "\u{1F4DD} Notes", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(SummaryField, { label: "Notes", value: summary.additional_notes }) })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummarySection, { title: "\u{1F4B0} Funding", children: /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Funding", value: summary.funding || "Not discussed", highlight: !!summary.funding?.includes("\u26A0\uFE0F") }) }),
+      summary.additional_notes && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummarySection, { title: "\u{1F4DD} Notes", children: /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(SummaryField, { label: "Notes", value: summary.additional_notes }) })
     ] });
   }
   function EmailIntroBox({ intro, clientName }) {
-    const [copied, setCopied] = import_react10.default.useState(false);
+    const [copied, setCopied] = import_react11.default.useState(false);
     const handleCopy = async () => {
       try {
         await navigator.clipboard.writeText(intro);
@@ -14892,19 +15307,19 @@
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: {
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: {
       marginTop: 32,
       background: "#f0f7ff",
       borderRadius: 12,
       padding: 20,
       borderLeft: `4px solid ${COLORS.coolBlue}`
     }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("h3", { style: { margin: 0, color: COLORS.darkPurple, fontSize: 16 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("h3", { style: { margin: 0, color: COLORS.darkPurple, fontSize: 16 }, children: [
           "\u2709\uFE0F Email Intro ",
           clientName ? `for ${clientName.split(" ")[0]}` : ""
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
           "button",
           {
             onClick: handleCopy,
@@ -14922,8 +15337,8 @@
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { style: { margin: 0, fontSize: 13, color: "#333", lineHeight: 1.6, fontStyle: "italic" }, children: intro }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { style: { margin: "8px 0 0", fontSize: 11, color: "#888" }, children: "Paste this as the opening paragraph of your client email, then add the practitioner details below." })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("p", { style: { margin: 0, fontSize: 13, color: "#333", lineHeight: 1.6, fontStyle: "italic" }, children: intro }),
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("p", { style: { margin: "8px 0 0", fontSize: 11, color: "#888" }, children: "Paste this as the opening paragraph of your client email, then add the practitioner details below." })
     ] });
   }
   var MatchCard = ({ match, rank }) => {
@@ -14931,20 +15346,20 @@
     const localPhoto = photoFilename ? `/photos/${photoFilename}` : null;
     const rankEmoji = rank === 1 ? "\u{1F947}" : rank === 2 ? "\u{1F948}" : rank === 3 ? "\u{1F949}" : `${rank}.`;
     const hasAvailability = match.locations?.some((l) => l.availability?.trim());
-    return /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: {
+    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: {
       borderRadius: 12,
       border: `1px solid ${COLORS.lightMauve}`,
       overflow: "hidden",
       boxShadow: "0 2px 8px rgba(44,36,76,0.08)"
     }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: {
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: {
         background: `linear-gradient(135deg, ${COLORS.darkPurple}, ${COLORS.mauve})`,
         padding: "16px 20px",
         display: "flex",
         alignItems: "center",
         gap: 16
       }, children: [
-        localPhoto && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
+        localPhoto && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
           "img",
           {
             src: localPhoto,
@@ -14962,11 +15377,11 @@
             }
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { flex: 1 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { fontSize: 18 }, children: rankEmoji }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { color: "white", fontWeight: 700, fontSize: 17 }, children: match.name }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("span", { style: {
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { flex: 1 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { fontSize: 18 }, children: rankEmoji }),
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { color: "white", fontWeight: 700, fontSize: 17 }, children: match.name }),
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("span", { style: {
               background: scoreBg(match.match_score),
               color: scoreColor(match.match_score),
               fontWeight: 700,
@@ -14978,34 +15393,34 @@
               " Match"
             ] })
           ] }),
-          match.title && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { color: "rgba(255,255,255,0.8)", fontSize: 13, marginTop: 2 }, children: match.title })
+          match.title && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { color: "rgba(255,255,255,0.8)", fontSize: 13, marginTop: 2 }, children: match.title })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { padding: "16px 20px", background: "white" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginBottom: 14 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontWeight: 600, color: COLORS.darkPurple, fontSize: 13, marginBottom: 6 }, children: "Why they're a good match:" }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("ul", { style: { margin: 0, paddingLeft: 18 }, children: match.reasons.map((r, i) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("li", { style: { color: "#444", fontSize: 13, marginBottom: 3 }, children: r }, i)) })
+      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { padding: "16px 20px", background: "white" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginBottom: 14 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontWeight: 600, color: COLORS.darkPurple, fontSize: 13, marginBottom: 6 }, children: "Why they're a good match:" }),
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("ul", { style: { margin: 0, paddingLeft: 18 }, children: match.reasons.map((r, i) => /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("li", { style: { color: "#444", fontSize: 13, marginBottom: 3 }, children: r }, i)) })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: {
+        /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: {
           background: hasAvailability ? "#f0f7ff" : "#fdf5f8",
           borderRadius: 8,
           padding: "10px 14px",
           borderLeft: `3px solid ${hasAvailability ? COLORS.coolBlue : COLORS.lightMauve}`
         }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { fontWeight: 600, color: hasAvailability ? COLORS.coolBlue : COLORS.mauve, fontSize: 12, marginBottom: hasAvailability ? 4 : 0 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { fontWeight: 600, color: hasAvailability ? COLORS.coolBlue : COLORS.mauve, fontSize: 12, marginBottom: hasAvailability ? 4 : 0 }, children: [
             "\u{1F5D3} ",
             hasAvailability ? "Current Availability" : "Availability"
           ] }),
-          hasAvailability ? match.locations?.filter((l) => l.availability?.trim()).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginBottom: i < (match.locations?.length || 0) - 1 ? 6 : 0 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { fontWeight: 600, color: "#555", fontSize: 12 }, children: loc.location }),
-            loc.availability.split("\n").filter(Boolean).map((slot, j) => /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { color: "#444", fontSize: 12, paddingLeft: 8 }, children: [
+          hasAvailability ? match.locations?.filter((l) => l.availability?.trim()).map((loc, i) => /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginBottom: i < (match.locations?.length || 0) - 1 ? 6 : 0 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { fontWeight: 600, color: "#555", fontSize: 12 }, children: loc.location }),
+            loc.availability.split("\n").filter(Boolean).map((slot, j) => /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { color: "#444", fontSize: 12, paddingLeft: 8 }, children: [
               "\u2022 ",
               slot
             ] }, j))
-          ] }, i)) : /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { style: { color: COLORS.mauve, fontSize: 13, fontStyle: "italic" }, children: match.availability_note || "Currently fully booked \u2014 waitlist only" })
+          ] }, i)) : /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { style: { color: COLORS.mauve, fontSize: 13, fontStyle: "italic" }, children: match.availability_note || "Currently fully booked \u2014 waitlist only" })
         ] }),
-        match.billing_types && match.billing_types.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { style: { marginTop: 10, fontSize: 12, color: "#666" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { style: { fontWeight: 600 }, children: "Billing: " }),
+        match.billing_types && match.billing_types.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { style: { marginTop: 10, fontSize: 12, color: "#666" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { style: { fontWeight: 600 }, children: "Billing: " }),
           Array.isArray(match.billing_types) ? match.billing_types.join(" \xB7 ") : match.billing_types
         ] })
       ] })
@@ -15096,12 +15511,12 @@
     return lines.join("\n");
   }
 
-  // apps/practitioner-availability/ManageAvailability.tsx
-  var import_react12 = __toESM(require_react());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ManageAvailability.tsx
+  var import_react13 = __toESM(require_react());
 
-  // apps/practitioner-availability/components/MultiSelect.tsx
-  var import_react11 = __toESM(require_react());
-  var import_jsx_runtime10 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/components/MultiSelect.tsx
+  var import_react12 = __toESM(require_react());
+  var import_jsx_runtime11 = __toESM(require_jsx_runtime());
   var MultiSelect = ({
     label,
     value,
@@ -15111,11 +15526,11 @@
     hint
   }) => {
     const selected = value ? value.split(";").map((s) => s.trim()).filter(Boolean) : [];
-    const [search, setSearch] = (0, import_react11.useState)("");
-    const [open, setOpen] = (0, import_react11.useState)(false);
-    const containerRef = (0, import_react11.useRef)(null);
-    const inputRef = (0, import_react11.useRef)(null);
-    (0, import_react11.useEffect)(() => {
+    const [search, setSearch] = (0, import_react12.useState)("");
+    const [open, setOpen] = (0, import_react12.useState)(false);
+    const containerRef = (0, import_react12.useRef)(null);
+    const inputRef = (0, import_react12.useRef)(null);
+    (0, import_react12.useEffect)(() => {
       function handler(e) {
         if (containerRef.current && !containerRef.current.contains(e.target)) {
           setOpen(false);
@@ -15155,10 +15570,10 @@
         remove(selected[selected.length - 1]);
       }
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { ref: containerRef, className: "w-full", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
-      hint && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { className: "text-xs mb-1", style: { color: "#8D5273" }, children: hint }),
-      selected.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { className: "flex flex-wrap gap-1 mb-2", children: selected.map((s) => /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(
+    return /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { ref: containerRef, className: "w-full", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
+      hint && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "text-xs mb-1", style: { color: "#8D5273" }, children: hint }),
+      selected.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "flex flex-wrap gap-1 mb-2", children: selected.map((s) => /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(
         "span",
         {
           className: "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium",
@@ -15169,7 +15584,7 @@
           },
           children: [
             s,
-            /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
               "button",
               {
                 type: "button",
@@ -15184,8 +15599,8 @@
         },
         s
       )) }),
-      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "relative", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "relative", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
           "input",
           {
             ref: inputRef,
@@ -15201,7 +15616,7 @@
             placeholder: selected.length === 0 ? placeholder || "Search to add\u2026" : "Add more\u2026"
           }
         ),
-        search && /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+        search && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
           "button",
           {
             type: "button",
@@ -15213,13 +15628,13 @@
             children: "\xD7"
           }
         ),
-        open && (filtered.length > 0 || search.trim() && !selected.includes(search.trim())) && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(
+        open && (filtered.length > 0 || search.trim() && !selected.includes(search.trim())) && /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(
           "div",
           {
             className: "absolute z-50 w-full bg-white border rounded-lg shadow-lg max-h-52 overflow-y-auto mt-1",
             style: { borderColor: "#CDA8BA" },
             children: [
-              search.trim() && !options.includes(search.trim()) && !selected.includes(search.trim()) && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(
+              search.trim() && !options.includes(search.trim()) && !selected.includes(search.trim()) && /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(
                 "button",
                 {
                   type: "button",
@@ -15228,12 +15643,12 @@
                   onClick: () => add(search.trim()),
                   children: [
                     '+ Add custom: "',
-                    /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("strong", { children: search.trim() }),
+                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("strong", { children: search.trim() }),
                     '"'
                   ]
                 }
               ),
-              filtered.map((opt) => /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+              filtered.map((opt) => /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
                 "button",
                 {
                   type: "button",
@@ -15248,7 +15663,7 @@
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "text-xs mt-1", style: { color: "#8D5273" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "text-xs mt-1", style: { color: "#8D5273" }, children: [
         selected.length,
         " selected \xB7 Press Backspace to remove last"
       ] })
@@ -15256,261 +15671,17 @@
   };
   var MultiSelect_default = MultiSelect;
 
-  // apps/practitioner-availability/constants.ts
-  var CANONICAL_PRESENTATIONS = [
-    // Anxiety & Stress
-    "Anxiety",
-    "Generalized Anxiety Disorder (GAD)",
-    "Health Anxiety",
-    "Health Anxiety/ Medical Trauma",
-    "Social anxiety disorder / Social Phobia",
-    "Separation anxiety disorder",
-    "Panic Disorder & Panic Attacks",
-    "Agoraphobia",
-    "Claustrophobia",
-    "Phobias",
-    "Perfectionism",
-    "Perfectionism or Imposter Syndrome",
-    "Imposter Syndrome",
-    "Fear of Failure",
-    "Stress",
-    "Work Stress",
-    "Workplace stress",
-    "Occupational stress or burnout",
-    "Burnout",
-    "Work-life balance challenges",
-    "Academic pressure / performance stress",
-    "Compassion fatigue / vicarious trauma",
-    // Mood & Depression
-    "Depression",
-    "Clinical Depression (Major Depressive Disorder)",
-    "Major Depressive Disorder",
-    "Persistent Depressive Disorder (Dysthymia)",
-    "Bipolar Disorder",
-    "Seasonal Affective Disorder",
-    "Disruptive Mood Dysregulation Disorder",
-    "Emotion Dysregulation / Impulsivity",
-    "Emotional suppression / anger issues",
-    "Intermittent Explosive Disorder (Uncontrolled Anger)",
-    // Trauma
-    "Trauma",
-    "Complex Trauma",
-    "Post Traumatic Stress Disorder (PTSD)",
-    "Intergenerational Trauma",
-    "Childhood Abuse and Neglect",
-    "Sexual Abuse / Assault",
-    "Domestic or Family Violence",
-    "Interpersonal trauma or betrayal",
-    "Pregnancy loss or birth trauma",
-    // Eating & Body
-    "Eating Disorders",
-    "Eating Disorders (Not Current)",
-    "Eating Disorders (Recent Diagnosis or Suspected)",
-    "Anorexia Nervosa",
-    "Anorexia Nervosa ( not current)",
-    "Anorexia Nervosa (Recent Diagnosis or suspected)",
-    "Bulimia Nervosa",
-    "Bulimia Nervosa ( NOT CURRENT)",
-    "Bulimia Nervosa (Recent Diagnosis or suspected)",
-    "Binge-Eating Disorder",
-    "Binge-Eating Disorder (Not Current)",
-    "Binge-Eating Disorder (Recent Diagnosis or suspected)",
-    "Body Dysmorphic Disorder",
-    "Body issues",
-    "Emotional Eating",
-    // Addictions & Substance
-    "Addictions",
-    "Substance Misuse",
-    "Alcohol Dependence",
-    "Alcohol Dependence (Not Current)",
-    "Alcohol Dependence (Recent Diagnosis or suspected)",
-    "Cannabis Dependence",
-    "Cannabis Dependence ( Not Current)",
-    "Cannabis Dependence (Recent diagnoisis or Suspected)",
-    "Drug Dependence (Not Current)",
-    "Drug Dependence (Recent Diagnosis or Suspected)",
-    "Addictions - Gambling",
-    "Addictions - Gaming",
-    "Compulsive Pornography use",
-    "Hypersexuality (Sex Addiction)",
-    "Compulsive Shopping",
-    // Relationships & Family
-    "Couples and Marriage Difficulties",
-    "Relationship Concerns",
-    "Relationship breakdown",
-    "Separation / divorce adjustment",
-    "Communication and boundary issues",
-    "Codependency or people-pleasing",
-    "Intimacy and trust difficulties",
-    "Sex and intimacy",
-    "Non-Monogomy/ Polyamory",
-    "Family conflict or parental separation adjustment",
-    "Family Conflict/ belnded family stress",
-    "Erectile Dysfunction",
-    "Sexual problems",
-    // Self & Identity
-    "Self esteem",
-    "Low self esteem",
-    "Self-Esteem & Confidence",
-    "Confidence",
-    "Vulnerability",
-    "Identity exploration (gender / sexual orientation / cultural / spiritual)",
-    "LGBTQIA+ affirmative therapy",
-    "LGBTIQA+",
-    "Gender Dysphoria (form. Gender Identity Disorder)",
-    "Sexuality and Gender",
-    "Queer",
-    "Refugees / migrants / asylum seekers",
-    "Culturally and linguistically diverse clients",
-    // Self-Harm & Crisis
-    "Self-Harm or Suicidal Ideation (Non-Crisis Support)",
-    "Self-Harm (Cutting)",
-    "Self-harm or risky behaviours",
-    "Suicidal Ideation",
-    // Neurodevelopmental & Cognitive
-    "ADD and ADHD",
-    "ADHD",
-    "Autism Spectrum Disorders (ASD)",
-    "Asperger Syndrome",
-    "Learning Difficulties",
-    "Executive functioning challenges",
-    "Sensory processing differences",
-    "Cognitive decline / memory concerns",
-    "Intellectual Development Disorder (form. Mental Retardation)",
-    // Personality Disorders
-    "Borderline Personality Disorder (BPD)",
-    "Borderline Personality Disorder",
-    "Narcissistic Personality Disorder",
-    "Narcissistic traits or trauma recovery from narcissistic abuse",
-    "Avoidant Personality Disorder",
-    "Antisocial Personality Disorder",
-    "Personality Disorder",
-    "DDNOS",
-    "Dissociative Identity Disorder",
-    "Dissociative Identity Disorder (Multiple Personality Disorder)",
-    "Depersonalization Disorder",
-    // OCD & Intrusive Thoughts
-    "Obsessive-Compulsive Disorder (OCD)",
-    "Perfectionistic / obsessive personality patterns",
-    // Perinatal & Parenting
-    "Pregnancy and Postnatal Depression",
-    "Pregnancy and Postnatal Depression Anxiety",
-    "Perinatal Anxiety and Depression",
-    "Fertility / IVF stress",
-    "Balancing multiple roles (career / parenting / caregiving)",
-    "Relationship or parenting stress",
-    // Life Transitions & Existential
-    "Life Transitions",
-    "Career transition",
-    "Career dissatisfaction or change adjustment",
-    "Life transitions (career change / relocation / retirement / ageing)",
-    "Adjusting to fatherhood or retirement",
-    "Menopause adjustment",
-    'Midlife crisis or "stuck" feelings',
-    "Existential concerns / loss of meaning",
-    "Life review and meaning-making",
-    "Personal growth and self-development goals",
-    "Friendship difficulties / social isolation",
-    "Social isolation",
-    "Loneliness and social isolation",
-    // Grief & Loss
-    "Grief & Loss",
-    "Bereavement",
-    "Grief and bereavement",
-    "Loss",
-    // Physical & Medical
-    "Chronic Pain and illness",
-    "Chronic illness or loss of independence",
-    "Adjustment to health conditions",
-    "Pain Management",
-    "Psychosomatic symptoms",
-    "Insomnia Disorder",
-    "Sleep terror disorder",
-    // Adjustment
-    "Adjustment Disorder",
-    "General Adaptation Disorder (Adjustment Disorder)",
-    // Attachment
-    "Attachment Disorder",
-    // Psychosis & Severe Mental Health
-    "Psychosis",
-    "Schizophrenia",
-    "Hearing Voices and Paranoia",
-    // Children & Adolescents
-    "Bullying / peer difficulties",
-    "Emotional regulation / behavioural difficulties",
-    "school refusal or perfectionism",
-    "Oppositional Defiant Disorder (ODD)",
-    "Social skill development needs",
-    // Professional & Workplace
-    "Bullying / workplace conflict",
-    "Executive and Professional Coaching",
-    "Professional identity and role strain",
-    "Identity or career pressures",
-    "Carers and support workers"
-  ].sort();
-  var CANONICAL_MODALITIES = [
-    "Acceptance and Commitment Therapy (ACT)",
-    "Acceptance-Based Couples Therapy",
-    "Attachment-Based Therapy",
-    "Behavioural Activation (BA)",
-    "Circle of Security (COS)",
-    "Coaching Psychology",
-    "Cognitive Behavioural Therapy (CBT)",
-    "Collaborative Problem Solving (CPS)",
-    "Compassion-Focused Therapy (CFT)",
-    "Compassionate Inquiry",
-    "Couples Counselling",
-    "Dialectical Behaviour Therapy (DBT)",
-    "Eclectic / Integrative Therapy",
-    "Emotionally Focused Therapy (EFT)",
-    "Existential Therapy",
-    "Exposure and Response Prevention (ERP)",
-    "Eye Movement Desensitisation and Reprocessing (EMDR)",
-    "Family Systems Therapy",
-    "Gestalt Therapy",
-    "Gottman Method Couples Therapy",
-    "Humanistic / Person-Centred Therapy",
-    "Intensive Short Term Dynamic Psychotherapy (ISTDP)",
-    "Internal Family Systems (IFS) / Parts Work - Certified Level 1",
-    "Internal Family Systems (IFS) / Parts Work - Informed",
-    "Interpersonal Therapy (IPT)",
-    "LGBTQIA+ Informed Therapies",
-    "Mindfulness",
-    "Mindfulness-Based Cognitive Therapy (MBCT)",
-    "Motivational Interviewing (MI)",
-    "Narrative Exposure Therapy (NET)",
-    "Narrative Therapy",
-    "Play Therapy",
-    "Polyvagal-Informed Therapy",
-    "Positive Psychology Coaching",
-    "Psychedelic-Assisted Psychotherapy (research/emerging)",
-    "Psychoanalytic Psychotherapy",
-    "Psychodynamic Psychotherapy",
-    "Psychoeducation and Skills Training",
-    "Relational Life Therapy",
-    "Schema Therapy",
-    "Sensorimotor Psychotherapy",
-    "Sex Therapy",
-    "Solution-Focused Brief Therapy (SFBT)",
-    "Somatic Experiencing",
-    "Somatic Psychotherapy",
-    "Supportive Therapy",
-    "Transpersonal Psychology",
-    "Trauma-Focused Cognitive Behavioural Therapy (TF-CBT)",
-    "Trauma-Informed Care"
-  ].sort();
-
-  // apps/practitioner-availability/ManageAvailability.tsx
-  var import_jsx_runtime11 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ManageAvailability.tsx
+  var import_jsx_runtime12 = __toESM(require_jsx_runtime());
   function toEditableString(val, sep = "; ") {
     if (!val) return "";
     if (Array.isArray(val)) return val.join(sep);
     return String(val);
   }
   var Section = ({ title, defaultOpen = false, children }) => {
-    const [open, setOpen] = (0, import_react12.useState)(defaultOpen);
-    return /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "rounded-xl overflow-hidden mb-3", style: { border: "1px solid #CDA8BA" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(
+    const [open, setOpen] = (0, import_react13.useState)(defaultOpen);
+    return /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "rounded-xl overflow-hidden mb-3", style: { border: "1px solid #CDA8BA" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
         "button",
         {
           type: "button",
@@ -15518,17 +15689,17 @@
           style: { backgroundColor: "#F0EEF7", color: "#2C244C" },
           onClick: () => setOpen(!open),
           children: [
-            open ? /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(ChevronDown, { size: 16 }) : /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(ChevronRight, { size: 16 }),
+            open ? /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(ChevronDown, { size: 16 }) : /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(ChevronRight, { size: 16 }),
             title
           ]
         }
       ),
-      open && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "p-4 space-y-3", children })
+      open && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "p-4 space-y-3", children })
     ] });
   };
-  var TextField = ({ label, value, onChange, placeholder }) => /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { children: [
-    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
-    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+  var TextField = ({ label, value, onChange, placeholder }) => /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { children: [
+    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
+    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
       "input",
       {
         type: "text",
@@ -15539,10 +15710,10 @@
       }
     )
   ] });
-  var TextAreaField = ({ label, value, onChange, rows = 3, placeholder, hint }) => /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { children: [
-    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
-    hint && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "text-xs text-base-content/50 mb-1", children: hint }),
-    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+  var TextAreaField = ({ label, value, onChange, rows = 3, placeholder, hint }) => /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { children: [
+    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("label", { className: "label label-text text-xs font-semibold", children: label }),
+    hint && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-xs text-base-content/50 mb-1", children: hint }),
+    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
       "textarea",
       {
         className: "textarea textarea-bordered w-full text-sm",
@@ -15554,33 +15725,33 @@
     )
   ] });
   function PractitionerEditor({ p, onUpdate, onClose }) {
-    const [title, setTitle] = (0, import_react12.useState)(p.title || "");
-    const [gender, setGender] = (0, import_react12.useState)(p.gender || "");
-    const [pronouns, setPronouns] = (0, import_react12.useState)(p.pronouns || "");
-    const [ageRange, setAgeRange] = (0, import_react12.useState)(p.age_range || "");
-    const [clientTypes, setClientTypes] = (0, import_react12.useState)(toEditableString(p.client_types));
-    const [therapistType, setTherapistType] = (0, import_react12.useState)(p.therapist_type || "");
-    const [presentations, setPresentations] = (0, import_react12.useState)(toEditableString(p.presentations));
-    const [modalities, setModalities] = (0, import_react12.useState)(toEditableString(p.modalities));
-    const [fees, setFees] = (0, import_react12.useState)(p.fees || "");
-    const [medicareRebate, setMedicareRebate] = (0, import_react12.useState)(p.medicare_rebate || "");
-    const [billingTypes, setBillingTypes] = (0, import_react12.useState)(p.billing_types || "");
-    const [style, setStyle] = (0, import_react12.useState)(p.style || "");
-    const [shortBio, setShortBio] = (0, import_react12.useState)(p.short_bio || "");
+    const [title, setTitle] = (0, import_react13.useState)(p.title || "");
+    const [gender, setGender] = (0, import_react13.useState)(p.gender || "");
+    const [pronouns, setPronouns] = (0, import_react13.useState)(p.pronouns || "");
+    const [ageRange, setAgeRange] = (0, import_react13.useState)(p.age_range || "");
+    const [clientTypes, setClientTypes] = (0, import_react13.useState)(toEditableString(p.client_types));
+    const [therapistType, setTherapistType] = (0, import_react13.useState)(p.therapist_type || "");
+    const [presentations, setPresentations] = (0, import_react13.useState)(toEditableString(p.presentations));
+    const [modalities, setModalities] = (0, import_react13.useState)(toEditableString(p.modalities));
+    const [fees, setFees] = (0, import_react13.useState)(p.fees || "");
+    const [medicareRebate, setMedicareRebate] = (0, import_react13.useState)(p.medicare_rebate || "");
+    const [billingTypes, setBillingTypes] = (0, import_react13.useState)(p.billing_types || "");
+    const [style, setStyle] = (0, import_react13.useState)(p.style || "");
+    const [shortBio, setShortBio] = (0, import_react13.useState)(p.short_bio || "");
     const workingHours = p.working_hours || "";
-    const [bio, setBio] = (0, import_react12.useState)(p.bio || "");
-    const [qualifications, setQualifications] = (0, import_react12.useState)(p.qualifications || "");
-    const [additionalInfo, setAdditionalInfo] = (0, import_react12.useState)(p.additional_info || "");
-    const [linkToBio, setLinkToBio] = (0, import_react12.useState)(p.link_to_bio || "");
-    const [languages, setLanguages] = (0, import_react12.useState)(p.languages || "");
-    const [spareTime, setSpareTime] = (0, import_react12.useState)(p.spare_time || "");
-    const [papClinician, setPapClinician] = (0, import_react12.useState)(p.pap_clinician || "");
-    const [religionsGroups, setReligionsGroups] = (0, import_react12.useState)(p.religions_groups || "");
-    const [locations, setLocations] = (0, import_react12.useState)(p.locations.map((l) => ({
+    const [bio, setBio] = (0, import_react13.useState)(p.bio || "");
+    const [qualifications, setQualifications] = (0, import_react13.useState)(p.qualifications || "");
+    const [additionalInfo, setAdditionalInfo] = (0, import_react13.useState)(p.additional_info || "");
+    const [linkToBio, setLinkToBio] = (0, import_react13.useState)(p.link_to_bio || "");
+    const [languages, setLanguages] = (0, import_react13.useState)(p.languages || "");
+    const [spareTime, setSpareTime] = (0, import_react13.useState)(p.spare_time || "");
+    const [papClinician, setPapClinician] = (0, import_react13.useState)(p.pap_clinician || "");
+    const [religionsGroups, setReligionsGroups] = (0, import_react13.useState)(p.religions_groups || "");
+    const [locations, setLocations] = (0, import_react13.useState)(p.locations.map((l) => ({
       ...l,
       availability: Array.isArray(l.availability) ? l.availability.join("\n") : l.availability || ""
     })));
-    const [saved, setSaved] = (0, import_react12.useState)(false);
+    const [saved, setSaved] = (0, import_react13.useState)(false);
     const updateAvailability = (idx, val) => {
       setLocations((prev) => prev.map((l, i) => i === idx ? { ...l, availability: val } : l));
     };
@@ -15629,38 +15800,38 @@
         onClose();
       }, 1e3);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4", children: /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "p-6 pb-3 flex items-start justify-between flex-shrink-0", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("h3", { className: "text-xl font-bold", children: p.name }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { className: "text-sm text-base-content/60", children: p.title })
+    return /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4", children: /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "p-6 pb-3 flex items-start justify-between flex-shrink-0", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("h3", { className: "text-xl font-bold", children: p.name }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { className: "text-sm text-base-content/60", children: p.title })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("button", { onClick: onClose, className: "btn btn-ghost btn-sm btn-circle", children: "\u2715" })
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("button", { onClick: onClose, className: "btn btn-ghost btn-sm btn-circle", children: "\u2715" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "overflow-y-auto flex-1 px-6 pb-2", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "\u26A0\uFE0F Notes \u2014 managed in Zoho CRM", defaultOpen: !!p.alert || !!p.client_note, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { className: "text-xs mb-3", children: "Update these notes in CRM. Blank CRM fields clear the corresponding app note." }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("strong", { children: "Internal \u2014 never included in client emails" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { style: { whiteSpace: "pre-line" }, children: p.alert || "No internal notes" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("strong", { children: "Client-facing \u2014 included in client emails" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { style: { whiteSpace: "pre-line" }, children: p.client_note || "No client-facing notes" })
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "overflow-y-auto flex-1 px-6 pb-2", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "\u26A0\uFE0F Notes \u2014 managed in Zoho CRM", defaultOpen: !!p.alert || !!p.client_note, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { className: "text-xs mb-3", children: "Update these notes in CRM. Blank CRM fields clear the corresponding app note." }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "Internal \u2014 never included in client emails" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { style: { whiteSpace: "pre-line" }, children: p.alert || "No internal notes" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "Client-facing \u2014 included in client emails" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { style: { whiteSpace: "pre-line" }, children: p.client_note || "No client-facing notes" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(UpcomingLeave, { practitioner: p }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "Basic Info", defaultOpen: false, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Title", value: title, onChange: setTitle, placeholder: "e.g. Psychologist" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Gender", value: gender, onChange: setGender }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Pronouns", value: pronouns, onChange: setPronouns })
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(UpcomingLeave, { practitioner: p }),
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "Basic Info", defaultOpen: false, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Title", value: title, onChange: setTitle, placeholder: "e.g. Psychologist" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Gender", value: gender, onChange: setGender }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Pronouns", value: pronouns, onChange: setPronouns })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Age Range", value: ageRange, onChange: setAgeRange, placeholder: "e.g. 18 Yrs +" }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Client Types", value: clientTypes, onChange: setClientTypes, placeholder: "e.g. Individual, Couples" })
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Age Range", value: ageRange, onChange: setAgeRange, placeholder: "e.g. 18 Yrs +" }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Client Types", value: clientTypes, onChange: setClientTypes, placeholder: "e.g. Individual, Couples" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Therapist Type", value: therapistType, onChange: setTherapistType, placeholder: "e.g. Psychologist" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Languages", value: languages, onChange: setLanguages })
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Therapist Type", value: therapistType, onChange: setTherapistType, placeholder: "e.g. Psychologist" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Languages", value: languages, onChange: setLanguages })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "Presentations & Modalities", defaultOpen: false, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "Presentations & Modalities", defaultOpen: false, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
             MultiSelect_default,
             {
               label: "Presentations",
@@ -15671,7 +15842,7 @@
               hint: "Search and select from the list, or type a custom entry and press Enter"
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "mt-4", children: /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "mt-4", children: /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
             MultiSelect_default,
             {
               label: "Modalities",
@@ -15683,8 +15854,8 @@
             }
           ) })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "Fees & Billing", defaultOpen: false, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "Fees & Billing", defaultOpen: false, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
             TextAreaField,
             {
               label: "Fees",
@@ -15694,54 +15865,54 @@
               placeholder: "B/H: $235\nA/H: $275"
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Medicare Rebate", value: medicareRebate, onChange: setMedicareRebate, placeholder: "e.g. 96.65" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Billing Types", value: billingTypes, onChange: setBillingTypes, placeholder: "e.g. Self Funded (Private paying), Medicare Rebate" })
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Medicare Rebate", value: medicareRebate, onChange: setMedicareRebate, placeholder: "e.g. 96.65" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Billing Types", value: billingTypes, onChange: setBillingTypes, placeholder: "e.g. Self Funded (Private paying), Medicare Rebate" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "Profile & Bio", defaultOpen: false, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Therapist Style", value: style, onChange: setStyle, placeholder: "e.g. Calm, Compassionate, Warm, Direct" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "text-xs text-base-content/50 mb-2", children: "Comma-separated personality keywords shown as tags in search" }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextAreaField, { label: "Short Bio (email/cards)", value: shortBio, onChange: setShortBio, rows: 3, placeholder: "Brief description for emails..." }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "my-3", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("strong", { children: "Working days & hours \u2014 managed in Zoho CRM" }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { className: "text-xs", children: "Edit the three location-specific CRM fields, then request a CRM refresh. Existing hours are retained while all CRM hours are blank; working hours are not confirmed openings." }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("p", { style: { whiteSpace: "pre-line" }, children: workingHours || "Not supplied / withheld" })
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "Profile & Bio", defaultOpen: false, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Therapist Style", value: style, onChange: setStyle, placeholder: "e.g. Calm, Compassionate, Warm, Direct" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-xs text-base-content/50 mb-2", children: "Comma-separated personality keywords shown as tags in search" }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextAreaField, { label: "Short Bio (email/cards)", value: shortBio, onChange: setShortBio, rows: 3, placeholder: "Brief description for emails..." }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "my-3", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "Working days & hours \u2014 managed in Zoho CRM" }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { className: "text-xs", children: "Edit the three location-specific CRM fields, then request a CRM refresh. Existing hours are retained while all CRM hours are blank; working hours are not confirmed openings." }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { style: { whiteSpace: "pre-line" }, children: workingHours || "Not supplied / withheld" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextAreaField, { label: "Full Bio", value: bio, onChange: setBio, rows: 6, placeholder: "Full practitioner bio..." }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Qualifications", value: qualifications, onChange: setQualifications }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextAreaField, { label: "Additional Info", value: additionalInfo, onChange: setAdditionalInfo, rows: 3 }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Link to Bio", value: linkToBio, onChange: setLinkToBio, placeholder: "https://psychologycare.com.au/..." }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Spare Time / Interests", value: spareTime, onChange: setSpareTime }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "PAP Clinician", value: papClinician, onChange: setPapClinician }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(TextField, { label: "Religion / Groups", value: religionsGroups, onChange: setReligionsGroups })
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextAreaField, { label: "Full Bio", value: bio, onChange: setBio, rows: 6, placeholder: "Full practitioner bio..." }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Qualifications", value: qualifications, onChange: setQualifications }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextAreaField, { label: "Additional Info", value: additionalInfo, onChange: setAdditionalInfo, rows: 3 }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Link to Bio", value: linkToBio, onChange: setLinkToBio, placeholder: "https://psychologycare.com.au/..." }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Spare Time / Interests", value: spareTime, onChange: setSpareTime }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "PAP Clinician", value: papClinician, onChange: setPapClinician }),
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TextField, { label: "Religion / Groups", value: religionsGroups, onChange: setReligionsGroups })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(Section, { title: "Availability by Location", defaultOpen: true, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "text-xs text-base-content/50 mb-2", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(Section, { title: "Availability by Location", defaultOpen: true, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "text-xs text-base-content/50 mb-2", children: [
             "Format: ",
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("span", { className: "font-mono bg-base-200 px-1 rounded", children: "* Mondays at 9am (Weekly: Starting 25th Feb)" }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { className: "font-mono bg-base-200 px-1 rounded", children: "* Mondays at 9am (Weekly: Starting 25th Feb)" }),
             " or ",
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("span", { className: "font-mono bg-base-200 px-1 rounded", children: "* Tuesdays at 3PM (Fortnightly: Starting 26th Feb)" })
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { className: "font-mono bg-base-200 px-1 rounded", children: "* Tuesdays at 3PM (Fortnightly: Starting 26th Feb)" })
           ] }),
-          locations.map((loc, idx) => /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "mb-3 rounded-xl p-4", style: { backgroundColor: "#F0EEF7" }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "flex gap-2 mb-2", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)(
+          locations.map((loc, idx) => /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-3 rounded-xl p-4", style: { backgroundColor: "#F0EEF7" }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex gap-2 mb-2", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
                 "select",
                 {
                   className: "select select-bordered select-sm flex-1",
                   value: loc.location,
                   onChange: (e) => updateLocationName(idx, e.target.value),
                   children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: "", children: "Select location..." }),
-                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: "Greville St, Prahran", children: "Greville St, Prahran" }, "greville"),
-                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: "Burke Rd, Camberwell", children: "Burke Rd, Camberwell" }, "camberwell"),
-                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: "Victoria St, St Kilda", children: "Victoria St, St Kilda" }, "stkilda"),
-                    /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: "Telehealth", children: "Telehealth" }, "telehealth"),
-                    loc.location && !["Greville St, Prahran", "Burke Rd, Camberwell", "Victoria St, St Kilda", "Telehealth"].includes(loc.location) && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("option", { value: loc.location, children: loc.location }, "custom")
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "", children: "Select location..." }),
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "Greville St, Prahran", children: "Greville St, Prahran" }, "greville"),
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "Burke Rd, Camberwell", children: "Burke Rd, Camberwell" }, "camberwell"),
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "Victoria St, St Kilda", children: "Victoria St, St Kilda" }, "stkilda"),
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "Telehealth", children: "Telehealth" }, "telehealth"),
+                    loc.location && !["Greville St, Prahran", "Burke Rd, Camberwell", "Victoria St, St Kilda", "Telehealth"].includes(loc.location) && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: loc.location, children: loc.location }, "custom")
                   ]
                 }
               ),
-              /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("button", { onClick: () => removeLocation(idx), className: "btn btn-ghost btn-sm btn-circle text-error", children: "\u2715" })
+              /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("button", { onClick: () => removeLocation(idx), className: "btn btn-ghost btn-sm btn-circle text-error", children: "\u2715" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
               "textarea",
               {
                 className: "textarea textarea-bordered w-full text-sm font-mono",
@@ -15752,18 +15923,18 @@
               }
             )
           ] }, idx)),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("button", { onClick: addLocation, className: "btn btn-outline btn-sm", children: "+ Add Location" })
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("button", { onClick: addLocation, className: "btn btn-outline btn-sm", children: "+ Add Location" })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "p-6 pt-3 flex gap-3 justify-end flex-shrink-0 border-t border-base-300", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("button", { onClick: onClose, className: "btn btn-ghost", children: "Cancel" }),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("button", { onClick: save, className: `btn ${saved ? "btn-success" : "btn-primary"}`, children: saved ? "\u2713 Saved!" : "Save Changes" })
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "p-6 pt-3 flex gap-3 justify-end flex-shrink-0 border-t border-base-300", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("button", { onClick: onClose, className: "btn btn-ghost", children: "Cancel" }),
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("button", { onClick: save, className: `btn ${saved ? "btn-success" : "btn-primary"}`, children: saved ? "\u2713 Saved!" : "Save Changes" })
       ] })
     ] }) });
   }
   var ManageAvailability = ({ practitioners, onUpdate }) => {
-    const [editing, setEditing] = (0, import_react12.useState)(null);
-    const [search, setSearch] = (0, import_react12.useState)("");
+    const [editing, setEditing] = (0, import_react13.useState)(null);
+    const [search, setSearch] = (0, import_react13.useState)("");
     const filtered = [...practitioners].sort((a, b) => a.name.localeCompare(b.name)).filter(
       (p) => !search || p.name.toLowerCase().includes(search.toLowerCase())
     );
@@ -15772,8 +15943,8 @@
       return lines.length > 0 ? lines[0].trim() + (lines.length > 1 ? ` +${lines.length - 1} more` : "") : "";
     };
     const hasAvailability = (p) => p.locations.some((l) => l.availability && (Array.isArray(l.availability) ? l.availability.length > 0 : l.availability.trim()));
-    return /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { children: [
-      editing && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { children: [
+      editing && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
         PractitionerEditor,
         {
           p: editing,
@@ -15781,8 +15952,8 @@
           onClose: () => setEditing(null)
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "mb-4 flex items-center gap-3", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-4 flex items-center gap-3", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
           "input",
           {
             type: "text",
@@ -15792,35 +15963,35 @@
             onChange: (e) => setSearch(e.target.value)
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "text-sm text-base-content/60 whitespace-nowrap", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "text-sm text-base-content/60 whitespace-nowrap", children: [
           filtered.filter(hasAvailability).length,
           " / ",
           filtered.length,
           " have availability"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "grid gap-3", children: filtered.map((p) => {
+      /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "grid gap-3", children: filtered.map((p) => {
         const avail = hasAvailability(p);
         const summary = getAvailabilitySummary(p);
-        return /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "card bg-white shadow-sm transition-colors", style: { border: "1px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "card-body p-4", children: /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "flex items-start justify-between gap-3", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "flex-1 min-w-0", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "flex items-center gap-2 flex-wrap", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("span", { className: "font-bold", children: p.name }),
-              /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("span", { className: `badge badge-sm ${avail ? "badge-success" : "badge-ghost"}`, children: avail ? "Has availability" : "No availability" }),
-              p.alert && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("span", { style: { backgroundColor: "#00B8C8", color: "white", borderRadius: "999px", padding: "2px 8px", fontSize: "11px", fontWeight: 700 }, children: "\u{1F6A8} Note" })
+        return /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "card bg-white shadow-sm transition-colors", style: { border: "1px solid #CDA8BA" }, children: /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "card-body p-4", children: /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex items-start justify-between gap-3", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex-1 min-w-0", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex items-center gap-2 flex-wrap", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { className: "font-bold", children: p.name }),
+              /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { className: `badge badge-sm ${avail ? "badge-success" : "badge-ghost"}`, children: avail ? "Has availability" : "No availability" }),
+              p.alert && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { style: { backgroundColor: "#00B8C8", color: "white", borderRadius: "999px", padding: "2px 8px", fontSize: "11px", fontWeight: 700 }, children: "\u{1F6A8} Note" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "text-sm text-base-content/60 mt-0.5", children: p.title }),
-            summary && /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "text-sm text-success mt-1 truncate", children: summary }),
-            /* @__PURE__ */ (0, import_jsx_runtime11.jsx)("div", { className: "flex gap-1 flex-wrap mt-1", children: p.locations.map((l, i) => /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("span", { className: "badge badge-outline badge-xs", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-sm text-base-content/60 mt-0.5", children: p.title }),
+            summary && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-sm text-success mt-1 truncate", children: summary }),
+            /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "flex gap-1 flex-wrap mt-1", children: p.locations.map((l, i) => /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("span", { className: "badge badge-outline badge-xs", children: [
               "\u{1F4CD} ",
               l.location
             ] }, i)) }),
-            p.last_updated && /* @__PURE__ */ (0, import_jsx_runtime11.jsxs)("div", { className: "text-xs text-base-content/40 mt-1", children: [
+            p.last_updated && /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "text-xs text-base-content/40 mt-1", children: [
               "Last updated: ",
               p.last_updated
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime11.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
             "button",
             {
               onClick: () => setEditing(p),
@@ -15834,9 +16005,9 @@
   };
   var ManageAvailability_default = ManageAvailability;
 
-  // apps/practitioner-availability/TaxonomyTab.tsx
-  var import_react13 = __toESM(require_react());
-  var import_jsx_runtime12 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/TaxonomyTab.tsx
+  var import_react14 = __toESM(require_react());
+  var import_jsx_runtime13 = __toESM(require_jsx_runtime());
   var BRAND = {
     darkPurple: "#2C244C",
     mauve: "#8D5273",
@@ -15879,18 +16050,18 @@
     );
   }
   var TaxonomyTab = ({ practitioners, onBulkUpdate }) => {
-    const [activeSection, setActiveSection] = (0, import_react13.useState)("presentations");
-    const [search, setSearch] = (0, import_react13.useState)("");
-    const [editing, setEditing] = (0, import_react13.useState)(null);
-    const [saving, setSaving] = (0, import_react13.useState)(false);
-    const [saveError, setSaveError] = (0, import_react13.useState)("");
-    const [savedItem, setSavedItem] = (0, import_react13.useState)("");
-    const [addingPrac, setAddingPrac] = (0, import_react13.useState)("");
+    const [activeSection, setActiveSection] = (0, import_react14.useState)("presentations");
+    const [search, setSearch] = (0, import_react14.useState)("");
+    const [editing, setEditing] = (0, import_react14.useState)(null);
+    const [saving, setSaving] = (0, import_react14.useState)(false);
+    const [saveError, setSaveError] = (0, import_react14.useState)("");
+    const [savedItem, setSavedItem] = (0, import_react14.useState)("");
+    const [addingPrac, setAddingPrac] = (0, import_react14.useState)("");
     const field = activeSection;
-    const presentationsMap = (0, import_react13.useMemo)(() => buildMap(practitioners, "presentations"), [practitioners]);
-    const modalitiesMap = (0, import_react13.useMemo)(() => buildMap(practitioners, "modalities"), [practitioners]);
+    const presentationsMap = (0, import_react14.useMemo)(() => buildMap(practitioners, "presentations"), [practitioners]);
+    const modalitiesMap = (0, import_react14.useMemo)(() => buildMap(practitioners, "modalities"), [practitioners]);
     const currentMap = field === "presentations" ? presentationsMap : modalitiesMap;
-    const filteredEntries = (0, import_react13.useMemo)(() => {
+    const filteredEntries = (0, import_react14.useMemo)(() => {
       const entries = sortedEntries(currentMap);
       if (!search.trim()) return entries;
       const q = search.toLowerCase();
@@ -15898,7 +16069,7 @@
         ([item, pracs]) => item.toLowerCase().includes(q) || pracs.some((p) => p.toLowerCase().includes(q))
       );
     }, [currentMap, search]);
-    const allPracNames = (0, import_react13.useMemo)(() => practitioners.map((p) => p.name).sort(), [practitioners]);
+    const allPracNames = (0, import_react14.useMemo)(() => practitioners.map((p) => p.name).sort(), [practitioners]);
     const startEdit = (item, pracs) => {
       setEditing({ originalName: item, newName: item, pracNames: [...pracs].sort() });
       setSaveError("");
@@ -15952,20 +16123,20 @@
         setSaving(false);
       }
     };
-    const pracsNotInList = (0, import_react13.useMemo)(() => {
+    const pracsNotInList = (0, import_react14.useMemo)(() => {
       if (!editing) return [];
       return allPracNames.filter((n) => !editing.pracNames.includes(n));
     }, [editing, allPracNames]);
-    return /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "p-4 max-w-4xl mx-auto", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-4", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("h2", { className: "text-xl font-bold mb-1", style: { color: BRAND.darkPurple }, children: "\u{1F3F7}\uFE0F Presentations & Modalities" }),
-        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("p", { className: "text-sm", style: { color: BRAND.mauve }, children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "p-4 max-w-4xl mx-auto", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-4", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("h2", { className: "text-xl font-bold mb-1", style: { color: BRAND.darkPurple }, children: "\u{1F3F7}\uFE0F Presentations & Modalities" }),
+        /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("p", { className: "text-sm", style: { color: BRAND.mauve }, children: [
           "Click ",
-          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "\u270F\uFE0F Edit" }),
+          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("strong", { children: "\u270F\uFE0F Edit" }),
           " on any item to rename it or update which practitioners it's assigned to."
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "flex gap-2 mb-4", children: ["presentations", "modalities"].map((s) => /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "flex gap-2 mb-4", children: ["presentations", "modalities"].map((s) => /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
         "button",
         {
           onClick: () => {
@@ -15983,8 +16154,8 @@
         },
         s
       )) }),
-      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-3 relative", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-3 relative", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
           "input",
           {
             type: "text",
@@ -15994,7 +16165,7 @@
             onChange: (e) => setSearch(e.target.value)
           }
         ),
-        search && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+        search && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
           "button",
           {
             onClick: () => setSearch(""),
@@ -16003,7 +16174,7 @@
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
         "div",
         {
           className: "text-xs mb-3 px-3 py-2 rounded-lg",
@@ -16019,7 +16190,7 @@
           ]
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { children: filteredEntries.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "text-center py-12 text-base-content/40", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { children: filteredEntries.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "text-center py-12 text-base-content/40", children: [
         "No ",
         field,
         ' found matching "',
@@ -16028,7 +16199,7 @@
       ] }) : filteredEntries.map(([item, pracs]) => {
         const isEditing = editing?.originalName === item;
         const justSaved = savedItem === item || savedItem === editing?.newName;
-        return /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+        return /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
           "div",
           {
             className: "rounded-xl p-3 mb-2",
@@ -16039,16 +16210,16 @@
             },
             children: !isEditing ? (
               /* ── View mode ── */
-              /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(import_jsx_runtime12.Fragment, { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex items-center justify-between mb-1.5", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+              /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(import_jsx_runtime13.Fragment, { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center justify-between mb-1.5", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
                     "span",
                     {
                       className: "text-sm font-semibold",
                       style: { color: BRAND.darkPurple },
                       children: [
                         item,
-                        /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+                        /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
                           "span",
                           {
                             className: "ml-2 font-normal text-xs",
@@ -16063,7 +16234,7 @@
                       ]
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                     "button",
                     {
                       onClick: () => startEdit(item, pracs),
@@ -16077,7 +16248,7 @@
                     }
                   )
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "flex flex-wrap gap-1", children: [...pracs].sort().map((name) => /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "flex flex-wrap gap-1", children: [...pracs].sort().map((name) => /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                   "span",
                   {
                     className: "px-2 py-0.5 rounded-full text-xs",
@@ -16090,13 +16261,13 @@
                   },
                   name
                 )) }),
-                justSaved && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-xs mt-1.5 font-medium", style: { color: "#2d8a4e" }, children: "\u2713 Saved!" })
+                justSaved && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs mt-1.5 font-medium", style: { color: "#2d8a4e" }, children: "\u2713 Saved!" })
               ] })
             ) : (
               /* ── Edit mode ── */
-              /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-3", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-3", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                     "label",
                     {
                       className: "text-xs font-semibold mb-1 block",
@@ -16104,7 +16275,7 @@
                       children: "Name"
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                     "input",
                     {
                       type: "text",
@@ -16115,10 +16286,10 @@
                       )
                     }
                   ),
-                  editing.originalName !== editing.newName && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("p", { className: "text-xs mt-1", style: { color: BRAND.mauve }, children: "\u26A0\uFE0F Renaming will update this term across all practitioners who have it." })
+                  editing.originalName !== editing.newName && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-xs mt-1", style: { color: BRAND.mauve }, children: "\u26A0\uFE0F Renaming will update this term across all practitioners who have it." })
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "mb-3", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+                /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-3", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
                     "label",
                     {
                       className: "text-xs font-semibold mb-1 block",
@@ -16130,7 +16301,7 @@
                       ]
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "flex flex-wrap gap-1 mb-2 min-h-[28px]", children: editing.pracNames.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("span", { className: "text-xs italic", style: { color: BRAND.lightMauve }, children: "No practitioners assigned" }) : [...editing.pracNames].sort().map((name) => /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "flex flex-wrap gap-1 mb-2 min-h-[28px]", children: editing.pracNames.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("span", { className: "text-xs italic", style: { color: BRAND.lightMauve }, children: "No practitioners assigned" }) : [...editing.pracNames].sort().map((name) => /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
                     "span",
                     {
                       className: "px-2 py-0.5 rounded-full text-xs flex items-center gap-1",
@@ -16141,7 +16312,7 @@
                       },
                       children: [
                         name,
-                        /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                        /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                           "button",
                           {
                             onClick: () => setEditing(
@@ -16160,20 +16331,20 @@
                     },
                     name
                   )) }),
-                  pracsNotInList.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex gap-2 items-center", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)(
+                  pracsNotInList.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex gap-2 items-center", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
                       "select",
                       {
                         className: "select select-bordered select-sm flex-1",
                         value: addingPrac,
                         onChange: (e) => setAddingPrac(e.target.value),
                         children: [
-                          /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: "", children: "+ Add a practitioner\u2026" }),
-                          pracsNotInList.map((n) => /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("option", { value: n, children: n }, n))
+                          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("option", { value: "", children: "+ Add a practitioner\u2026" }),
+                          pracsNotInList.map((n) => /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("option", { value: n, children: n }, n))
                         ]
                       }
                     ),
-                    addingPrac && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                    addingPrac && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                       "button",
                       {
                         onClick: () => {
@@ -16192,9 +16363,9 @@
                     )
                   ] })
                 ] }),
-                saveError && /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("div", { className: "text-xs text-red-500 mb-2", children: saveError }),
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("div", { className: "flex gap-2 mt-1", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                saveError && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs text-red-500 mb-2", children: saveError }),
+                /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex gap-2 mt-1", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                     "button",
                     {
                       onClick: saveEdit,
@@ -16204,7 +16375,7 @@
                       children: saving ? "Saving\u2026" : "Save Changes"
                     }
                   ),
-                  /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
                     "button",
                     {
                       onClick: cancelEdit,
@@ -16224,9 +16395,9 @@
   };
   var TaxonomyTab_default = TaxonomyTab;
 
-  // apps/practitioner-availability/EmailTemplateTab.tsx
-  var import_react14 = __toESM(require_react());
-  var import_jsx_runtime13 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/EmailTemplateTab.tsx
+  var import_react15 = __toESM(require_react());
+  var import_jsx_runtime14 = __toESM(require_jsx_runtime());
   var SECTION_LABELS = [
     { key: "wording", label: "Email Wording", icon: "\u270D\uFE0F" },
     { key: "goodtoknow", label: "Good to Know", icon: "\u{1F4CB}" },
@@ -16252,14 +16423,14 @@
     location_notes: void 0
   };
   function Field({ label, help, children }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-4", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("label", { className: "block text-xs font-bold text-gray-500 uppercase tracking-wide mb-1", children: label }),
-      help && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-xs text-gray-400 mb-1", children: help }),
+    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "mb-4", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { className: "block text-xs font-bold text-gray-500 uppercase tracking-wide mb-1", children: label }),
+      help && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { className: "text-xs text-gray-400 mb-1", children: help }),
       children
     ] });
   }
   function TextArea({ value, onChange, rows = 4 }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
       "textarea",
       {
         className: "textarea textarea-bordered w-full text-sm",
@@ -16270,7 +16441,7 @@
     );
   }
   function TextInput({ value, onChange, placeholder }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
       "input",
       {
         type: "text",
@@ -16282,8 +16453,8 @@
     );
   }
   function ColorPicker({ label, value, onChange }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center gap-3 mb-3", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex items-center gap-3 mb-3", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
         "input",
         {
           type: "color",
@@ -16293,11 +16464,11 @@
           title: label
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-sm font-medium", children: label }),
-        /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs text-gray-400 font-mono", children: value })
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "text-sm font-medium", children: label }),
+        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "text-xs text-gray-400 font-mono", children: value })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
         "input",
         {
           type: "text",
@@ -16312,30 +16483,30 @@
     ] });
   }
   var EmailTemplateTab = ({ config, onConfigChange }) => {
-    const [section, setSection] = (0, import_react14.useState)("wording");
-    const [saved, setSaved] = (0, import_react14.useState)(false);
-    const [showPreview, setShowPreview] = (0, import_react14.useState)(true);
-    const [newSender, setNewSender] = (0, import_react14.useState)("");
+    const [section, setSection] = (0, import_react15.useState)("wording");
+    const [saved, setSaved] = (0, import_react15.useState)(false);
+    const [showPreview, setShowPreview] = (0, import_react15.useState)(true);
+    const [newSender, setNewSender] = (0, import_react15.useState)("");
     const draft = config;
-    const update = (0, import_react14.useCallback)(
+    const update = (0, import_react15.useCallback)(
       (partial) => {
         onConfigChange({ ...draft, ...partial });
       },
       [draft, onConfigChange]
     );
-    const updateColors = (0, import_react14.useCallback)(
+    const updateColors = (0, import_react15.useCallback)(
       (partial) => {
         update({ colors: { ...draft.colors, ...partial } });
       },
       [draft, update]
     );
-    const updateSignature = (0, import_react14.useCallback)(
+    const updateSignature = (0, import_react15.useCallback)(
       (partial) => {
         update({ signature: { ...draft.signature, ...partial } });
       },
       [draft, update]
     );
-    const updateGoodToKnow = (0, import_react14.useCallback)(
+    const updateGoodToKnow = (0, import_react15.useCallback)(
       (block, partial) => {
         update({
           good_to_know: {
@@ -16357,61 +16528,61 @@
         onConfigChange({ ...DEFAULT_EMAIL_TEMPLATE_CONFIG });
       }
     };
-    const previewHtml = (0, import_react14.useMemo)(
+    const previewHtml = (0, import_react15.useMemo)(
       () => buildEmailHtml("Sample Client", "", draft.senders[0] || "Anna Donaldson", [SAMPLE_PRACTITIONER], draft),
       [draft]
     );
-    return /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex flex-col", style: { height: "calc(100vh - 140px)" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center justify-between px-4 py-3 bg-white border-b border-gray-200 flex-shrink-0", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("h2", { className: "text-base font-bold", style: { color: "#2C244C" }, children: "Email Template Editor" }),
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-xs text-gray-400", children: "Changes are saved to your browser \u2014 no rebuild required." })
+    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex flex-col", style: { height: "calc(100vh - 140px)" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex items-center justify-between px-4 py-3 bg-white border-b border-gray-200 flex-shrink-0", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("h2", { className: "text-base font-bold", style: { color: "#2C244C" }, children: "Email Template Editor" }),
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { className: "text-xs text-gray-400", children: "Changes are saved to your browser \u2014 no rebuild required." })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center gap-2", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex items-center gap-2", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
             "button",
             {
               onClick: () => setShowPreview((v) => !v),
               className: "btn btn-ghost btn-sm gap-1 text-xs",
               children: [
-                showPreview ? /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(EyeOff, { size: 14 }) : /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Eye, { size: 14 }),
+                showPreview ? /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(EyeOff, { size: 14 }) : /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Eye, { size: 14 }),
                 showPreview ? "Hide preview" : "Show preview"
               ]
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
             "button",
             {
               onClick: handleReset,
               className: "btn btn-ghost btn-sm gap-1 text-xs text-error",
               children: [
-                /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(RotateCcw, { size: 14 }),
+                /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(RotateCcw, { size: 14 }),
                 " Reset"
               ]
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
             "button",
             {
               onClick: handleSave,
               className: "btn btn-sm gap-1",
               style: { background: saved ? "#47B2AE" : "#2C244C", color: "white", borderColor: "transparent" },
               children: [
-                /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Save, { size: 14 }),
+                /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Save, { size: 14 }),
                 saved ? "Saved \u2713" : "Save Changes"
               ]
             }
           )
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex flex-1 overflow-hidden", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex flex-1 overflow-hidden", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
           "div",
           {
             className: "flex flex-col overflow-hidden",
             style: { width: showPreview ? "48%" : "100%", borderRight: "1px solid #e5e7eb" },
             children: [
-              /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "flex border-b border-gray-200 bg-white flex-shrink-0 overflow-x-auto", children: SECTION_LABELS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+              /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "flex border-b border-gray-200 bg-white flex-shrink-0 overflow-x-auto", children: SECTION_LABELS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
                 "button",
                 {
                   onClick: () => setSection(s.key),
@@ -16429,11 +16600,11 @@
                 },
                 s.key
               )) }),
-              /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex-1 overflow-y-auto p-4 bg-white", children: [
-                section === "wording" && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Opening paragraph", help: "Shown at the top of every email after 'Hi [Client Name],'", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextArea, { rows: 3, value: draft.intro_text, onChange: (v) => update({ intro_text: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Closing paragraphs", help: "Shown after the Good to Know section. Use blank lines between paragraphs.", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextArea, { rows: 8, value: draft.closing_text, onChange: (v) => update({ closing_text: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "No-availability message (heading)", help: "Shown when a practitioner is fully booked.", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex-1 overflow-y-auto p-4 bg-white", children: [
+                section === "wording" && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Opening paragraph", help: "Shown at the top of every email after 'Hi [Client Name],'", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextArea, { rows: 3, value: draft.intro_text, onChange: (v) => update({ intro_text: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Closing paragraphs", help: "Shown after the Good to Know section. Use blank lines between paragraphs.", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextArea, { rows: 8, value: draft.closing_text, onChange: (v) => update({ closing_text: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "No-availability message (heading)", help: "Shown when a practitioner is fully booked.", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                     TextInput,
                     {
                       value: draft.no_availability_message,
@@ -16441,7 +16612,7 @@
                       placeholder: "Currently fully booked \u2014 waitlist availability only."
                     }
                   ) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "No-availability subtext", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "No-availability subtext", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                     TextInput,
                     {
                       value: draft.no_availability_subtext,
@@ -16450,27 +16621,27 @@
                     }
                   ) })
                 ] }),
-                section === "goodtoknow" && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { children: ["medicare", "after_hours", "private_health"].map((key) => {
+                section === "goodtoknow" && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: ["medicare", "after_hours", "private_health"].map((key) => {
                   const labels = {
                     medicare: "Medicare Rebates",
                     after_hours: "After-Hours Appointments",
                     private_health: "Private Health Insurance"
                   };
-                  return /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "mb-6 p-3 rounded-lg border border-purple-100 bg-purple-50/30", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: `${labels[key]} \u2014 Heading`, children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+                  return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "mb-6 p-3 rounded-lg border border-purple-100 bg-purple-50/30", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: `${labels[key]} \u2014 Heading`, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                       TextInput,
                       {
                         value: draft.good_to_know[key].heading,
                         onChange: (v) => updateGoodToKnow(key, { heading: v })
                       }
                     ) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Body text", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextArea, { rows: 4, value: draft.good_to_know[key].body, onChange: (v) => updateGoodToKnow(key, { body: v }) }) })
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Body text", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextArea, { rows: 4, value: draft.good_to_know[key].body, onChange: (v) => updateGoodToKnow(key, { body: v }) }) })
                   ] }, key);
                 }) }),
-                section === "senders" && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-sm text-gray-500 mb-4", children: 'These names appear in the "Sending As" dropdown when composing an email.' }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "space-y-2 mb-4", children: draft.senders.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center gap-2", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+                section === "senders" && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { className: "text-sm text-gray-500 mb-4", children: 'These names appear in the "Sending As" dropdown when composing an email.' }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "space-y-2 mb-4", children: draft.senders.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex items-center gap-2", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                       "input",
                       {
                         type: "text",
@@ -16483,7 +16654,7 @@
                         }
                       }
                     ),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                       "button",
                       {
                         onClick: () => {
@@ -16492,12 +16663,12 @@
                         },
                         className: "btn btn-ghost btn-sm btn-circle text-error",
                         disabled: draft.senders.length <= 1,
-                        children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Trash2, { size: 14 })
+                        children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Trash2, { size: 14 })
                       }
                     )
                   ] }, i)) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex items-center gap-2", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex items-center gap-2", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
                       "input",
                       {
                         type: "text",
@@ -16513,7 +16684,7 @@
                         }
                       }
                     ),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)(
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
                       "button",
                       {
                         onClick: () => {
@@ -16525,51 +16696,51 @@
                         className: "btn btn-sm gap-1",
                         style: { background: "#2C244C", color: "white" },
                         children: [
-                          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Plus, { size: 14 }),
+                          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Plus, { size: 14 }),
                           " Add"
                         ]
                       }
                     )
                   ] })
                 ] }),
-                section === "signature" && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Practice Name", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.practice_name, onChange: (v) => updateSignature({ practice_name: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Phone", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.phone, onChange: (v) => updateSignature({ phone: v }) }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Fax", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.fax, onChange: (v) => updateSignature({ fax: v }) }) })
+                section === "signature" && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Practice Name", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.practice_name, onChange: (v) => updateSignature({ practice_name: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "grid grid-cols-2 gap-3", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Phone", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.phone, onChange: (v) => updateSignature({ phone: v }) }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Fax", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.fax, onChange: (v) => updateSignature({ fax: v }) }) })
                   ] }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Email", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.email, onChange: (v) => updateSignature({ email: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Website", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.website, onChange: (v) => updateSignature({ website: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Clinic Addresses", help: "Shown below phone/fax. Separate addresses with |", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextArea, { rows: 3, value: draft.signature.addresses, onChange: (v) => updateSignature({ addresses: v }) }) }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Footnote", help: "Small italic line at the bottom of the signature (e.g. clinic move notice). Leave blank to hide.", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextInput, { value: draft.signature.footnote, onChange: (v) => updateSignature({ footnote: v }) }) })
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Email", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.email, onChange: (v) => updateSignature({ email: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Website", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.website, onChange: (v) => updateSignature({ website: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Clinic Addresses", help: "Shown below phone/fax. Separate addresses with |", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextArea, { rows: 3, value: draft.signature.addresses, onChange: (v) => updateSignature({ addresses: v }) }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Footnote", help: "Small italic line at the bottom of the signature (e.g. clinic move notice). Leave blank to hide.", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextInput, { value: draft.signature.footnote, onChange: (v) => updateSignature({ footnote: v }) }) })
                 ] }),
-                section === "disclaimer" && /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(Field, { label: "Disclaimer text", help: "Shown in small grey text at the bottom of every email.", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(TextArea, { rows: 14, value: draft.disclaimer, onChange: (v) => update({ disclaimer: v }) }) }) }),
-                section === "colours" && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-sm text-gray-500 mb-4", children: "Click a colour swatch or type a hex code to change it. The preview updates live." }),
-                  /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "space-y-1", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Header Bar" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Start colour", value: draft.colors.header_bar_start, onChange: (v) => updateColors({ header_bar_start: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Mid colour", value: draft.colors.header_bar_mid, onChange: (v) => updateColors({ header_bar_mid: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "End colour", value: draft.colors.header_bar_end, onChange: (v) => updateColors({ header_bar_end: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "divider my-2" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Practitioner Cards" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Card border", value: draft.colors.card_border, onChange: (v) => updateColors({ card_border: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Practitioner name", value: draft.colors.name_color, onChange: (v) => updateColors({ name_color: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Title / accent", value: draft.colors.title_color, onChange: (v) => updateColors({ title_color: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Availability heading", value: draft.colors.availability_heading, onChange: (v) => updateColors({ availability_heading: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "divider my-2" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Footer" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Footer background", value: draft.colors.footer_bg, onChange: (v) => updateColors({ footer_bg: v }) }),
-                    /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(ColorPicker, { label: "Footer text", value: draft.colors.footer_text, onChange: (v) => updateColors({ footer_text: v }) })
+                section === "disclaimer" && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(Field, { label: "Disclaimer text", help: "Shown in small grey text at the bottom of every email.", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(TextArea, { rows: 14, value: draft.disclaimer, onChange: (v) => update({ disclaimer: v }) }) }) }),
+                section === "colours" && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { className: "text-sm text-gray-500 mb-4", children: "Click a colour swatch or type a hex code to change it. The preview updates live." }),
+                  /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "space-y-1", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Header Bar" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Start colour", value: draft.colors.header_bar_start, onChange: (v) => updateColors({ header_bar_start: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Mid colour", value: draft.colors.header_bar_mid, onChange: (v) => updateColors({ header_bar_mid: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "End colour", value: draft.colors.header_bar_end, onChange: (v) => updateColors({ header_bar_end: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "divider my-2" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Practitioner Cards" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Card border", value: draft.colors.card_border, onChange: (v) => updateColors({ card_border: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Practitioner name", value: draft.colors.name_color, onChange: (v) => updateColors({ name_color: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Title / accent", value: draft.colors.title_color, onChange: (v) => updateColors({ title_color: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Availability heading", value: draft.colors.availability_heading, onChange: (v) => updateColors({ availability_heading: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "divider my-2" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "text-xs font-bold text-gray-400 uppercase tracking-wide mb-2", children: "Footer" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Footer background", value: draft.colors.footer_bg, onChange: (v) => updateColors({ footer_bg: v }) }),
+                    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ColorPicker, { label: "Footer text", value: draft.colors.footer_text, onChange: (v) => updateColors({ footer_text: v }) })
                   ] })
                 ] })
               ] })
             ]
           }
         ),
-        showPreview && /* @__PURE__ */ (0, import_jsx_runtime13.jsxs)("div", { className: "flex-1 flex flex-col overflow-hidden bg-gray-100", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "px-3 py-2 bg-gray-100 border-b border-gray-200 flex-shrink-0", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("p", { className: "text-xs text-gray-500 font-medium", children: "\u{1F4E7} Live preview \u2014 sample email with one practitioner card" }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime13.jsx)("div", { className: "flex-1 overflow-auto p-3", children: /* @__PURE__ */ (0, import_jsx_runtime13.jsx)(
+        showPreview && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { className: "flex-1 flex flex-col overflow-hidden bg-gray-100", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "px-3 py-2 bg-gray-100 border-b border-gray-200 flex-shrink-0", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { className: "text-xs text-gray-500 font-medium", children: "\u{1F4E7} Live preview \u2014 sample email with one practitioner card" }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { className: "flex-1 overflow-auto p-3", children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
             "iframe",
             {
               srcDoc: previewHtml,
@@ -16583,9 +16754,9 @@
   };
   var EmailTemplateTab_default = EmailTemplateTab;
 
-  // apps/practitioner-availability/ReferralNetwork.tsx
-  var import_react15 = __toESM(require_react());
-  var import_jsx_runtime14 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/ReferralNetwork.tsx
+  var import_react16 = __toESM(require_react());
+  var import_jsx_runtime15 = __toESM(require_jsx_runtime());
   var BRAND2 = {
     lilac: "#7C6B9E",
     lightLilac: "#EAE6F2",
@@ -16642,34 +16813,34 @@
     "Self Funded",
     "Third Party"
   ];
-  var SelectField = ({ label, value, onChange, options, placeholder }) => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 12 }, children: [
-    /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { style: labelStyle, children: label }),
-    /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("select", { value, onChange: (e) => onChange(e.target.value), style: { ...inputStyle, appearance: "auto" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("option", { value: "", children: placeholder || "Select\u2026" }),
-      options.map((o) => /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("option", { value: o, children: o }, o))
+  var SelectField = ({ label, value, onChange, options, placeholder }) => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 12 }, children: [
+    /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("label", { style: labelStyle, children: label }),
+    /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("select", { value, onChange: (e) => onChange(e.target.value), style: { ...inputStyle, appearance: "auto" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("option", { value: "", children: placeholder || "Select\u2026" }),
+      options.map((o) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("option", { value: o, children: o }, o))
     ] })
   ] });
   var SearchableMultiSelect = ({ label, selected, onChange, options, placeholder }) => {
-    const [open, setOpen] = (0, import_react15.useState)(false);
-    const [search, setSearch] = (0, import_react15.useState)("");
-    const ref = (0, import_react15.useRef)(null);
-    (0, import_react15.useEffect)(() => {
+    const [open, setOpen] = (0, import_react16.useState)(false);
+    const [search, setSearch] = (0, import_react16.useState)("");
+    const ref = (0, import_react16.useRef)(null);
+    (0, import_react16.useEffect)(() => {
       const handler = (e) => {
         if (ref.current && !ref.current.contains(e.target)) setOpen(false);
       };
       document.addEventListener("mousedown", handler);
       return () => document.removeEventListener("mousedown", handler);
     }, []);
-    const filtered = (0, import_react15.useMemo)(
+    const filtered = (0, import_react16.useMemo)(
       () => options.filter((o) => o.toLowerCase().includes(search.toLowerCase()) && !selected.includes(o)),
       [options, search, selected]
     );
     const toggle = (o) => {
       onChange(selected.includes(o) ? selected.filter((s) => s !== o) : [...selected, o]);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 12 }, ref, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { style: labelStyle, children: label }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
+    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 12 }, ref, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("label", { style: labelStyle, children: label }),
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)(
         "div",
         {
           onClick: () => setOpen((o) => !o),
@@ -16684,8 +16855,8 @@
             paddingBottom: selected.length ? 4 : 6
           },
           children: [
-            selected.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: { color: "#9ca3af", fontSize: 13 }, children: placeholder || "Select\u2026" }),
-            selected.map((s) => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { style: {
+            selected.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { color: "#9ca3af", fontSize: 13 }, children: placeholder || "Select\u2026" }),
+            selected.map((s) => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: {
               background: "#ede9f7",
               color: "#7C6B9E",
               borderRadius: 20,
@@ -16697,7 +16868,7 @@
               gap: 4
             }, children: [
               s,
-              /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+              /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
                 "span",
                 {
                   onMouseDown: (e) => {
@@ -16709,11 +16880,11 @@
                 }
               )
             ] }, s)),
-            /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: { marginLeft: "auto", color: "#9ca3af", fontSize: 11 }, children: "\u25BE" })
+            /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { marginLeft: "auto", color: "#9ca3af", fontSize: 11 }, children: "\u25BE" })
           ]
         }
       ),
-      open && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: {
+      open && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: {
         position: "absolute",
         zIndex: 999,
         background: "#fff",
@@ -16727,7 +16898,7 @@
         width: "calc(100% - 2px)",
         minWidth: 260
       }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { padding: "8px 10px", borderBottom: "1px solid #f3f4f6" }, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { padding: "8px 10px", borderBottom: "1px solid #f3f4f6" }, children: /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "input",
           {
             autoFocus: true,
@@ -16738,9 +16909,9 @@
             onMouseDown: (e) => e.stopPropagation()
           }
         ) }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { overflowY: "auto", maxHeight: 200 }, children: [
-          filtered.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { padding: "10px 14px", fontSize: 12, color: "#9ca3af" }, children: "No options found" }),
-          filtered.map((o) => /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { overflowY: "auto", maxHeight: 200 }, children: [
+          filtered.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { padding: "10px 14px", fontSize: 12, color: "#9ca3af" }, children: "No options found" }),
+          filtered.map((o) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
             "div",
             {
               onMouseDown: (e) => {
@@ -16768,10 +16939,10 @@
     const toggle = (o) => onChange(
       selected.includes(o) ? selected.filter((s) => s !== o) : [...selected, o]
     );
-    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 12 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { style: labelStyle, children: label }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: "6px 14px", paddingTop: 4 }, children: options.map((o) => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 5, fontSize: 13, cursor: "pointer", fontWeight: "normal" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 12 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("label", { style: labelStyle, children: label }),
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: "6px 14px", paddingTop: 4 }, children: options.map((o) => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 5, fontSize: 13, cursor: "pointer", fontWeight: "normal" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "input",
           {
             type: "checkbox",
@@ -16786,34 +16957,34 @@
   };
   var AddReferralForm = ({ onAdd, onCancel, initialValues }) => {
     const iv = initialValues;
-    const [name, setName] = (0, import_react15.useState)(iv?.name ?? "");
-    const [title, setTitle] = (0, import_react15.useState)(iv?.title ?? "");
-    const [therapistType, setTherapistType] = (0, import_react15.useState)(iv?.therapist_type ?? "");
-    const [gender, setGender] = (0, import_react15.useState)(iv?.gender ?? "");
-    const [ageRange, setAgeRange] = (0, import_react15.useState)(iv?.age_range ?? "");
-    const [billingTypes, setBillingTypes] = (0, import_react15.useState)(
+    const [name, setName] = (0, import_react16.useState)(iv?.name ?? "");
+    const [title, setTitle] = (0, import_react16.useState)(iv?.title ?? "");
+    const [therapistType, setTherapistType] = (0, import_react16.useState)(iv?.therapist_type ?? "");
+    const [gender, setGender] = (0, import_react16.useState)(iv?.gender ?? "");
+    const [ageRange, setAgeRange] = (0, import_react16.useState)(iv?.age_range ?? "");
+    const [billingTypes, setBillingTypes] = (0, import_react16.useState)(
       iv?.billing_types ? iv.billing_types.split(",").map((s) => s.trim()).filter(Boolean) : []
     );
-    const [presentations, setPresentations] = (0, import_react15.useState)(
+    const [presentations, setPresentations] = (0, import_react16.useState)(
       Array.isArray(iv?.presentations) ? iv.presentations : []
     );
-    const [modalities, setModalities] = (0, import_react15.useState)(
+    const [modalities, setModalities] = (0, import_react16.useState)(
       Array.isArray(iv?.modalities) ? iv.modalities : []
     );
-    const [clientTypes, setClientTypes] = (0, import_react15.useState)(iv?.client_types ?? "");
-    const [shortBio, setShortBio] = (0, import_react15.useState)(iv?.short_bio ?? "");
-    const [qualifications, setQualifications] = (0, import_react15.useState)(iv?.qualifications ?? "");
-    const [languages, setLanguages] = (0, import_react15.useState)(iv?.languages ?? "");
-    const [referralClinic, setReferralClinic] = (0, import_react15.useState)(iv?.referral_clinic ?? "");
-    const [referralContact, setReferralContact] = (0, import_react15.useState)(iv?.referral_contact ?? "");
-    const [referralPhone, setReferralPhone] = (0, import_react15.useState)(iv?.referral_phone ?? "");
-    const [referralAddress, setReferralAddress] = (0, import_react15.useState)(iv?.referral_address ?? "");
-    const [referralWebsite, setReferralWebsite] = (0, import_react15.useState)(iv?.referral_website ?? "");
-    const [isFormerPC, setIsFormerPC] = (0, import_react15.useState)(iv?.former_pc ?? (!iv?.referral_source || iv?.referral_source === "former_pc"));
-    const [currentClinic, setCurrentClinic] = (0, import_react15.useState)(iv?.current_clinic ?? "");
-    const field = (label, value, onChange, placeholder, type = "input") => /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 12 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { style: labelStyle, children: label }),
-      type === "textarea" ? /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+    const [clientTypes, setClientTypes] = (0, import_react16.useState)(iv?.client_types ?? "");
+    const [shortBio, setShortBio] = (0, import_react16.useState)(iv?.short_bio ?? "");
+    const [qualifications, setQualifications] = (0, import_react16.useState)(iv?.qualifications ?? "");
+    const [languages, setLanguages] = (0, import_react16.useState)(iv?.languages ?? "");
+    const [referralClinic, setReferralClinic] = (0, import_react16.useState)(iv?.referral_clinic ?? "");
+    const [referralContact, setReferralContact] = (0, import_react16.useState)(iv?.referral_contact ?? "");
+    const [referralPhone, setReferralPhone] = (0, import_react16.useState)(iv?.referral_phone ?? "");
+    const [referralAddress, setReferralAddress] = (0, import_react16.useState)(iv?.referral_address ?? "");
+    const [referralWebsite, setReferralWebsite] = (0, import_react16.useState)(iv?.referral_website ?? "");
+    const [isFormerPC, setIsFormerPC] = (0, import_react16.useState)(iv?.former_pc ?? (!iv?.referral_source || iv?.referral_source === "former_pc"));
+    const [currentClinic, setCurrentClinic] = (0, import_react16.useState)(iv?.current_clinic ?? "");
+    const field = (label, value, onChange, placeholder, type = "input") => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 12 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("label", { style: labelStyle, children: label }),
+      type === "textarea" ? /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         "textarea",
         {
           value,
@@ -16821,7 +16992,7 @@
           placeholder,
           style: { ...inputStyle, resize: "vertical", minHeight: 60 }
         }
-      ) : /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      ) : /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         "input",
         {
           value,
@@ -16863,22 +17034,22 @@
       };
       onAdd(newP);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { background: "#fff", border: `1px solid #e5e7eb`, borderRadius: 12, padding: 20, marginBottom: 24, position: "relative" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("h3", { style: { margin: "0 0 16px", fontSize: 16, color: "#7C6B9E" }, children: iv ? `\u270F\uFE0F Edit \u2014 ${iv.name}` : "\u2795 Add External Referral" }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Full Name *", name, setName, "e.g. Dr Jane Smith") }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Title / Role", title, setTitle, "e.g. Clinical Psychologist") })
+    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { background: "#fff", border: `1px solid #e5e7eb`, borderRadius: 12, padding: 20, marginBottom: 24, position: "relative" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("h3", { style: { margin: "0 0 16px", fontSize: 16, color: "#7C6B9E" }, children: iv ? `\u270F\uFE0F Edit \u2014 ${iv.name}` : "\u2795 Add External Referral" }),
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Full Name *", name, setName, "e.g. Dr Jane Smith") }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Title / Role", title, setTitle, "e.g. Clinical Psychologist") })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(SelectField, { label: "Therapist Type", value: therapistType, onChange: setTherapistType, options: THERAPIST_TYPES, placeholder: "Select type\u2026" }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(SelectField, { label: "Gender", value: gender, onChange: setGender, options: GENDER_OPTIONS, placeholder: "Select gender\u2026" })
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(SelectField, { label: "Therapist Type", value: therapistType, onChange: setTherapistType, options: THERAPIST_TYPES, placeholder: "Select type\u2026" }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(SelectField, { label: "Gender", value: gender, onChange: setGender, options: GENDER_OPTIONS, placeholder: "Select gender\u2026" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(SelectField, { label: "Age Range", value: ageRange, onChange: setAgeRange, options: AGE_RANGE_OPTIONS, placeholder: "Select age range\u2026" }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Languages", languages, setLanguages, "e.g. English, Spanish") })
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(SelectField, { label: "Age Range", value: ageRange, onChange: setAgeRange, options: AGE_RANGE_OPTIONS, placeholder: "Select age range\u2026" }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Languages", languages, setLanguages, "e.g. English, Spanish") })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(CheckboxGroup, { label: "Billing Types", selected: billingTypes, onChange: setBillingTypes, options: BILLING_OPTIONS2 }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(CheckboxGroup, { label: "Billing Types", selected: billingTypes, onChange: setBillingTypes, options: BILLING_OPTIONS2 }),
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         SearchableMultiSelect,
         {
           label: "Specialties / Presentations",
@@ -16888,7 +17059,7 @@
           placeholder: "Select presentations\u2026"
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         SearchableMultiSelect,
         {
           label: "Therapy Modalities",
@@ -16898,11 +17069,11 @@
           placeholder: "Select modalities\u2026"
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px", alignItems: "start" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 12 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("label", { style: labelStyle, children: "Former PC Practitioner?" }),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 10, cursor: "pointer", marginTop: 6 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px", alignItems: "start" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 12 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("label", { style: labelStyle, children: "Former PC Practitioner?" }),
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 10, cursor: "pointer", marginTop: 6 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
               "input",
               {
                 type: "checkbox",
@@ -16911,22 +17082,22 @@
                 style: { width: 18, height: 18, accentColor: "#7C6B9E", cursor: "pointer" }
               }
             ),
-            /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: { fontSize: 14, color: isFormerPC ? "#7C6B9E" : "#6b7280", fontWeight: isFormerPC ? 600 : 400 }, children: isFormerPC ? "Yes \u2014 former PC practitioner" : "No \u2014 external referral" })
+            /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontSize: 14, color: isFormerPC ? "#7C6B9E" : "#6b7280", fontWeight: isFormerPC ? 600 : 400 }, children: isFormerPC ? "Yes \u2014 former PC practitioner" : "No \u2014 external referral" })
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Current Clinic / Practice", currentClinic, setCurrentClinic, "e.g. Melbourne Psych Group") })
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Current Clinic / Practice", currentClinic, setCurrentClinic, "e.g. Melbourne Psych Group") })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Email", referralContact, setReferralContact, "e.g. jane@example.com") }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { children: field("Phone", referralPhone, setReferralPhone, "e.g. (03) 9123 4567") })
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0 16px" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Email", referralContact, setReferralContact, "e.g. jane@example.com") }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { children: field("Phone", referralPhone, setReferralPhone, "e.g. (03) 9123 4567") })
       ] }),
       field("Clinic Name", referralClinic, setReferralClinic, "e.g. Melbourne Psychology Group"),
       field("Address", referralAddress, setReferralAddress, "e.g. 123 Collins St, Melbourne VIC 3000"),
       field("Website / Profile URL", referralWebsite, setReferralWebsite, "e.g. https://\u2026"),
       field("Short Bio / Notes", shortBio, setShortBio, "Brief notes about this referral\u2026", "textarea"),
       field("Qualifications", qualifications, setQualifications, "e.g. MPsych(Clin), MAPS"),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", gap: 10, marginTop: 8 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", gap: 10, marginTop: 8 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "button",
           {
             onClick: handleAdd,
@@ -16934,7 +17105,7 @@
             children: iv ? "Save Changes" : "Add to Network"
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "button",
           {
             onClick: onCancel,
@@ -16946,8 +17117,8 @@
     ] });
   };
   var ReferralCard = ({ p, onEdit, onDelete }) => {
-    const [expanded, setExpanded] = (0, import_react15.useState)(false);
-    const [copied, setCopied] = (0, import_react15.useState)(false);
+    const [expanded, setExpanded] = (0, import_react16.useState)(false);
+    const [copied, setCopied] = (0, import_react16.useState)(false);
     const presentations = safeArr(p.presentations);
     const modalities = safeArr(p.modalities);
     const isFormerPC = !p.referral_source || p.referral_source === "former_pc";
@@ -16965,8 +17136,8 @@
         setTimeout(() => setCopied(false), 2e3);
       });
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { background: "#fff", border: `1px solid ${BRAND2.border}`, borderRadius: 12, padding: 18, marginBottom: 14, boxShadow: "0 1px 3px rgba(0,0,0,0.06)" }, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", alignItems: "flex-start", gap: 14 }, children: [
-      p.photo_url && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { background: "#fff", border: `1px solid ${BRAND2.border}`, borderRadius: 12, padding: 18, marginBottom: 14, boxShadow: "0 1px 3px rgba(0,0,0,0.06)" }, children: /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", alignItems: "flex-start", gap: 14 }, children: [
+      p.photo_url && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         "img",
         {
           src: p.photo_url,
@@ -16977,10 +17148,10 @@
           }
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 4 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("h3", { style: { margin: 0, fontSize: 16, fontWeight: 700, color: BRAND2.text }, children: p.name }),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: {
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { flex: 1, minWidth: 0 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 4 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("h3", { style: { margin: 0, fontSize: 16, fontWeight: 700, color: BRAND2.text }, children: p.name }),
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: {
             background: isFormerPC ? BRAND2.lightLilac : "#e0f2f1",
             color: isFormerPC ? BRAND2.lilac : BRAND2.teal,
             border: `1px solid ${isFormerPC ? BRAND2.lilac : BRAND2.teal}`,
@@ -16991,17 +17162,17 @@
             whiteSpace: "nowrap"
           }, children: isFormerPC ? "Former PC" : "External" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("p", { style: { margin: "0 0 4px", fontSize: 13, color: BRAND2.subtext }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("p", { style: { margin: "0 0 4px", fontSize: 13, color: BRAND2.subtext }, children: [
           [p.title || p.therapist_type, p.gender, p.age_range].filter(Boolean).join(" \xB7 "),
-          p.current_clinic && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { style: { marginLeft: 6, color: BRAND2.teal }, children: [
+          p.current_clinic && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { marginLeft: 6, color: BRAND2.teal }, children: [
             "\u{1F4CD} ",
             p.current_clinic
           ] })
         ] }),
-        p.short_bio && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { style: { margin: "0 0 8px", fontSize: 13, color: BRAND2.text, lineHeight: 1.5 }, children: p.short_bio }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 8 }, children: [
-          presentations.slice(0, expanded ? void 0 : 5).map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: { background: "#f3f4f6", color: BRAND2.text, borderRadius: 20, padding: "2px 10px", fontSize: 11 }, children: s }, i)),
-          !expanded && presentations.length > 5 && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)(
+        p.short_bio && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("p", { style: { margin: "0 0 8px", fontSize: 13, color: BRAND2.text, lineHeight: 1.5 }, children: p.short_bio }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 8 }, children: [
+          presentations.slice(0, expanded ? void 0 : 5).map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { background: "#f3f4f6", color: BRAND2.text, borderRadius: 20, padding: "2px 10px", fontSize: 11 }, children: s }, i)),
+          !expanded && presentations.length > 5 && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)(
             "button",
             {
               onClick: () => setExpanded(true),
@@ -17014,36 +17185,36 @@
             }
           )
         ] }),
-        modalities.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 8 }, children: modalities.map((m, i) => /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("span", { style: { background: "#ede9f7", color: BRAND2.lilac, borderRadius: 20, padding: "2px 10px", fontSize: 11 }, children: m }, i)) }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 12, fontSize: 12, color: BRAND2.subtext }, children: [
-          p.billing_types && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+        modalities.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 8 }, children: modalities.map((m, i) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { background: "#ede9f7", color: BRAND2.lilac, borderRadius: 20, padding: "2px 10px", fontSize: 11 }, children: m }, i)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 12, fontSize: 12, color: BRAND2.subtext }, children: [
+          p.billing_types && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F4B3} ",
             p.billing_types
           ] }),
-          p.client_types && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+          p.client_types && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F465} ",
             p.client_types
           ] }),
-          p.languages && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+          p.languages && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F310} ",
             p.languages
           ] })
         ] }),
-        (p.referral_clinic || p.referral_address || p.referral_phone || p.referral_contact || p.referral_website || p.link_to_bio) && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { marginTop: 12, background: "#f8f7fd", border: `1px solid ${BRAND2.lightLilac}`, borderRadius: 10, padding: "12px 14px" }, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6, fontSize: 13 }, children: [
-            p.referral_address && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { style: { color: BRAND2.text }, children: [
+        (p.referral_clinic || p.referral_address || p.referral_phone || p.referral_contact || p.referral_website || p.link_to_bio) && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { marginTop: 12, background: "#f8f7fd", border: `1px solid ${BRAND2.lightLilac}`, borderRadius: 10, padding: "12px 14px" }, children: /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6, fontSize: 13 }, children: [
+            p.referral_address && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { color: BRAND2.text }, children: [
               "\u{1F4CD} ",
-              /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("strong", { children: p.referral_address })
+              /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("strong", { children: p.referral_address })
             ] }),
-            p.referral_phone && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { style: { color: BRAND2.text }, children: [
+            p.referral_phone && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { color: BRAND2.text }, children: [
               "\u{1F4DE} ",
-              /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("strong", { children: p.referral_phone })
+              /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("strong", { children: p.referral_phone })
             ] }),
-            p.referral_contact && /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { style: { color: BRAND2.text }, children: [
+            p.referral_contact && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { color: BRAND2.text }, children: [
               "\u2709\uFE0F ",
               p.referral_contact
             ] }),
-            (p.referral_website || p.link_to_bio) && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+            (p.referral_website || p.link_to_bio) && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
               "a",
               {
                 href: p.referral_website || p.link_to_bio,
@@ -17054,7 +17225,7 @@
               }
             )
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
             "button",
             {
               onClick: handleCopy,
@@ -17077,8 +17248,8 @@
           )
         ] }) })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6, flexShrink: 0 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6, flexShrink: 0 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "button",
           {
             onClick: () => onEdit(p),
@@ -17086,7 +17257,7 @@
             children: "Edit"
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
           "button",
           {
             onClick: () => onDelete(p),
@@ -17098,19 +17269,19 @@
     ] }) });
   };
   var ReferralNetwork = ({ practitioners }) => {
-    const [search, setSearch] = (0, import_react15.useState)("");
-    const [showAddForm, setShowAddForm] = (0, import_react15.useState)(false);
-    const [editingP, setEditingP] = (0, import_react15.useState)(null);
-    const [saveStatus, setSaveStatus] = (0, import_react15.useState)("");
-    const [localReferrals, setLocalReferrals] = (0, import_react15.useState)(
+    const [search, setSearch] = (0, import_react16.useState)("");
+    const [showAddForm, setShowAddForm] = (0, import_react16.useState)(false);
+    const [editingP, setEditingP] = (0, import_react16.useState)(null);
+    const [saveStatus, setSaveStatus] = (0, import_react16.useState)("");
+    const [localReferrals, setLocalReferrals] = (0, import_react16.useState)(
       () => practitioners.filter((p) => p.referral_only === true).sort((a, b) => a.name.localeCompare(b.name))
     );
-    (0, import_react15.useEffect)(() => {
+    (0, import_react16.useEffect)(() => {
       setLocalReferrals(
         practitioners.filter((p) => p.referral_only === true).sort((a, b) => a.name.localeCompare(b.name))
       );
     }, [practitioners]);
-    const filtered = (0, import_react15.useMemo)(() => {
+    const filtered = (0, import_react16.useMemo)(() => {
       const q = search.toLowerCase().trim();
       if (!q) return localReferrals;
       return localReferrals.filter((p) => {
@@ -17169,12 +17340,12 @@
       if (!confirm(`Remove ${p.name} from Referral Network?`)) return;
       await persist("delete", p);
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { maxWidth: 900, margin: "0 auto", padding: "24px 16px", fontFamily: "system-ui, sans-serif" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginBottom: 24 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("h2", { style: { margin: "0 0 6px", fontSize: 22, fontWeight: 700, color: BRAND2.lilac }, children: "\u{1F517} Referral Network" }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { style: { margin: "0 0 16px", fontSize: 14, color: BRAND2.subtext, lineHeight: 1.6 }, children: "Practitioners no longer at Psychology Care and trusted external referrals \u2014 for when we don't have a suitable match in-house." }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { maxWidth: 900, margin: "0 auto", padding: "24px 16px", fontFamily: "system-ui, sans-serif" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 24 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("h2", { style: { margin: "0 0 6px", fontSize: 22, fontWeight: 700, color: BRAND2.lilac }, children: "\u{1F517} Referral Network" }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("p", { style: { margin: "0 0 16px", fontSize: 14, color: BRAND2.subtext, lineHeight: 1.6 }, children: "Practitioners no longer at Psychology Care and trusted external referrals \u2014 for when we don't have a suitable match in-house." }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
             "input",
             {
               value: search,
@@ -17183,7 +17354,7 @@
               style: { flex: 1, minWidth: 220, border: `1px solid ${BRAND2.border}`, borderRadius: 8, padding: "8px 14px", fontSize: 14 }
             }
           ),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
             "button",
             {
               onClick: () => setShowAddForm((s) => !s),
@@ -17192,18 +17363,18 @@
             }
           )
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { marginTop: 10, display: "flex", gap: 12, fontSize: 12, color: BRAND2.subtext }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginTop: 10, display: "flex", gap: 12, fontSize: 12, color: BRAND2.subtext }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F4CB} ",
             localReferrals.filter((p) => !p.referral_source || p.referral_source === "former_pc").length,
             " former PC"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F310} ",
             localReferrals.filter((p) => p.referral_source === "external").length,
             " external"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
             "\u{1F50D} Showing ",
             filtered.length,
             " of ",
@@ -17211,8 +17382,8 @@
           ] })
         ] })
       ] }),
-      showAddForm && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(AddReferralForm, { onAdd: handleAdd, onCancel: () => setShowAddForm(false) }),
-      editingP && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: {
+      showAddForm && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(AddReferralForm, { onAdd: handleAdd, onCancel: () => setShowAddForm(false) }),
+      editingP && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: {
         position: "fixed",
         inset: 0,
         background: "rgba(0,0,0,0.45)",
@@ -17223,7 +17394,7 @@
         padding: 24
       }, onClick: (e) => {
         if (e.target === e.currentTarget) setEditingP(null);
-      }, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { background: "#fff", borderRadius: 12, padding: 28, width: "100%", maxWidth: 620, maxHeight: "90vh", overflowY: "auto", boxShadow: "0 8px 40px rgba(0,0,0,0.18)" }, children: /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(
+      }, children: /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { background: "#fff", borderRadius: 12, padding: 28, width: "100%", maxWidth: 620, maxHeight: "90vh", overflowY: "auto", boxShadow: "0 8px 40px rgba(0,0,0,0.18)" }, children: /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(
         AddReferralForm,
         {
           initialValues: editingP,
@@ -17231,22 +17402,22 @@
           onCancel: () => setEditingP(null)
         }
       ) }) }),
-      filtered.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("div", { style: { textAlign: "center", padding: 60, color: BRAND2.subtext }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("div", { style: { fontSize: 36, marginBottom: 12 }, children: "\u{1F50D}" }),
-        /* @__PURE__ */ (0, import_jsx_runtime14.jsxs)("p", { children: [
+      filtered.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { textAlign: "center", padding: 60, color: BRAND2.subtext }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { fontSize: 36, marginBottom: 12 }, children: "\u{1F50D}" }),
+        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("p", { children: [
           "No referrals found",
           search ? ` matching "${search}"` : "",
           "."
         ] }),
-        !search && /* @__PURE__ */ (0, import_jsx_runtime14.jsx)("p", { style: { fontSize: 13 }, children: "Add external referrals using the button above." })
-      ] }) : filtered.map((p, idx) => /* @__PURE__ */ (0, import_jsx_runtime14.jsx)(ReferralCard, { p, onEdit: handleEdit, onDelete: handleDelete }, p.id ?? idx))
+        !search && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("p", { style: { fontSize: 13 }, children: "Add external referrals using the button above." })
+      ] }) : filtered.map((p, idx) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(ReferralCard, { p, onEdit: handleEdit, onDelete: handleDelete }, p.id ?? idx))
     ] });
   };
   var ReferralNetwork_default = ReferralNetwork;
 
-  // apps/practitioner-availability/AuditTab.tsx
-  var import_react16 = __toESM(require_react());
-  var import_jsx_runtime15 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AuditTab.tsx
+  var import_react17 = __toESM(require_react());
+  var import_jsx_runtime16 = __toESM(require_jsx_runtime());
   function formatTimestamp(iso) {
     try {
       const d = new Date(iso);
@@ -17278,18 +17449,18 @@
   function AvailabilityImportDetails({ details }) {
     const updated = details?.updated || [];
     const unmatched = details?.unmatched || [];
-    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { fontSize: 13, color: "#444", marginTop: 8 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 4 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontWeight: 600, color: "#2C244C" }, children: updated.length }),
+    return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { fontSize: 13, color: "#444", marginTop: 8 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginBottom: 4 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { fontWeight: 600, color: "#2C244C" }, children: updated.length }),
         " practitioners updated",
-        unmatched.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { color: "#b45309", marginLeft: 8 }, children: [
+        unmatched.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { style: { color: "#b45309", marginLeft: 8 }, children: [
           "\u26A0\uFE0F ",
           unmatched.length,
           " unmatched: ",
           unmatched.join(", ")
         ] })
       ] }),
-      updated.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 4, marginTop: 4 }, children: updated.map((name) => /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: {
+      updated.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 4, marginTop: 4 }, children: updated.map((name) => /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: {
         background: "#e8e4f4",
         color: "#2C244C",
         borderRadius: 12,
@@ -17304,27 +17475,27 @@
     const unchanged = details?.unchanged || [];
     const skipped = details?.skipped || [];
     const changes = details?.changes || {};
-    const [expanded, setExpanded] = (0, import_react16.useState)(null);
-    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { fontSize: 13, color: "#444", marginTop: 8 }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", gap: 16, marginBottom: 6, flexWrap: "wrap" }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontWeight: 600, color: "#8D5273" }, children: changed.length }),
+    const [expanded, setExpanded] = (0, import_react17.useState)(null);
+    return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { fontSize: 13, color: "#444", marginTop: 8 }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { display: "flex", gap: 16, marginBottom: 6, flexWrap: "wrap" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { fontWeight: 600, color: "#8D5273" }, children: changed.length }),
           " with changes"
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontWeight: 600, color: "#555" }, children: unchanged.length }),
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { fontWeight: 600, color: "#555" }, children: unchanged.length }),
           " unchanged"
         ] }),
-        skipped.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontWeight: 600, color: "#b45309" }, children: skipped.length }),
+        skipped.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { fontWeight: 600, color: "#b45309" }, children: skipped.length }),
           " no Zoho match: ",
           skipped.join(", ")
         ] })
       ] }),
-      changed.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginTop: 4 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { fontWeight: 600, color: "#2C244C", marginBottom: 4, fontSize: 12 }, children: "Changed practitioners:" }),
-        changed.map((name) => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 6 }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)(
+      changed.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginTop: 4 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { fontWeight: 600, color: "#2C244C", marginBottom: 4, fontSize: 12 }, children: "Changed practitioners:" }),
+        changed.map((name) => /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginBottom: 6 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)(
             "button",
             {
               onClick: () => setExpanded(expanded === name ? null : name),
@@ -17346,26 +17517,26 @@
               ]
             }
           ),
-          expanded === name && changes[name] && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { marginTop: 4, marginLeft: 4, borderLeft: "3px solid #e8c5d6", paddingLeft: 10 }, children: changes[name].map(([field, oldVal, newVal], i) => /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 3, fontSize: 12 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { fontWeight: 600, color: "#555" }, children: [
+          expanded === name && changes[name] && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { marginTop: 4, marginLeft: 4, borderLeft: "3px solid #e8c5d6", paddingLeft: 10 }, children: changes[name].map(([field, oldVal, newVal], i) => /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginBottom: 3, fontSize: 12 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { style: { fontWeight: 600, color: "#555" }, children: [
               field,
               ":"
             ] }),
             " ",
-            /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { color: "#b45309", textDecoration: "line-through" }, children: oldVal || "(empty)" }),
+            /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#b45309", textDecoration: "line-through" }, children: oldVal || "(empty)" }),
             " \u2192 ",
-            /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { color: "#166534" }, children: newVal || "(empty)" })
+            /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#166534" }, children: newVal || "(empty)" })
           ] }, i)) })
         ] }, name))
       ] })
     ] });
   }
   function AuditTab() {
-    const [entries, setEntries] = (0, import_react16.useState)([]);
-    const [loading, setLoading] = (0, import_react16.useState)(true);
-    const [filter, setFilter] = (0, import_react16.useState)("all");
-    const [error, setError] = (0, import_react16.useState)(null);
-    (0, import_react16.useEffect)(() => {
+    const [entries, setEntries] = (0, import_react17.useState)([]);
+    const [loading, setLoading] = (0, import_react17.useState)(true);
+    const [filter, setFilter] = (0, import_react17.useState)("all");
+    const [error, setError] = (0, import_react17.useState)(null);
+    (0, import_react17.useEffect)(() => {
       const load = async () => {
         try {
           const raw = await window.tasklet.readFileFromDisk("/tasklet/agent/home/audit_log.json");
@@ -17381,16 +17552,16 @@
     }, []);
     const types = ["all", "availability_import", "zoho_sync", "manual_edit"];
     const filtered = filter === "all" ? entries : entries.filter((e) => e.type === filter);
-    return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginBottom: 24 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("h2", { style: { fontSize: 22, fontWeight: 700, color: "#2C244C", marginBottom: 4 }, children: "\u{1F4CB} Change Audit Log" }),
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("p", { style: { color: "#666", fontSize: 14 }, children: "All availability imports, Zoho syncs, and edits \u2014 most recent first." })
+    return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginBottom: 24 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("h2", { style: { fontSize: 22, fontWeight: 700, color: "#2C244C", marginBottom: 4 }, children: "\u{1F4CB} Change Audit Log" }),
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("p", { style: { color: "#666", fontSize: 14 }, children: "All availability imports, Zoho syncs, and edits \u2014 most recent first." })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", gap: 8, marginBottom: 20, flexWrap: "wrap" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { display: "flex", gap: 8, marginBottom: 20, flexWrap: "wrap" }, children: [
         types.map((t) => {
           const cfg = t === "all" ? { icon: "\u{1F5C2}\uFE0F", label: "All", color: "#2C244C", bg: "#f0eef8" } : typeConfig(t);
           const active = filter === t;
-          return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("button", { onClick: () => setFilter(t), style: {
+          return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("button", { onClick: () => setFilter(t), style: {
             padding: "6px 16px",
             borderRadius: 20,
             fontSize: 13,
@@ -17406,14 +17577,14 @@
             cfg.label
           ] }, t);
         }),
-        /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { marginLeft: "auto", color: "#888", fontSize: 13, alignSelf: "center" }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { marginLeft: "auto", color: "#888", fontSize: 13, alignSelf: "center" }, children: [
           filtered.length,
           " ",
           filtered.length === 1 ? "entry" : "entries"
         ] })
       ] }),
-      loading && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { color: "#888", padding: 40, textAlign: "center" }, children: "Loading audit log\u2026" }),
-      error && !loading && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: {
+      loading && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { color: "#888", padding: 40, textAlign: "center" }, children: "Loading audit log\u2026" }),
+      error && !loading && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: {
         background: "#fff8f0",
         border: "1px solid #fcd7a0",
         borderRadius: 12,
@@ -17422,19 +17593,19 @@
         textAlign: "center",
         fontSize: 14
       }, children: error }),
-      !loading && !error && filtered.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { color: "#888", padding: 40, textAlign: "center" }, children: "No entries for this filter." }),
-      !loading && !error && filtered.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 12 }, children: filtered.map((entry) => {
+      !loading && !error && filtered.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { color: "#888", padding: 40, textAlign: "center" }, children: "No entries for this filter." }),
+      !loading && !error && filtered.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 12 }, children: filtered.map((entry) => {
         const cfg = typeConfig(entry.type);
-        return /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: {
+        return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: {
           background: "white",
           border: "1px solid #e8e4f0",
           borderRadius: 14,
           padding: "16px 20px",
           borderLeft: `4px solid ${cfg.color}`
         }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: 8 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8 }, children: [
-              /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: {
+          /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: 8 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8 }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { style: {
                 background: cfg.bg,
                 color: cfg.color,
                 borderRadius: 20,
@@ -17446,24 +17617,24 @@
                 " ",
                 cfg.label
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("span", { style: { fontWeight: 600, color: "#2C244C", fontSize: 15 }, children: entry.title })
+              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { fontWeight: 600, color: "#2C244C", fontSize: 15 }, children: entry.title })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime15.jsxs)("span", { style: { color: "#888", fontSize: 12, whiteSpace: "nowrap" }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("span", { style: { color: "#888", fontSize: 12, whiteSpace: "nowrap" }, children: [
               "\u{1F550} ",
               formatTimestamp(entry.timestamp)
             ] })
           ] }),
-          entry.type === "availability_import" && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(AvailabilityImportDetails, { details: entry.details }),
-          entry.type === "zoho_sync" && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)(ZohoSyncDetails, { details: entry.details }),
-          entry.type !== "availability_import" && entry.type !== "zoho_sync" && entry.details?.note && /* @__PURE__ */ (0, import_jsx_runtime15.jsx)("div", { style: { fontSize: 13, color: "#555", marginTop: 6 }, children: entry.details.note })
+          entry.type === "availability_import" && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)(AvailabilityImportDetails, { details: entry.details }),
+          entry.type === "zoho_sync" && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)(ZohoSyncDetails, { details: entry.details }),
+          entry.type !== "availability_import" && entry.type !== "zoho_sync" && entry.details?.note && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { fontSize: 13, color: "#555", marginTop: 6 }, children: entry.details.note })
         ] }, entry.id);
       }) })
     ] });
   }
 
-  // apps/practitioner-availability/CRMSyncTab.tsx
-  var import_react17 = __toESM(require_react());
-  var import_jsx_runtime16 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/CRMSyncTab.tsx
+  var import_react18 = __toESM(require_react());
+  var import_jsx_runtime17 = __toESM(require_jsx_runtime());
   var FIELD_SOURCES = [
     { field: "Internal Notes (staff only)", appKey: "alert", crmField: "Intake_Alert_Notes_Internal", source: "crm", note: "\u2705 CRM only \u2014 never included in client emails; blank clears note" },
     { field: "Client-Facing Notes", appKey: "client_note", crmField: "Intake_Alert_Notes", source: "crm", note: "\u2705 CRM only \u2014 included in client email; blank clears note" },
@@ -19703,46 +19874,46 @@
     }
   };
   function CRMSyncTab() {
-    const [expanded, setExpanded] = (0, import_react17.useState)(null);
+    const [expanded, setExpanded] = (0, import_react18.useState)(null);
     const sourceBadge = (source) => {
-      if (source === "crm") return /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { background: "#1a3d1a", color: "#6ddb6d", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u2705 CRM" });
-      if (source === "available") return /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { background: "#3d3200", color: "#ffd84d", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u{1F7E1} Available" });
-      return /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { background: "#1a2a3d", color: "#7eb8f7", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u{1F535} Manual" });
+      if (source === "crm") return /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { background: "#1a3d1a", color: "#6ddb6d", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u2705 CRM" });
+      if (source === "available") return /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { background: "#3d3200", color: "#ffd84d", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u{1F7E1} Available" });
+      return /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { background: "#1a2a3d", color: "#7eb8f7", borderRadius: 4, padding: "2px 8px", fontSize: 12, fontWeight: 600 }, children: "\u{1F535} Manual" });
     };
-    return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { padding: "24px", maxWidth: 1e3, margin: "0 auto", color: "#e8e0ef" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("h2", { style: { color: "#CDA8BA", marginBottom: 4 }, children: "\u{1F517} CRM Sync" }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("p", { style: { color: "#aaa", marginBottom: 24, fontSize: 14 }, children: "Field API names are unaffected by display-label changes. This page documents sources; it does not itself fetch CRM." }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("h3", { style: { color: "#CDA8BA", marginBottom: 12 }, children: "\u{1F4CB} Field Sources" }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { overflowX: "auto", marginBottom: 36 }, children: /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("table", { style: { width: "100%", borderCollapse: "collapse", fontSize: 14 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("tr", { style: { background: "#2C244C" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "App Field" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "CRM Field" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Status" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Notes" })
+    return /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { padding: "24px", maxWidth: 1e3, margin: "0 auto", color: "#e8e0ef" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("h2", { style: { color: "#CDA8BA", marginBottom: 4 }, children: "\u{1F517} CRM Sync" }),
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("p", { style: { color: "#aaa", marginBottom: 24, fontSize: 14 }, children: "Field API names are unaffected by display-label changes. This page documents sources; it does not itself fetch CRM." }),
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("h3", { style: { color: "#CDA8BA", marginBottom: 12 }, children: "\u{1F4CB} Field Sources" }),
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { style: { overflowX: "auto", marginBottom: 36 }, children: /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("table", { style: { width: "100%", borderCollapse: "collapse", fontSize: 14 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("tr", { style: { background: "#2C244C" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "App Field" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "CRM Field" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Status" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Notes" })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("tbody", { children: FIELD_SOURCES.map((row, i) => /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("tr", { style: { background: i % 2 === 0 ? "#1e1830" : "#231d38" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "9px 12px", fontWeight: 500 }, children: row.field }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "9px 12px", color: "#bbb", fontFamily: "monospace", fontSize: 12 }, children: row.crmField }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "9px 12px" }, children: sourceBadge(row.source) }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "9px 12px", color: "#aaa", fontSize: 13 }, children: row.note })
+        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("tbody", { children: FIELD_SOURCES.map((row, i) => /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("tr", { style: { background: i % 2 === 0 ? "#1e1830" : "#231d38" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "9px 12px", fontWeight: 500 }, children: row.field }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "9px 12px", color: "#bbb", fontFamily: "monospace", fontSize: 12 }, children: row.crmField }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "9px 12px" }, children: sourceBadge(row.source) }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "9px 12px", color: "#aaa", fontSize: 13 }, children: row.note })
         ] }, row.field)) })
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("p", { style: { fontSize: 13, color: "#bbb" }, children: "The comparison below is a historical embedded snapshot, not a live CRM check. Use the latest dated sync audit for current values, hours coverage and approval holds." }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("h3", { style: { color: "#CDA8BA", marginBottom: 12 }, children: "\u{1F465} Historical CRM comparison snapshot" }),
-      /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("div", { style: { overflowX: "auto" }, children: /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("table", { style: { width: "100%", borderCollapse: "collapse", fontSize: 13 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("tr", { style: { background: "#2C244C" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Practitioner" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "CRM" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Presentations" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Modalities" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Ages" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Client Types" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Languages" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Pronouns" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Bio" }),
-          /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" } })
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("p", { style: { fontSize: 13, color: "#bbb" }, children: "The comparison below is a historical embedded snapshot, not a live CRM check. Use the latest dated sync audit for current values, hours coverage and approval holds." }),
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("h3", { style: { color: "#CDA8BA", marginBottom: 12 }, children: "\u{1F465} Historical CRM comparison snapshot" }),
+      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { style: { overflowX: "auto" }, children: /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("table", { style: { width: "100%", borderCollapse: "collapse", fontSize: 13 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("tr", { style: { background: "#2C244C" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Practitioner" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "CRM" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Presentations" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Modalities" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Ages" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Client Types" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Languages" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "left", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Pronouns" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" }, children: "Bio" }),
+          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("th", { style: { padding: "10px 12px", textAlign: "center", color: "#CDA8BA", borderBottom: "1px solid #3d3060" } })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("tbody", { children: PRACTITIONERS_DATA.map((p, i) => {
+        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("tbody", { children: PRACTITIONERS_DATA.map((p, i) => {
           const crm = crmData[p.name];
           const isExpanded = expanded === p.name;
           const appModCount = Array.isArray(p.modalities) ? p.modalities.length : 0;
@@ -19751,18 +19922,18 @@
           const crmModCount = crm ? crm.crm_modalities.length : 0;
           const hasBio = crm && crm.crm_bio && crm.crm_bio.length > 10;
           const hasShortBio = crm && crm.crm_short_bio && crm.crm_short_bio.length > 5;
-          return /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)(import_react17.default.Fragment, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("tr", { style: { background: i % 2 === 0 ? "#1e1830" : "#231d38" }, children: [
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", fontWeight: 500 }, children: p.name }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: crm?.in_crm ? /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#6ddb6d" }, children: "\u2705" }) : /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#f07070" }, children: "\u274C" }) }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", textAlign: "center", color: appPresCount > 0 ? "#6ddb6d" : "#f07070" }, children: appPresCount }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", textAlign: "center", color: appModCount > 0 ? "#6ddb6d" : "#aaa" }, children: appModCount > 0 ? appModCount : "\u2014" }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_ages?.join(", ") || "\u2014" }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_client_types?.join(", ") || "\u2014" }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_languages || "\u2014" }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_pronouns || "\u2014" }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: hasBio ? /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#6ddb6d" }, title: "Has bio", children: "\u2705" }) : hasShortBio ? /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#ffd84d" }, title: "Short bio only", children: "\u{1F4DD}" }) : /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("span", { style: { color: "#888" }, children: "\u2014" }) }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: /* @__PURE__ */ (0, import_jsx_runtime16.jsx)(
+          return /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)(import_react18.default.Fragment, { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("tr", { style: { background: i % 2 === 0 ? "#1e1830" : "#231d38" }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", fontWeight: 500 }, children: p.name }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: crm?.in_crm ? /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#6ddb6d" }, children: "\u2705" }) : /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#f07070" }, children: "\u274C" }) }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", textAlign: "center", color: appPresCount > 0 ? "#6ddb6d" : "#f07070" }, children: appPresCount }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", textAlign: "center", color: appModCount > 0 ? "#6ddb6d" : "#aaa" }, children: appModCount > 0 ? appModCount : "\u2014" }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_ages?.join(", ") || "\u2014" }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_client_types?.join(", ") || "\u2014" }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_languages || "\u2014" }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", fontSize: 12, color: "#ccc" }, children: crm?.crm_pronouns || "\u2014" }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: hasBio ? /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#6ddb6d" }, title: "Has bio", children: "\u2705" }) : hasShortBio ? /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#ffd84d" }, title: "Short bio only", children: "\u{1F4DD}" }) : /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#888" }, children: "\u2014" }) }),
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { style: { padding: "8px 12px", textAlign: "center" }, children: /* @__PURE__ */ (0, import_jsx_runtime17.jsx)(
                 "button",
                 {
                   onClick: () => setExpanded(isExpanded ? null : p.name),
@@ -19771,32 +19942,32 @@
                 }
               ) })
             ] }),
-            isExpanded && crm && /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("tr", { style: { background: "#1a1528" }, children: /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("td", { colSpan: 10, style: { padding: "12px 24px" }, children: /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }, children: [
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("strong", { style: { color: "#CDA8BA" }, children: "Short Bio:" }),
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("p", { style: { color: "#ccc", fontSize: 13, marginTop: 4 }, children: crm.crm_short_bio || /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("em", { style: { color: "#888" }, children: "Not set" }) })
+            isExpanded && crm && /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("tr", { style: { background: "#1a1528" }, children: /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("td", { colSpan: 10, style: { padding: "12px 24px" }, children: /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("strong", { style: { color: "#CDA8BA" }, children: "Short Bio:" }),
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("p", { style: { color: "#ccc", fontSize: 13, marginTop: 4 }, children: crm.crm_short_bio || /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("em", { style: { color: "#888" }, children: "Not set" }) })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("strong", { style: { color: "#CDA8BA" }, children: "Role:" }),
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("p", { style: { color: "#ccc", fontSize: 13, marginTop: 4 }, children: crm.crm_role.join(", ") || "\u2014" })
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("strong", { style: { color: "#CDA8BA" }, children: "Role:" }),
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("p", { style: { color: "#ccc", fontSize: 13, marginTop: 4 }, children: crm.crm_role.join(", ") || "\u2014" })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("strong", { style: { color: "#CDA8BA" }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("strong", { style: { color: "#CDA8BA" }, children: [
                   "Modalities (",
                   crm.crm_modalities.length,
                   "):"
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("ul", { style: { color: "#ccc", fontSize: 12, marginTop: 4, paddingLeft: 16 }, children: crm.crm_modalities.length > 0 ? crm.crm_modalities.map((m) => /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("li", { children: m }, m)) : /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("li", { style: { color: "#888" }, children: "None in CRM" }) })
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("ul", { style: { color: "#ccc", fontSize: 12, marginTop: 4, paddingLeft: 16 }, children: crm.crm_modalities.length > 0 ? crm.crm_modalities.map((m) => /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("li", { children: m }, m)) : /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("li", { style: { color: "#888" }, children: "None in CRM" }) })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("div", { children: [
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsxs)("strong", { style: { color: "#CDA8BA" }, children: [
+              /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("strong", { style: { color: "#CDA8BA" }, children: [
                   "Presentations (",
                   crmPresCount,
                   " in CRM / ",
                   appPresCount,
                   " in app):"
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("ul", { style: { color: "#ccc", fontSize: 12, marginTop: 4, paddingLeft: 16, maxHeight: 120, overflowY: "auto" }, children: crm.crm_presentations.length > 0 ? crm.crm_presentations.map((p2) => /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("li", { children: p2 }, p2)) : /* @__PURE__ */ (0, import_jsx_runtime16.jsx)("li", { style: { color: "#888" }, children: "None in CRM" }) })
+                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("ul", { style: { color: "#ccc", fontSize: 12, marginTop: 4, paddingLeft: 16, maxHeight: 120, overflowY: "auto" }, children: crm.crm_presentations.length > 0 ? crm.crm_presentations.map((p2) => /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("li", { children: p2 }, p2)) : /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("li", { style: { color: "#888" }, children: "None in CRM" }) })
               ] })
             ] }) }) })
           ] }, p.name);
@@ -19805,9 +19976,9 @@
     ] });
   }
 
-  // apps/practitioner-availability/AdHocAvailabilityTab.tsx
-  var import_react18 = __toESM(require_react());
-  var import_jsx_runtime17 = __toESM(require_jsx_runtime());
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/AdHocAvailabilityTab.tsx
+  var import_react19 = __toESM(require_react());
+  var import_jsx_runtime18 = __toESM(require_jsx_runtime());
   var BRAND3 = "#2C244C";
   var ZANDA_CONN = "conn_eps1awzjskk2nv579hf9";
   var ZANDA_BASE = "https://zandaapi.zandahealth.com";
@@ -19885,15 +20056,15 @@
     return items;
   }
   var AdHocAvailabilityTab = ({ practitioners }) => {
-    const [selectedPrac, setSelectedPrac] = (0, import_react18.useState)("");
-    const [includeMonthly, setIncludeMonthly] = (0, import_react18.useState)(false);
-    const [loading, setLoading] = (0, import_react18.useState)(false);
-    const [error, setError] = (0, import_react18.useState)(null);
-    const [slots, setSlots] = (0, import_react18.useState)(null);
-    const [lastRun, setLastRun] = (0, import_react18.useState)(null);
+    const [selectedPrac, setSelectedPrac] = (0, import_react19.useState)("");
+    const [includeMonthly, setIncludeMonthly] = (0, import_react19.useState)(false);
+    const [loading, setLoading] = (0, import_react19.useState)(false);
+    const [error, setError] = (0, import_react19.useState)(null);
+    const [slots, setSlots] = (0, import_react19.useState)(null);
+    const [lastRun, setLastRun] = (0, import_react19.useState)(null);
     const policy = useAvailabilityPolicy();
     const prac = practitioners.find((p) => p.name === selectedPrac) ?? null;
-    const run = (0, import_react18.useCallback)(async () => {
+    const run = (0, import_react19.useCallback)(async () => {
       if (!selectedPrac) return;
       setLoading(true);
       setError(null);
@@ -20001,13 +20172,13 @@
     const fortnightlyCount = visibleSlots?.filter((s) => s.kind === "Fortnightly").length ?? 0;
     const monthlyCount = visibleSlots?.filter((s) => s.kind === "Monthly").length ?? 0;
     const cancelledCount = visibleSlots?.filter((s) => s.kind === "Cancelled").length ?? 0;
-    return /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { fontFamily: "'Poppins', sans-serif" }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("h2", { style: { color: BRAND3, fontSize: 20, fontWeight: 700, marginBottom: 4 }, children: "\u{1F5D3}\uFE0F Ad-hoc Availability" }),
-      /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("p", { style: { color: "#666", fontSize: 13, marginBottom: 24 }, children: "Shows upcoming available slots for a practitioner \u2014 recurring openings plus any client cancellations. Use for waitlist and ad-hoc bookings." }),
-      /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { display: "flex", gap: 16, alignItems: "flex-end", flexWrap: "wrap", marginBottom: 24 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("label", { style: { display: "block", fontSize: 12, fontWeight: 600, color: BRAND3, marginBottom: 4 }, children: "Practitioner" }),
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)(
+    return /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { fontFamily: "'Poppins', sans-serif" }, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("h2", { style: { color: BRAND3, fontSize: 20, fontWeight: 700, marginBottom: 4 }, children: "\u{1F5D3}\uFE0F Ad-hoc Availability" }),
+      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { style: { color: "#666", fontSize: 13, marginBottom: 24 }, children: "Shows upcoming available slots for a practitioner \u2014 recurring openings plus any client cancellations. Use for waitlist and ad-hoc bookings." }),
+      /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { display: "flex", gap: 16, alignItems: "flex-end", flexWrap: "wrap", marginBottom: 24 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("label", { style: { display: "block", fontSize: 12, fontWeight: 600, color: BRAND3, marginBottom: 4 }, children: "Practitioner" }),
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)(
             "select",
             {
               value: selectedPrac,
@@ -20025,14 +20196,14 @@
                 color: BRAND3
               },
               children: [
-                /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("option", { value: "", children: "\u2014 Select practitioner \u2014" }),
-                [...practitioners].filter((p) => p.acceptingNewClients !== false && p.name !== "Cristina Jimenez").sort((a, b) => a.name.localeCompare(b.name)).map((p) => /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("option", { value: p.name, children: p.name }, p.name))
+                /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("option", { value: "", children: "\u2014 Select practitioner \u2014" }),
+                [...practitioners].filter((p) => p.acceptingNewClients !== false && p.name !== "Cristina Jimenez").sort((a, b) => a.name.localeCompare(b.name)).map((p) => /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("option", { value: p.name, children: p.name }, p.name))
               ]
             }
           )
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#444", cursor: "pointer" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("label", { style: { display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#444", cursor: "pointer" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(
             "input",
             {
               type: "checkbox",
@@ -20043,7 +20214,7 @@
           ),
           "Include monthly slots"
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(
           "button",
           {
             onClick: run,
@@ -20062,17 +20233,17 @@
           }
         )
       ] }),
-      prac && /* @__PURE__ */ (0, import_jsx_runtime17.jsx)(PractitionerNotes, { practitioner: prac }),
-      error && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { background: "#fee2e2", border: "1px solid #ef4444", borderRadius: 8, padding: "10px 16px", color: "#b91c1c", fontSize: 13, marginBottom: 16 }, children: [
+      prac && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(PractitionerNotes, { practitioner: prac }),
+      error && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { background: "#fee2e2", border: "1px solid #ef4444", borderRadius: 8, padding: "10px 16px", color: "#b91c1c", fontSize: 13, marginBottom: 16 }, children: [
         "\u274C ",
         error
       ] }),
-      loading && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { textAlign: "center", padding: 40, color: "#666", fontSize: 14 }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { style: { fontSize: 28, marginBottom: 8 }, children: "\u23F3" }),
+      loading && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { textAlign: "center", padding: 40, color: "#666", fontSize: 14 }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: { fontSize: 28, marginBottom: 8 }, children: "\u23F3" }),
         "Fetching availability from Zanda\u2026"
       ] }),
-      visibleSlots && !loading && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)(import_jsx_runtime17.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: {
+      visibleSlots && !loading && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)(import_jsx_runtime18.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: {
           background: "#f5f3ff",
           border: `1.5px solid #e0d7f5`,
           borderRadius: 10,
@@ -20083,38 +20254,38 @@
           alignItems: "center",
           flexWrap: "wrap"
         }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { fontWeight: 700, color: BRAND3, fontSize: 15 }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { fontWeight: 700, color: BRAND3, fontSize: 15 }, children: [
             visibleSlots.length,
             " available slot",
             visibleSlots.length !== 1 ? "s" : ""
           ] }),
-          weeklyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { fontSize: 13, background: "#d1fae5", color: "#065f46", borderRadius: 12, padding: "2px 10px" }, children: [
+          weeklyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { fontSize: 13, background: "#d1fae5", color: "#065f46", borderRadius: 12, padding: "2px 10px" }, children: [
             "\u{1F7E2} ",
             weeklyCount,
             " weekly"
           ] }),
-          fortnightlyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { fontSize: 13, background: "#ede9fe", color: "#4c1d95", borderRadius: 12, padding: "2px 10px" }, children: [
+          fortnightlyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { fontSize: 13, background: "#ede9fe", color: "#4c1d95", borderRadius: 12, padding: "2px 10px" }, children: [
             "\u{1F7E3} ",
             fortnightlyCount,
             " fortnightly"
           ] }),
-          monthlyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { fontSize: 13, background: "#dbeafe", color: "#1e3a8a", borderRadius: 12, padding: "2px 10px" }, children: [
+          monthlyCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { fontSize: 13, background: "#dbeafe", color: "#1e3a8a", borderRadius: 12, padding: "2px 10px" }, children: [
             "\u{1F535} ",
             monthlyCount,
             " monthly"
           ] }),
-          cancelledCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { fontSize: 13, background: "#fef9c3", color: "#92400e", borderRadius: 12, padding: "2px 10px" }, children: [
+          cancelledCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { fontSize: 13, background: "#fef9c3", color: "#92400e", borderRadius: 12, padding: "2px 10px" }, children: [
             "\u2B50 ",
             cancelledCount,
             " cancellation",
             cancelledCount !== 1 ? "s" : ""
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("span", { style: { marginLeft: "auto", fontSize: 12, color: "#999" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: { marginLeft: "auto", fontSize: 12, color: "#999" }, children: [
             "as of ",
             lastRun,
             " today"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)(
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(
             "button",
             {
               onClick: copyText,
@@ -20123,15 +20294,15 @@
             }
           )
         ] }),
-        visibleSlots.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { textAlign: "center", padding: 40, color: "#888", fontSize: 14 }, children: [
+        visibleSlots.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { textAlign: "center", padding: 40, color: "#888", fontSize: 14 }, children: [
           "No available visibleSlots found in the next ",
           policy.weeks,
           " weeks."
-        ] }) : /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 16 }, children: Object.entries(grouped).sort().map(([date, daySlots]) => /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: { borderRadius: 10, overflow: "hidden", border: "1.5px solid #e8e4f0" }, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { style: { background: BRAND3, color: "#fff", padding: "8px 16px", fontWeight: 600, fontSize: 14 }, children: formatDateLabel(date) }),
-          /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("div", { children: daySlots.map((s, i) => {
+        ] }) : /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 16 }, children: Object.entries(grouped).sort().map(([date, daySlots]) => /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: { borderRadius: 10, overflow: "hidden", border: "1.5px solid #e8e4f0" }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: { background: BRAND3, color: "#fff", padding: "8px 16px", fontWeight: 600, fontSize: 14 }, children: formatDateLabel(date) }),
+          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { children: daySlots.map((s, i) => {
             const c = KIND_COLORS[s.kind];
-            return /* @__PURE__ */ (0, import_jsx_runtime17.jsxs)("div", { style: {
+            return /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { style: {
               display: "flex",
               alignItems: "center",
               gap: 12,
@@ -20139,7 +20310,7 @@
               borderBottom: i < daySlots.length - 1 ? "1px solid #f0ecf8" : "none",
               background: i % 2 === 0 ? "#fff" : "#faf9fd"
             }, children: [
-              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: {
+              /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("span", { style: {
                 background: c.bg,
                 color: c.text,
                 borderRadius: 10,
@@ -20149,8 +20320,8 @@
                 minWidth: 90,
                 textAlign: "center"
               }, children: c.label }),
-              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { fontWeight: 700, color: BRAND3, fontSize: 15, minWidth: 60 }, children: s.time }),
-              /* @__PURE__ */ (0, import_jsx_runtime17.jsx)("span", { style: { color: "#555", fontSize: 13 }, children: s.location })
+              /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("span", { style: { fontWeight: 700, color: BRAND3, fontSize: 15, minWidth: 60 }, children: s.time }),
+              /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("span", { style: { color: "#555", fontSize: 13 }, children: s.location })
             ] }, i);
           }) })
         ] }, date)) })
@@ -20159,21 +20330,21 @@
   };
   var AdHocAvailabilityTab_default = AdHocAvailabilityTab;
 
-  // apps/practitioner-availability/app.tsx
+  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/app.tsx
   var import_client = __toESM(require_client());
-  var import_jsx_runtime18 = __toESM(require_jsx_runtime());
+  var import_jsx_runtime19 = __toESM(require_jsx_runtime());
   var DATA_PATH = "/tasklet/threads/a_cwa98xzh47ey9rcvmmh4/work/practitioners_data.json";
   var ACTIVE_PRACTITIONER_NAMES = new Set(PRACTITIONERS_DATA.map((p) => p.name));
-  var ErrorBoundary = ({ children }) => /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(import_jsx_runtime18.Fragment, { children });
+  var ErrorBoundary = ({ children }) => /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(import_jsx_runtime19.Fragment, { children });
   function AppMain() {
     const policy = useAvailabilityPolicy();
-    const [tab, setTab] = (0, import_react19.useState)("find");
-    const [practitioners, setPractitioners] = (0, import_react19.useState)(PRACTITIONERS_DATA.map(suppressKristaIntake));
+    const [tab, setTab] = (0, import_react20.useState)("find");
+    const [practitioners, setPractitioners] = (0, import_react20.useState)(PRACTITIONERS_DATA.map(suppressKristaIntake));
     const visiblePractitioners = practitioners.map((p) => applyCachedHorizon(p, AVAILABILITY_IMPORT_WINDOW, policy.now));
-    const [emailConfig, setEmailConfig] = (0, import_react19.useState)(loadEmailTemplateConfig);
-    const [saveStatus, setSaveStatus] = (0, import_react19.useState)(null);
-    const [availabilityDate, setAvailabilityDate] = (0, import_react19.useState)(AVAILABILITY_LAST_UPDATED);
-    import_react19.default.useEffect(() => {
+    const [emailConfig, setEmailConfig] = (0, import_react20.useState)(loadEmailTemplateConfig);
+    const [saveStatus, setSaveStatus] = (0, import_react20.useState)(null);
+    const [availabilityDate, setAvailabilityDate] = (0, import_react20.useState)(AVAILABILITY_LAST_UPDATED);
+    import_react20.default.useEffect(() => {
       window.tasklet.readFileFromDisk("/tasklet/threads/a_cwa98xzh47ey9rcvmmh4/work/apps/practitioner-availability/availability_meta.json").then((raw) => {
         try {
           const meta = JSON.parse(raw);
@@ -20187,7 +20358,7 @@
       setSaveStatus(msg);
       setTimeout(() => setSaveStatus(null), 3e3);
     };
-    const saveToDisk = (0, import_react19.useCallback)(async (updated) => {
+    const saveToDisk = (0, import_react20.useCallback)(async (updated) => {
       try {
         const stripped = updated.filter((p) => ACTIVE_PRACTITIONER_NAMES.has(p.name)).map(suppressKristaIntake).map((p) => {
           const { photo_b64, ...rest } = p;
@@ -20199,19 +20370,19 @@
         showStatus("\u274C Save failed");
       }
     }, [availabilityDate]);
-    const handleUpdate = (0, import_react19.useCallback)((updated) => {
+    const handleUpdate = (0, import_react20.useCallback)((updated) => {
       setPractitioners((prev) => {
         const next = prev.map((p) => p.name === updated.name ? suppressKristaIntake({ ...updated, working_hours: p.working_hours }) : p);
         saveToDisk(next);
         return next;
       });
     }, [saveToDisk]);
-    const handleBulkUpdate = (0, import_react19.useCallback)((updated) => {
+    const handleBulkUpdate = (0, import_react20.useCallback)((updated) => {
       const safe = updated.filter((p) => ACTIVE_PRACTITIONER_NAMES.has(p.name)).map((p) => suppressKristaIntake({ ...p, working_hours: practitioners.find((x) => x.name === p.name)?.working_hours }));
       setPractitioners(safe);
       saveToDisk(safe);
     }, [saveToDisk, practitioners]);
-    const handleConfigChange = (0, import_react19.useCallback)((config) => {
+    const handleConfigChange = (0, import_react20.useCallback)((config) => {
       setEmailConfig(config);
       saveEmailTemplateConfig(config);
     }, []);
@@ -20228,11 +20399,11 @@
       { key: "audit", label: "\u{1F5C2}\uFE0F Audit Log" },
       { key: "crm", label: "\u{1F517} CRM Sync" }
     ];
-    return /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { className: "min-h-screen bg-gray-50", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: { background: "linear-gradient(135deg, #2C244C 0%, #8D5273 100%)" }, className: "text-white shadow-lg", children: /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { className: "max-w-7xl mx-auto px-6 py-10 flex flex-col items-center", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("img", { src: "/logo.svg", alt: "PsychologyCare", style: { height: 72, width: "auto", marginBottom: 10 } }),
-        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { style: { color: "#d8d0ec", fontSize: 14, letterSpacing: "0.12em", textTransform: "uppercase", fontFamily: "'Poppins', sans-serif", fontWeight: 400 }, children: "Practitioner Matching & Client Intake" }),
-        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("span", { style: {
+    return /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)("div", { className: "min-h-screen bg-gray-50", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { style: { background: "linear-gradient(135deg, #2C244C 0%, #8D5273 100%)" }, className: "text-white shadow-lg", children: /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)("div", { className: "max-w-7xl mx-auto px-6 py-10 flex flex-col items-center", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("img", { src: "/logo.svg", alt: "PsychologyCare", style: { height: 72, width: "auto", marginBottom: 10 } }),
+        /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("p", { style: { color: "#d8d0ec", fontSize: 14, letterSpacing: "0.12em", textTransform: "uppercase", fontFamily: "'Poppins', sans-serif", fontWeight: 400 }, children: "Practitioner Matching & Client Intake" }),
+        /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { style: { marginTop: 10 }, children: /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)("span", { style: {
           display: "inline-flex",
           alignItems: "center",
           gap: 6,
@@ -20250,8 +20421,8 @@
           availabilityDate
         ] }) })
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { role: "status", style: { padding: 12, fontSize: 12 }, children: policy.description }),
-      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { className: "bg-white border-b sticky top-0 z-40 shadow-sm", style: { borderColor: "#e8e4f0" }, children: /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { className: "max-w-7xl mx-auto px-4 flex gap-4 items-center", children: tabs.map((t) => /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("p", { role: "status", style: { padding: 12, fontSize: 12 }, children: policy.description }),
+      /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { className: "bg-white border-b sticky top-0 z-40 shadow-sm", style: { borderColor: "#e8e4f0" }, children: /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { className: "max-w-7xl mx-auto px-4 flex gap-4 items-center", children: tabs.map((t) => /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(
         "button",
         {
           onClick: () => setTab(t.key),
@@ -20267,23 +20438,23 @@
         },
         t.key
       )) }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { className: "max-w-7xl mx-auto px-4 py-8", children: /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)(ErrorBoundary, { children: [
-        tab === "find" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(FindPractitioner, { practitioners: visiblePractitioners }),
-        tab === "directory" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(Directory, { practitioners: visiblePractitioners }),
-        tab === "manage" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(ManageAvailability_default, { practitioners: visiblePractitioners, onUpdate: handleUpdate }),
-        tab === "snapshot" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(AvailabilitySnapshot_default, { practitioners: visiblePractitioners }),
-        tab === "intake" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(IntakeTab, {}),
-        tab === "referral" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(ReferralNetwork_default, { practitioners: visiblePractitioners }),
-        tab === "adhoc" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(AdHocAvailabilityTab_default, { practitioners: visiblePractitioners }),
-        tab === "taxonomy" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(TaxonomyTab_default, { practitioners: visiblePractitioners, onBulkUpdate: handleBulkUpdate }),
-        tab === "email" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(EmailTemplateTab_default, { config: emailConfig, onConfigChange: handleConfigChange }),
-        tab === "audit" && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(AuditTab, {}),
-        tab === "crm" && /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { className: "bg-slate-900 rounded-2xl p-6 min-h-[60vh]", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("h2", { className: "text-xl font-bold text-white mb-1", style: { fontFamily: "'Poppins', sans-serif" }, children: "\u{1F517} CRM Sync \u2014 Field Sources" }),
-          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { className: "text-slate-400 text-sm mb-6", children: "Shows which app fields are synced from Zoho CRM and which are managed manually. Use this to plan future CRM mapping." }),
-          /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(CRMSyncTab, {})
+      /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { className: "max-w-7xl mx-auto px-4 py-8", children: /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)(ErrorBoundary, { children: [
+        tab === "find" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(FindPractitioner, { practitioners: visiblePractitioners }),
+        tab === "directory" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(Directory, { practitioners: visiblePractitioners }),
+        tab === "manage" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(ManageAvailability_default, { practitioners: visiblePractitioners, onUpdate: handleUpdate }),
+        tab === "snapshot" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(AvailabilitySnapshot_default, { practitioners: visiblePractitioners }),
+        tab === "intake" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(IntakeTab, {}),
+        tab === "referral" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(ReferralNetwork_default, { practitioners: visiblePractitioners }),
+        tab === "adhoc" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(AdHocAvailabilityTab_default, { practitioners: visiblePractitioners }),
+        tab === "taxonomy" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(TaxonomyTab_default, { practitioners: visiblePractitioners, onBulkUpdate: handleBulkUpdate }),
+        tab === "email" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(EmailTemplateTab_default, { config: emailConfig, onConfigChange: handleConfigChange }),
+        tab === "audit" && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(AuditTab, {}),
+        tab === "crm" && /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)("div", { className: "bg-slate-900 rounded-2xl p-6 min-h-[60vh]", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("h2", { className: "text-xl font-bold text-white mb-1", style: { fontFamily: "'Poppins', sans-serif" }, children: "\u{1F517} CRM Sync \u2014 Field Sources" }),
+          /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("p", { className: "text-slate-400 text-sm mb-6", children: "Shows which app fields are synced from Zoho CRM and which are managed manually. Use this to plan future CRM mapping." }),
+          /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(CRMSyncTab, {})
         ] }),
-        saveStatus && /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("div", { style: {
+        saveStatus && /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("div", { style: {
           position: "fixed",
           bottom: 24,
           right: 24,
@@ -20297,17 +20468,17 @@
           boxShadow: "0 4px 12px rgba(0,0,0,0.3)"
         }, children: saveStatus })
       ] }) }, policy.today),
-      /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("footer", { className: "bg-gray-900 text-gray-300 mt-16 py-8", children: /* @__PURE__ */ (0, import_jsx_runtime18.jsxs)("div", { className: "max-w-7xl mx-auto px-4 text-center text-sm", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { children: "PsychologyCare VIC \xB7 Melbourne" }),
-        /* @__PURE__ */ (0, import_jsx_runtime18.jsx)("p", { className: "mt-2 text-gray-500", children: "For professional inquiries: info@psychologycare.com.au" })
+      /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("footer", { className: "bg-gray-900 text-gray-300 mt-16 py-8", children: /* @__PURE__ */ (0, import_jsx_runtime19.jsxs)("div", { className: "max-w-7xl mx-auto px-4 text-center text-sm", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("p", { children: "PsychologyCare VIC \xB7 Melbourne" }),
+        /* @__PURE__ */ (0, import_jsx_runtime19.jsx)("p", { className: "mt-2 text-gray-500", children: "For professional inquiries: info@psychologycare.com.au" })
       ] }) })
     ] });
   }
   function AppContent() {
-    return /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(ErrorBoundary, { children: /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(StaffAccess, { children: /* @__PURE__ */ (0, import_jsx_runtime18.jsx)(AppMain, {}) }) });
+    return /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(ErrorBoundary, { children: /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(StaffAccess, { children: /* @__PURE__ */ (0, import_jsx_runtime19.jsx)(AppMain, {}) }) });
   }
   var root = (0, import_client.createRoot)(document.getElementById("root"));
-  root.render(/* @__PURE__ */ (0, import_jsx_runtime18.jsx)(AppContent, {}));
+  root.render(/* @__PURE__ */ (0, import_jsx_runtime19.jsx)(AppContent, {}));
 })();
 /*! Bundled license information:
 
