@@ -384,8 +384,8 @@ export function scoreMatch(p: Practitioner, filters: Filters): number {
   if (filters.modalities.length > 0) {
     // OR or AND logic based on toggle
     const modMatch = filters.modalitiesMatchAll
-      ? filters.modalities.every(mod => matchesModality(p.modalities, mod))
-      : filters.modalities.some(mod => matchesModality(p.modalities, mod));
+      ? filters.modalities.every(mod => matchesModality(p.modalities, mod, p.name))
+      : filters.modalities.some(mod => matchesModality(p.modalities, mod, p.name));
     if (!modMatch) return -1;
   }
 
@@ -552,7 +552,7 @@ const PractitionerCard: React.FC<CardProps> = ({ p, locationFilter, isSelected, 
             <div className="text-xs font-semibold text-base-content/50">STAFF ONLY — selected profile criteria</div>
             {[
               { label: 'Presentations', value: p.presentations, selected: selectedPresentations, matches: matchesPresentation },
-              { label: 'Modalities', value: p.modalities, selected: selectedModalities, matches: matchesModality },
+              { label: 'Modalities', value: p.modalities, selected: selectedModalities, matches: (value: unknown, selected: string) => matchesModality(value, selected, p.name) },
             ].filter(group => group.selected.length > 0).map(group => {
               const breakdown = selectedCriteriaBreakdown(group.value, group.selected, group.matches);
               return <div key={group.label}>

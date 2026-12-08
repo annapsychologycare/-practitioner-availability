@@ -25,9 +25,9 @@
     mod
   ));
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react.production.min.js
+  // deploy/node_modules/react/cjs/react.production.min.js
   var require_react_production_min = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react.production.min.js"(exports) {
+    "deploy/node_modules/react/cjs/react.production.min.js"(exports) {
       "use strict";
       var l = Symbol.for("react.element");
       var n = Symbol.for("react.portal");
@@ -298,9 +298,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/index.js
+  // deploy/node_modules/react/index.js
   var require_react = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/index.js"(exports, module) {
+    "deploy/node_modules/react/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_react_production_min();
@@ -310,9 +310,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js
+  // deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js
   var require_react_jsx_runtime_production_min = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
+    "deploy/node_modules/react/cjs/react-jsx-runtime.production.min.js"(exports) {
       "use strict";
       var f = require_react();
       var k = Symbol.for("react.element");
@@ -335,9 +335,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/jsx-runtime.js
+  // deploy/node_modules/react/jsx-runtime.js
   var require_jsx_runtime = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react/jsx-runtime.js"(exports, module) {
+    "deploy/node_modules/react/jsx-runtime.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_react_jsx_runtime_production_min();
@@ -347,9 +347,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
+  // ../../../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js
   var require_react_production_min2 = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js"(exports) {
+    "../../../../tmp/prac-vite-build/node_modules/react/cjs/react.production.min.js"(exports) {
       "use strict";
       var l = Symbol.for("react.element");
       var n = Symbol.for("react.portal");
@@ -620,9 +620,9 @@
     }
   });
 
-  // ../../tmp/prac-vite-build/node_modules/react/index.js
+  // ../../../../tmp/prac-vite-build/node_modules/react/index.js
   var require_react2 = __commonJS({
-    "../../tmp/prac-vite-build/node_modules/react/index.js"(exports, module) {
+    "../../../../tmp/prac-vite-build/node_modules/react/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_react_production_min2();
@@ -632,9 +632,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/cjs/scheduler.production.min.js
+  // deploy/node_modules/scheduler/cjs/scheduler.production.min.js
   var require_scheduler_production_min = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
+    "deploy/node_modules/scheduler/cjs/scheduler.production.min.js"(exports) {
       "use strict";
       function f(a, b) {
         var c = a.length;
@@ -885,9 +885,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/index.js
+  // deploy/node_modules/scheduler/index.js
   var require_scheduler = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/scheduler/index.js"(exports, module) {
+    "deploy/node_modules/scheduler/index.js"(exports, module) {
       "use strict";
       if (true) {
         module.exports = require_scheduler_production_min();
@@ -897,9 +897,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/cjs/react-dom.production.min.js
+  // deploy/node_modules/react-dom/cjs/react-dom.production.min.js
   var require_react_dom_production_min = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
+    "deploy/node_modules/react-dom/cjs/react-dom.production.min.js"(exports) {
       "use strict";
       var aa = require_react();
       var ca = require_scheduler();
@@ -7507,9 +7507,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/index.js
+  // deploy/node_modules/react-dom/index.js
   var require_react_dom = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/index.js"(exports, module) {
+    "deploy/node_modules/react-dom/index.js"(exports, module) {
       "use strict";
       function checkDCE() {
         if (typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ === "undefined" || typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE !== "function") {
@@ -7533,9 +7533,9 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/client.js
+  // deploy/node_modules/react-dom/client.js
   var require_client = __commonJS({
-    "../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/node_modules/react-dom/client.js"(exports) {
+    "deploy/node_modules/react-dom/client.js"(exports) {
       "use strict";
       var m = require_react_dom();
       if (true) {
@@ -7564,7 +7564,7 @@
     }
   });
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/availabilityHorizon.ts
+  // deploy/src/utils/availabilityHorizon.ts
   var AVAILABILITY_TIME_ZONE = "Australia/Melbourne";
   function melbourneDate(now = /* @__PURE__ */ new Date()) {
     return now.toLocaleDateString("en-CA", { timeZone: AVAILABILITY_TIME_ZONE });
@@ -7603,10 +7603,10 @@
     };
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useAvailabilityPolicy.ts
+  // deploy/src/utils/useAvailabilityPolicy.ts
   var import_react = __toESM(require_react());
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/practitionersData.ts
+  // deploy/src/practitionersData.ts
   var PRACTITIONERS_DATA = [
     {
       "id": 1,
@@ -11903,7 +11903,7 @@
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-12-08", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-12-09T00:00:00", "to": "2027-03-02T23:59:59" };
   var AVAILABILITY_LAST_UPDATED = "8 Dec 2026 7:30am (full refresh); Chiara only: 8 Dec 2026 8:47am";
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useAvailabilityPolicy.ts
+  // deploy/src/utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {
     const [now, setNow] = (0, import_react.useState)(() => /* @__PURE__ */ new Date());
     (0, import_react.useEffect)(() => {
@@ -11921,10 +11921,10 @@
     return { ...policy, now, compatible, description: `Current policy: ${policy.label} horizon (${policy.from.slice(0, 10)}\u2013${policy.to.slice(0, 10)}, Melbourne). Cached source window: ${AVAILABILITY_IMPORT_WINDOW.from.slice(0, 10)}\u2013${AVAILABILITY_IMPORT_WINDOW.to.slice(0, 10)} (${AVAILABILITY_IMPORT_WINDOW.days / 7} weeks).${compatible ? " Source is cached, not live; see last refreshed timestamp." : " Horizon changed: cached slots withheld until a fresh compatible import; no recurrence extrapolation."}` };
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/App.tsx
+  // deploy/src/App.tsx
   var import_react13 = __toESM(require_react());
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/upcomingLeave.ts
+  // deploy/src/utils/upcomingLeave.ts
   function melbourneDate2(now = /* @__PURE__ */ new Date()) {
     const parts = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const part = (type) => parts.find((p) => p.type === type).value;
@@ -11963,7 +11963,7 @@
   </td></tr></table>`;
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/useNoticeClock.ts
+  // deploy/src/utils/useNoticeClock.ts
   var import_react2 = __toESM(require_react());
   function useNoticeClock() {
     const [now, setNow] = (0, import_react2.useState)(Date.now());
@@ -11984,7 +11984,7 @@
     return now;
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/practitionerIntakePause.ts
+  // deploy/src/utils/practitionerIntakePause.ts
   var KRISTA_INTAKE_PAUSED = true;
   function isKristaIntakePaused(name) {
     return KRISTA_INTAKE_PAUSED && (name ?? "").replace(/^Dr\.?\s+/i, "").trim().toLowerCase() === "krista de castella";
@@ -11999,7 +11999,7 @@
     return p;
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/UpcomingLeave.tsx
+  // deploy/src/components/UpcomingLeave.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var UpcomingLeave = ({ practitioner }) => {
     const now = useNoticeClock();
@@ -12010,7 +12010,7 @@
     ] }) : null;
   };
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/PractitionerNotes.tsx
+  // deploy/src/components/PractitionerNotes.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function PractitionerNotes({ practitioner: original }) {
     const p = suppressKristaIntake(original);
@@ -12027,7 +12027,7 @@
     ] });
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/StaffAccess.tsx
+  // deploy/src/components/StaffAccess.tsx
   var import_react3 = __toESM(require_react());
   var import_jsx_runtime3 = __toESM(require_jsx_runtime());
   var ORIGIN = "https://pc-prac-availability.netlify.app";
@@ -12198,13 +12198,13 @@
     ] });
   };
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/FindPractitioner.tsx
+  // deploy/src/FindPractitioner.tsx
   var import_react7 = __toESM(require_react());
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
   var import_react4 = __toESM(require_react2());
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/defaultAttributes.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/defaultAttributes.js
   var defaultAttributes = {
     xmlns: "http://www.w3.org/2000/svg",
     width: 24,
@@ -12217,10 +12217,10 @@
     strokeLinejoin: "round"
   };
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/shared/src/utils.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/shared/src/utils.js
   var toKebabCase = (string) => string.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/createLucideIcon.js
   var createLucideIcon = (iconName, iconNode) => {
     const Component2 = (0, import_react4.forwardRef)(
       ({
@@ -12255,13 +12255,13 @@
     return Component2;
   };
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/arrow-left.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/arrow-left.js
   var ArrowLeft = createLucideIcon("ArrowLeft", [
     ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
     ["path", { d: "M19 12H5", key: "x3x0zl" }]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard-check.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard-check.js
   var ClipboardCheck = createLucideIcon("ClipboardCheck", [
     ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
     [
@@ -12274,7 +12274,7 @@
     ["path", { d: "m9 14 2 2 4-4", key: "df797q" }]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/clipboard.js
   var Clipboard = createLucideIcon("Clipboard", [
     ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
     [
@@ -12286,34 +12286,34 @@
     ]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/eye.js
   var Eye = createLucideIcon("Eye", [
     ["path", { d: "M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z", key: "rwhkz3" }],
     ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/send.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/send.js
   var Send = createLucideIcon("Send", [
     ["path", { d: "m22 2-7 20-4-9-9-4Z", key: "1q3vgg" }],
     ["path", { d: "M22 2 11 13", key: "nzbqef" }]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/square-check-big.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/square-check-big.js
   var SquareCheckBig = createLucideIcon("SquareCheckBig", [
     ["path", { d: "m9 11 3 3L22 4", key: "1pflzl" }],
     ["path", { d: "M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", key: "1jnkn4" }]
   ]);
 
-  // ../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/x.js
+  // ../../../../tmp/prac-vite-build/node_modules/lucide-react/dist/esm/icons/x.js
   var X = createLucideIcon("X", [
     ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ]);
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/SendClientModal.tsx
+  // deploy/src/components/SendClientModal.tsx
   var import_react5 = __toESM(require_react());
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/afterHours.ts
+  // deploy/src/utils/afterHours.ts
   var WEEKEND_DAYS = ["saturdays", "sundays"];
   var WEEKDAY_DAYS = ["mondays", "tuesdays", "wednesdays", "thursdays", "fridays"];
   function parseTimeMinutes(timeStr) {
@@ -12364,7 +12364,7 @@
     return false;
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/emailTemplateConfig.ts
+  // deploy/src/emailTemplateConfig.ts
   var DEFAULT_EMAIL_TEMPLATE_CONFIG = {
     senders: ["Anna Donaldson", "Charlotte Davenport"],
     intro_text: "Thank you for reaching out to PsychologyCare. Based on your intake information, we've put together a list of practitioners we think could be a great fit for you.",
@@ -12430,7 +12430,7 @@
     return { ...DEFAULT_EMAIL_TEMPLATE_CONFIG };
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/emailBuilder.ts
+  // deploy/src/utils/emailBuilder.ts
   var escapeWorkingHours = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/\r?\n/g, "<br />");
   function parseAvailability(text, includeMonthly = false) {
     const weekly = [];
@@ -12672,7 +12672,7 @@
     </div>`;
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/SendClientModal.tsx
+  // deploy/src/components/SendClientModal.tsx
   var import_jsx_runtime4 = __toESM(require_jsx_runtime());
   var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
     const config = (0, import_react5.useMemo)(() => loadEmailTemplateConfig(), []);
@@ -13054,7 +13054,7 @@
   };
   var SendClientModal_default = SendClientModal;
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/MultiSelectDropdown.tsx
+  // deploy/src/components/MultiSelectDropdown.tsx
   var import_react6 = __toESM(require_react());
   var import_jsx_runtime5 = __toESM(require_jsx_runtime());
   function MultiSelectDropdown({ label, options, selected, onChange, placeholder }) {
@@ -13138,7 +13138,7 @@
     ] });
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/kristaMatching.ts
+  // deploy/src/utils/kristaMatching.ts
   var KRISTA_NAME = "Dr Krista De Castella";
   var INTEGRATION_PRESENTATION = "Difficult Psychedelic Experience / Bad-Trip Integration";
   function hasKristaClinicalSpecificity(modalities, presentations, nonComplexEmdrConfirmed, modalitiesMatchAll = false) {
@@ -13155,15 +13155,28 @@
     return p.name === KRISTA_NAME && !p.referral_only && sessionType === "Individual" && types.includes("Individual") && age !== null && age >= 16 && !(excludeFemaleOnly && p.client_gender_accepted === "Female Only");
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/utils/selectedCriteria.ts
+  // deploy/src/utils/selectedCriteria.ts
   function matchesPresentation(value, selected) {
     const text = (value == null ? "" : typeof value === "string" ? value : Array.isArray(value) ? value.join(" ") : String(value)).toLowerCase();
     return text.includes(selected.toLowerCase());
   }
-  function matchesModality(value, selected) {
+  var IFS_CERTIFIED_PRACTITIONERS = ["Dr Krista De Castella", "Niloo Danaei", "Brigid Blanckenberg", "Ruby Bouhadana"];
+  function matchesModality(value, selected, practitionerName) {
     const entries = Array.isArray(value) ? value : typeof value === "string" ? value.split(/[,\n]/).map((s) => s.trim()).filter(Boolean) : [];
+    const isIFS = (s) => /\binternal family systems\b|\bifs\b/i.test(s);
+    if (isIFS(selected) && /\bcertified\b|\bcertification\b/i.test(selected) && !IFS_CERTIFIED_PRACTITIONERS.some((name) => name === practitionerName)) return false;
     if (entries.some((m) => m.toLowerCase() === selected.toLowerCase())) return true;
-    const key = selected.toLowerCase().replace(/^emdr.*/, "eye movement").replace(/^humanistic.*/, "humanistic").replace(/^trauma-informed.*/, "trauma").replace(/^internal family systems.*/, "internal family systems").replace(/^intensive short.term dynamic.*/, "intensive short");
+    if (isIFS(selected)) {
+      const tier = (s) => {
+        const text = s.toLowerCase();
+        if (/\binformed\b/.test(text)) return "informed";
+        const level = text.match(/\blevel[\s-]*(\d+)\b/)?.[1];
+        return [level ? `level-${level}` : "", /\bcertified\b|\bcertification\b/.test(text) ? "certified" : ""].filter(Boolean).join("-");
+      };
+      const required = tier(selected);
+      return entries.some((m) => isIFS(m) && (!required || tier(m) === required));
+    }
+    const key = selected.toLowerCase().replace(/^emdr.*/, "eye movement").replace(/^humanistic.*/, "humanistic").replace(/^trauma-informed.*/, "trauma").replace(/^intensive short.term dynamic.*/, "intensive short");
     return key.length > 15 && entries.join(" ").toLowerCase().includes(key);
   }
   function selectedCriteriaBreakdown(value, selected, matches) {
@@ -13174,7 +13187,7 @@
     };
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/FindPractitioner.tsx
+  // deploy/src/FindPractitioner.tsx
   var import_jsx_runtime6 = __toESM(require_jsx_runtime());
   var DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   var PRESENTATION_OPTIONS = [
@@ -13520,7 +13533,7 @@
       if (!allMatch) return -1;
     }
     if (filters.modalities.length > 0) {
-      const modMatch = filters.modalitiesMatchAll ? filters.modalities.every((mod) => matchesModality(p.modalities, mod)) : filters.modalities.some((mod) => matchesModality(p.modalities, mod));
+      const modMatch = filters.modalitiesMatchAll ? filters.modalities.every((mod) => matchesModality(p.modalities, mod, p.name)) : filters.modalities.some((mod) => matchesModality(p.modalities, mod, p.name));
       if (!modMatch) return -1;
     }
     if (filters.clientAge.trim()) {
@@ -13648,7 +13661,7 @@
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "text-xs font-semibold text-base-content/50", children: "STAFF ONLY \u2014 selected profile criteria" }),
         [
           { label: "Presentations", value: p.presentations, selected: selectedPresentations, matches: matchesPresentation },
-          { label: "Modalities", value: p.modalities, selected: selectedModalities, matches: matchesModality }
+          { label: "Modalities", value: p.modalities, selected: selectedModalities, matches: (value, selected) => matchesModality(value, selected, p.name) }
         ].filter((group) => group.selected.length > 0).map((group) => {
           const breakdown = selectedCriteriaBreakdown(group.value, group.selected, group.matches);
           return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { children: [
@@ -14381,7 +14394,7 @@
     ] });
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/Directory.tsx
+  // deploy/src/Directory.tsx
   var import_react8 = __toESM(require_react());
   var import_jsx_runtime7 = __toESM(require_jsx_runtime());
   function Directory({ practitioners }) {
@@ -14568,7 +14581,7 @@
     ] });
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/AvailabilitySnapshot.tsx
+  // deploy/src/AvailabilitySnapshot.tsx
   var import_react9 = __toESM(require_react());
   var import_jsx_runtime8 = __toESM(require_jsx_runtime());
   function getAvailabilityLines(text, type) {
@@ -14664,7 +14677,7 @@
   };
   var AvailabilitySnapshot_default = AvailabilitySnapshot;
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/components/IntakeTab.tsx
+  // deploy/src/components/IntakeTab.tsx
   var import_react10 = __toESM(require_react());
   var import_jsx_runtime9 = __toESM(require_jsx_runtime());
   var COLORS = {
@@ -15307,10 +15320,10 @@
     return lines.join("\n");
   }
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/ReferralNetwork.tsx
+  // deploy/src/ReferralNetwork.tsx
   var import_react11 = __toESM(require_react());
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/constants.ts
+  // deploy/src/constants.ts
   var CANONICAL_PRESENTATIONS = [
     // Anxiety & Stress
     "Anxiety",
@@ -15554,7 +15567,7 @@
     "Trauma-Informed Care"
   ].sort();
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/ReferralNetwork.tsx
+  // deploy/src/ReferralNetwork.tsx
   var import_jsx_runtime10 = __toESM(require_jsx_runtime());
   var BRAND = {
     lilac: "#7C6B9E",
@@ -16212,7 +16225,7 @@
   };
   var ReferralNetwork_default = ReferralNetwork;
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/Compare.tsx
+  // deploy/src/Compare.tsx
   var import_react12 = __toESM(require_react());
   var import_jsx_runtime11 = __toESM(require_jsx_runtime());
   var NETLIFY_BASE2 = "https://practitioneravailabilitypsychologycar.netlify.app";
@@ -16543,7 +16556,7 @@
     );
   };
 
-  // ../threads/a_cwa98xzh47ey9rcvmmh4/work/deploy/src/App.tsx
+  // deploy/src/App.tsx
   var import_client = __toESM(require_client());
   var import_jsx_runtime12 = __toESM(require_jsx_runtime());
   var ErrorBoundary = class extends import_react13.Component {
