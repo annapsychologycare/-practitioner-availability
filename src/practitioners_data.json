@@ -1165,7 +1165,7 @@
     "fees": "B/H: $275\nA/H: $315",
     "medicare_rebate": "149.05",
     "gender": "Male",
-    "alert": "",
+    "alert": "Anna 3/12 - No new clients to be booked until Nick advises he would like his. books open. New supervision clients may be booked on Mondays.",
     "presentations": [
       "Academic Pressure & Performance Stress",
       "Acute Stress Reaction",
@@ -2183,7 +2183,7 @@
     "fees": "B/H: $275\nA/H: $315",
     "medicare_rebate": "149.05",
     "gender": "Female",
-    "alert": "Telehealth Only from 1st June 2026 until Chiara advises otherwise. ADULT Female client only. Not too complex due to being a Saturday",
+    "alert": "Telehealth Only from 1st June 2026 until Chiara advises otherwise. ADULT Female client only. Not too complex due to being a Saturday & Telehealth. ADHD/Autism Assessment Booking Process\n1. Client expresses interest in an assessment.\n2. Send assessment information, fees and expectations (Email 1 in Zanda).\n3. Once the client accepts, confirm availability with Chiara and book directly.\n4. Send the relevant initial booking email, including registration, consent and personal history forms (Email 2 in Zanda).\n5. Send invoice.\nIntake calls with Chiara are optional to improve accessibility for neurodivergent clients. If requested or considered beneficial, these can be scheduled on Saturdays or weekdays after hours, subject to Chiara's availability.",
     "presentations": [
       "Academic Pressure & Performance Stress",
       "Acute Stress Reaction",
@@ -2718,7 +2718,7 @@
         ]
       }
     ],
-    "style": "A parent",
+    "style": "A parent, Compassionate, Empathetic, Gentle, Humorous, Sensitive and Gentle, Talkative, Warm",
     "working_hours": "Telehealth: Mondays: 2:30PM to 7PM, Wednesdays: 10:30am to 2PM & Saturdays: 9:30am to 2PM",
     "location_notes": {
       "Wattletree Rd, Malvern": "Please Note: As of 9th June 2026 Ricki's Saturday appointments will be moving from our Malvern Clinic to our new Clinic on Burke Road, Camberwell."
@@ -3371,7 +3371,7 @@
     "fees": "B/H: $275\nA/H: $315",
     "medicare_rebate": "149.05",
     "gender": "Male",
-    "alert": "",
+    "alert": "Telehealth only from Tuesday 12th Jan to Friday 22nd Jan. In person appointments resume from Tuesday 26th Jan",
     "presentations": [
       "Adjustment Disorder",
       "Anger & Aggression",
@@ -3490,7 +3490,7 @@
       "Non Binary",
       "Transgender"
     ],
-    "client_note": "",
+    "client_note": "Pete will be consulting via Telehealth only from Tuesday 12th Jan to Friday 22nd Jan. In person appointments resume from Tuesday 26th Jan",
     "upcoming_leave_client_notice": "",
     "upcoming_leave_show_from": "",
     "upcoming_leave_hide_after": ""
@@ -4007,14 +4007,10 @@
     "presentations": [
       "Academic Pressure & Performance Stress",
       "Acute Stress Reaction",
-      "Addiction/Dependence (Cannabis) — Current / Active",
-      "Addiction/Dependence (Cannabis) — Not Current / In Recovery",
       "Addiction/Dependence (Gambling) — Current / Active",
       "Addiction/Dependence (Gambling) — Not Current / In Recovery",
       "Addiction/Dependence (Internet & Technology) — Current / Active",
       "Addiction/Dependence (Internet & Technology) — Not Current / In Recovery",
-      "Addiction/Dependence (Other Substances) — Current / Active",
-      "Addiction/Dependence (Other Substances) — Not Current / In Recovery",
       "Addiction/Dependence (Pornography / Compulsive Sexual Behaviour) — Current / Active",
       "Addiction/Dependence (Pornography / Compulsive Sexual Behaviour) — Not Current / In Recovery",
       "Anger & Aggression",
@@ -4032,7 +4028,6 @@
       "Autism Spectrum Disorder (ASD) — Diagnosed & Managed",
       "Autism Spectrum Disorder (ASD) — Suspected or Actively Impacting",
       "Bad Trip Integration",
-      "Behavioural Difficulties (Children & Adolescents)",
       "Body Image Concerns",
       "Bullying & Peer Difficulties",
       "Burnout — Carer / Family",
@@ -4044,9 +4039,7 @@
       "Cultural Identity & Acculturation",
       "Cultural Adjustment",
       "Depersonalisation / Derealisation",
-      "Dissociation / Dissociative Disorders",
       "Divorce / Post Divorce Adjustment/ Support",
-      "Domestic/ Family Violence",
       "Emotional Dysregulation",
       "Emotional Regulation & Behavioural Difficulties",
       "Executive Functioning Difficulties",
@@ -4069,13 +4062,9 @@
       "Neurodivergence — General",
       "Obsessive-Compulsive Disorder (OCD) — Religious / Scrupulosity",
       "Perfectionism",
-      "Personality Disorder — Narcissistic Personality Disorder (NPD)",
-      "Personality Patterns — Obsessive / Perfectionistic",
       "Phobias — Social",
-      "Post-Traumatic Stress Disorder (PTSD)",
       "Psychedelic Integration / Difficult Psychedelic Experiences/ Bad Trip Integration",
       "Psychedelic Integration of Non-Ordinary States of Consciousness",
-      "Psychedelic Preparation and Integration Work",
       "Refugee, Migrant & Asylum Seeker Support",
       "Relationship Breakdown & Separation",
       "Relationship Difficulties",
@@ -4085,7 +4074,6 @@
       "Spiritual / Religious Crisis",
       "Spirituality — Non-Religious Exploration (incl. Buddhism & Mystical Experiences)",
       "Stress Management",
-      "Suicidal Ideation — Current or Actively Impacting",
       "Trauma - Childhood",
       "Trauma - Intergenerational",
       "Trauma — Single Incident",
