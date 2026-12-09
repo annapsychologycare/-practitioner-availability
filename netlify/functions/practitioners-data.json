@@ -462,9 +462,9 @@
       "Male"
     ],
     "client_note": "",
-    "upcoming_leave_client_notice": "",
-    "upcoming_leave_show_from": "",
-    "upcoming_leave_hide_after": "",
+    "upcoming_leave_client_notice": "Brigid Blanckenberg will be on leave from 2 December 2026 to 2 December 2026 inclusive.\nBrigid Blanckenberg will be on leave from 24 December 2026 to 10 January 2027 inclusive.",
+    "upcoming_leave_show_from": "2026-11-04",
+    "upcoming_leave_hide_after": "2027-01-10",
     "working_hours": "Camberwell: Tuesdays: 2:30PM to 7:30PM\nGreville St, Prahran: Monday: 2:30PM to 7:30PM & Wednesdays: 8am to 2PM"
   },
   {
@@ -2050,9 +2050,9 @@
     ],
     "therapistType": "Accredited Mental Health Social Worker",
     "client_note": "Christine is an Accredited Mental Health Social Worker (AMHSW) with the AASW, rather than a psychologist. She is an eligible Medicare provider under a Mental Health Treatment Plan. If you wish to use private health insurance, we encourage you to check with your insurer before booking, as coverage varies between health funds.",
-    "upcoming_leave_client_notice": "",
-    "upcoming_leave_show_from": "",
-    "upcoming_leave_hide_after": ""
+    "upcoming_leave_client_notice": "Christine Deftereos will be on leave from 24 December 2026 to 3 January 2027 inclusive and from 25th January 2027 to 30th January2027 inclusive.",
+    "upcoming_leave_show_from": "2026-11-04",
+    "upcoming_leave_hide_after": "2027-01-30"
   },
   {
     "id": 15,
@@ -3497,9 +3497,9 @@
       "Transgender"
     ],
     "client_note": "Pete will be consulting via Telehealth only from Tuesday 12th Jan to Friday 22nd Jan. In person appointments resume from Tuesday 26th Jan",
-    "upcoming_leave_client_notice": "",
-    "upcoming_leave_show_from": "",
-    "upcoming_leave_hide_after": ""
+    "upcoming_leave_client_notice": "Pete Steele will be on leave from Tuesday 29th December 2026 to Friday 8th Jan 2027. Then will be Telehealth only from Tuesday 12th Jan to Friday 22nd Jan. In person appointments resume from Tuesday 26th Jan",
+    "upcoming_leave_show_from": "2026-11-23",
+    "upcoming_leave_hide_after": "2027-01-08"
   },
   {
     "id": 8,
@@ -4005,9 +4005,9 @@
     "fees": "B/H: $170\nA/H: $190",
     "medicare_rebate": "",
     "gender": "Male",
-    "upcoming_leave_client_notice": "",
-    "upcoming_leave_show_from": "",
-    "upcoming_leave_hide_after": "",
+    "upcoming_leave_client_notice": "Ziggy will be on leave from  Thursday 24th Dec to Sat 9th Jan",
+    "upcoming_leave_show_from": "2026-12-03",
+    "upcoming_leave_hide_after": "2027-01-07",
     "alert": "Ziggy is a psychotherapist, counsellor and integrative coach—not a registered psychologist. His services in these roles do not attract Medicare rebates, even if a client has a Mental Health Treatment Plan.\n\nHe offers lower-fee, privately funded sessions, with no GP referral required. When recommending Ziggy, focus on his suitability for the client’s needs and explain the full session fee.",
     "client_note": "Ziggy is a psychotherapist, counsellor and integrative coach offering a lower-fee option for therapy. You can get started without a GP visit, referral or Mental Health Treatment Plan. Sessions are privately funded, and Medicare rebates aren’t available.",
     "presentations": [

@@ -1,6 +1,7 @@
-// Exact approved client-field signatures. Sheet-confirmed baseline 4 November 2026.
-// Poorna and Alex updated/added by explicit Anna targeted CRM-pull authorization.
-// sheetRow 0 means explicit user approval, not a spreadsheet row. Ordinary CRM edits remain fail-closed.
+// Exact approved client-field signatures. Baseline sheet confirmation plus explicit Anna pulls.
+// Anna 10 December 2026 10:09 authorized current valid dedicated client-facing leave notices.
+// Only four changed signatures refreshed; ordinary future CRM edits remain fail-closed.
+// sheetRow 0 means explicit user authorization, not a spreadsheet row.
 export const APPROVED_LEAVE: Record<string,{name:string;sheetRow:number;notice:string;show:string;hide:string}> = {
   "50438000000202029": {
     "name": "Allison Conyer",
@@ -25,10 +26,10 @@ export const APPROVED_LEAVE: Record<string,{name:string;sheetRow:number;notice:s
   },
   "50438000002808170": {
     "name": "Brigid Blanckenberg",
-    "sheetRow": 9,
-    "notice": "Brigid Blanckenberg will be on leave from 2 December 2026 to 2 December 2026 inclusive.\nBrigid Blanckenberg will be on leave from 24 December 2026 to 11 January 2027 inclusive.",
+    "sheetRow": 0,
+    "notice": "Brigid Blanckenberg will be on leave from 2 December 2026 to 2 December 2026 inclusive.\nBrigid Blanckenberg will be on leave from 24 December 2026 to 10 January 2027 inclusive.",
     "show": "2026-11-04",
-    "hide": "2027-01-11"
+    "hide": "2027-01-10"
   },
   "50438000005710186": {
     "name": "Clare Tuttleby",
@@ -39,10 +40,10 @@ export const APPROVED_LEAVE: Record<string,{name:string;sheetRow:number;notice:s
   },
   "50438000001741056": {
     "name": "Dr Christine Deftereos",
-    "sheetRow": 14,
-    "notice": "Christine Deftereos will be on leave from 24 December 2026 to 3 January 2027 inclusive.",
+    "sheetRow": 0,
+    "notice": "Christine Deftereos will be on leave from 24 December 2026 to 3 January 2027 inclusive and from 25th January 2027 to 30th January2027 inclusive.",
     "show": "2026-11-04",
-    "hide": "2027-01-03"
+    "hide": "2027-01-30"
   },
   "50438000000423104": {
     "name": "Elizabeth White",
@@ -127,5 +128,19 @@ export const APPROVED_LEAVE: Record<string,{name:string;sheetRow:number;notice:s
     "notice": "Alex will be on Annual Leave from Monday 21st Dec 2026 to Friday 1st Jan 2027 (Inclusive). Regular appointments will resume on Monday 4th Jan 2027",
     "show": "2026-11-05",
     "hide": "2027-01-02"
+  },
+  "50438000015341004": {
+    "name": "Ziggy Razuki",
+    "sheetRow": 0,
+    "notice": "Ziggy will be on leave from  Thursday 24th Dec to Sat 9th Jan",
+    "show": "2026-12-03",
+    "hide": "2027-01-07"
+  },
+  "50438000000216024": {
+    "name": "Peter Steele",
+    "sheetRow": 0,
+    "notice": "Pete Steele will be on leave from Tuesday 29th December 2026 to Friday 8th Jan 2027. Then will be Telehealth only from Tuesday 12th Jan to Friday 22nd Jan. In person appointments resume from Tuesday 26th Jan",
+    "show": "2026-11-23",
+    "hide": "2027-01-08"
   }
 };
