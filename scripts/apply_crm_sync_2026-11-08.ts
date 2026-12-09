@@ -48,8 +48,8 @@ for(const p of data){
  const notes=mapCrmNotes(c);for(const [field,value] of Object.entries(notes))apply(p,field,value,`Contacts.${field==='alert'?'Intake_Alert_Notes_Internal':field==='client_note'?'Intake_Alert_Notes':LEAVE_CRM_FIELDS[field as keyof typeof LEAVE_CRM_FIELDS]}`);
  const fee=feeResult.data.find((x:any)=>x.id===c.Fee_Schedule?.id);assert(fee&&fee.Active,`Fee schedule ${p.name}`);
  const proposed=`B/H: $${fee.Business_Hours_Fee}\nA/H: $${fee.After_Hours_Fee}${fee.Fee_Notes?'\n'+fee.Fee_Notes.trim():''}`;
- const feeChanged=p.fees!==proposed||p.medicare_rebate!==String(fee.Medicare_Rebate);
- apply(p,'fees',proposed,'Fee_Schedules');apply(p,'medicare_rebate',String(fee.Medicare_Rebate),'Fee_Schedules.Medicare_Rebate');
+ const feeChanged=p.fees!==proposed||p.medicare_rebate!==serializeMedicareRebate(fee.Medicare_Rebate);
+ apply(p,'fees',proposed,'Fee_Schedules');apply(p,'medicare_rebate',serializeMedicareRebate(fee.Medicare_Rebate),'Fee_Schedules.Medicare_Rebate');
  if(p.name==='Dr Krista De Castella'){assert.equal(fee.id,'50438000014686005');assert.equal(fee.Business_Hours_Fee,275);assert.equal(fee.After_Hours_Fee,315);assert(fee.Fee_Notes.includes('$345'));warnings.push({name:p.name,fields:['presentations','modalities'],action:'Preserved prior approved values; unresolved CRM psychedelic service-scope conflict. Intake remains paused.'});}
  feeChecks.push({name:p.name,scheduleId:fee.id,changed:feeChanged});
  if(p.name==='Kiira Gavralas'&&p.client_note.includes('Chiara'))warnings.push({name:p.name,field:'client_note',action:'Preserved authoritative CRM verbatim; existing wrong-name wording needs review.'});
@@ -71,3 +71,4 @@ assert.equal(maddie.client_note, mapCrmNotes(records.find((c:any)=>c.id==='50438
 const ignoredContacts=records.filter((c:any)=>!matched.some(x=>x.id===c.id)).map((c:any)=>({name:c.Full_Name,id:c.id,action:'Not an existing app practitioner; not added'}));
 const report={date:'2026-11-08',trigger:'Scheduled Sunday 8 Nov 2026 23:00 Melbourne weekly CRM-only sync',status:'Local sync complete; build/publish pending',matched,noMatches:[],changes,unchanged:data.filter((p:any)=>!changes.some(c=>c.name===p.name)).map((p:any)=>p.name),warnings,review,ignoredContacts,consumerChanges,feeChecks,sourceCounts:{accountContacts:contacts.info.count,joshDirect:true,feeSchedules:feeResult.data.length,complete:true},preserved:{availabilityLastUpdated:stamp,availabilityRefetched:false,photos:Object.keys(photos).length,membership:approvedMembership.length,crmAuthoritativeHours:true,hoursEvidence,alexClassificationException:true,kristaPause:true,maddieClientNotice:true,clientAge60PlusAndConditionalPrahranStairs:'App code untouched; regression checks pending'},backupDirectory:backup};
 await writeFile(`${root}/crm_sync_report_2026-11-08.json`,JSON.stringify(report,null,2));console.log(JSON.stringify({changes:changes.map(x=>({name:x.name,field:x.field,new:x.new})),stamp,matched:matched.length,ignoredContacts,warnings},null,2));
+import {serializeMedicareRebate} from './crm_read_transport';

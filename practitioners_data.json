@@ -422,20 +422,27 @@
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Tuesdays at 3:30pm (Weekly: Starting 12th Jan)\nTuesdays at 2:30pm (Monthly: Starting 2nd Feb)",
+        "availability": "Tuesdays at 3:30pm (Weekly: Starting 12th Jan)\nTuesdays at 6:30pm (Fortnightly: Starting 26th Jan)\nTuesdays at 2:30pm (Fortnightly: Starting 12th Jan)\nTuesdays at 4:30pm (Monthly: Starting 2nd Feb)\nTuesdays at 2:30pm (Monthly: Starting 2nd Feb)",
         "weekly_availability": [],
         "fortnightly_availability": []
       },
       {
         "location": "Greville St, Prahran",
-        "availability": ""
+        "availability": "Mondays at 3:30pm (Weekly: Starting 11th Jan)\nWednesdays at 10am (Fortnightly: Starting 13th Jan)\nMondays at 2:30pm (Fortnightly: Starting 11th Jan)\nWednesdays at 9am (Monthly: Starting 13th Jan)"
       }
     ],
     "location_notes": {},
     "last_updated": "2026-07-19",
     "availability": [
       "Tuesdays at 3:30pm (Weekly: Starting 12th Jan) — Burke Rd, Camberwell",
-      "Tuesdays at 2:30pm (Monthly: Starting 2nd Feb) — Burke Rd, Camberwell"
+      "Tuesdays at 6:30pm (Fortnightly: Starting 26th Jan) — Burke Rd, Camberwell",
+      "Tuesdays at 2:30pm (Fortnightly: Starting 12th Jan) — Burke Rd, Camberwell",
+      "Tuesdays at 4:30pm (Monthly: Starting 2nd Feb) — Burke Rd, Camberwell",
+      "Tuesdays at 2:30pm (Monthly: Starting 2nd Feb) — Burke Rd, Camberwell",
+      "Mondays at 3:30pm (Weekly: Starting 11th Jan) — Greville St, Prahran",
+      "Wednesdays at 10am (Fortnightly: Starting 13th Jan) — Greville St, Prahran",
+      "Mondays at 2:30pm (Fortnightly: Starting 11th Jan) — Greville St, Prahran",
+      "Wednesdays at 9am (Monthly: Starting 13th Jan) — Greville St, Prahran"
     ],
     "client_gender_accepted": "Any",
     "shortBio": "Brigid is a warm and reflective therapist who offers a calm, supportive space for clients to explore life’s challenges and create meaningful change. Her approach is grounded in trauma-informed Schema Therapy and EMDR, supported by CBT, ACT, and mindfulness-based techniques. With a background in yoga and meditation, she brings a gentle, body-aware presence to her work. Brigid supports adults and adolescents with anxiety, mood difficulties, trauma, relationships, and self-esteem, and is passionate about working inclusively with the LGBTIQ+ community.",
@@ -1009,7 +1016,7 @@
     "link_to_bio": "https://psychologycare.com.au/dr-maddie-brygel-psychologist/",
     "locations": [
       {
-        "availability": "Mondays at 8am (Fortnightly: Starting 11th Jan)",
+        "availability": "",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -1054,9 +1061,7 @@
       }
     ],
     "last_updated": "2026-07-19",
-    "availability": [
-      "Mondays at 8am (Fortnightly: Starting 11th Jan) — Greville St, Prahran"
-    ],
+    "availability": [],
     "short_bio": "A psychologist trained in both clinical and forensic psychology, lecturer, and researcher supporting adults with anxiety, depression, trauma, grief, addiction and relationship issues",
     "weekly_availability": [
       {
@@ -2468,7 +2473,7 @@
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 2:30pm (Weekly: Starting 11th Dec)\nThursdays at 1:30pm (Fortnightly: Starting 17th Dec)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nThursdays at 12:30pm (Fortnightly: Starting 17th Dec)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 17th Dec)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 18th Dec)",
+        "availability": "Fridays at 2:30pm (Weekly: Starting 11th Dec)\nThursdays at 1:30pm (Fortnightly: Starting 17th Dec)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nThursdays at 12:30pm (Fortnightly: Starting 17th Dec)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 17th Dec)\nWednesdays at 9am (Monthly: Starting 20th Jan)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 18th Dec)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -2482,6 +2487,7 @@
       "Thursdays at 12:30pm (Fortnightly: Starting 17th Dec) — Burke Rd, Camberwell",
       "Fridays at 1:30pm (Fortnightly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Thursdays at 8am (Fortnightly: Starting 17th Dec) — Burke Rd, Camberwell",
+      "Wednesdays at 9am (Monthly: Starting 20th Jan) — Burke Rd, Camberwell",
       "Fridays at 11am (Monthly: Starting 8th Jan) — Burke Rd, Camberwell",
       "Thursdays at 12:30pm (Monthly: Starting 7th Jan) — Burke Rd, Camberwell",
       "Fridays at 10am (Monthly: Starting 22nd Jan) — Burke Rd, Camberwell",
@@ -3550,7 +3556,7 @@
     "link_to_bio": "https://psychologycare.com.au/clare-tuttleby/",
     "locations": [
       {
-        "availability": "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nTuesdays at 5:30pm (Monthly: Starting 22nd Dec)\nMondays at 6:30pm (Monthly: Starting 21st Dec)",
+        "availability": "Tuesdays at 5:30pm (Fortnightly: Starting 22nd Dec)\nTuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nMondays at 6:30pm (Monthly: Starting 21st Dec)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3570,10 +3576,10 @@
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Tuesdays at 5:30pm (Fortnightly: Starting 22nd Dec) — Greville St, Prahran",
       "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan) — Greville St, Prahran",
       "Mondays at 2:30pm (Fortnightly: Starting 4th Jan) — Greville St, Prahran",
       "Mondays at 2:30pm (Monthly: Starting 25th Jan) — Greville St, Prahran",
-      "Tuesdays at 5:30pm (Monthly: Starting 22nd Dec) — Greville St, Prahran",
       "Mondays at 6:30pm (Monthly: Starting 21st Dec) — Greville St, Prahran",
       "Tuesdays at 11am (Fortnightly: Starting 12th Jan) — Telehealth",
       "Tuesdays at 11am (Monthly: Starting 22nd Dec) — Telehealth"

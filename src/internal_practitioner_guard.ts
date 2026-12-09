@@ -1,4 +1,5 @@
 import {invokeTool} from '@tasklet/tools/v2';
+import {readCrmRecords} from './crm_read_transport';
 import approved from './internal_practitioners.json';
 // Reviewed existing internal membership only. No automatic discovery or name-only admission.
 // Anna, 2 December 2026: Meg's blank Account is expected maternity absence,
@@ -14,6 +15,12 @@ export function assertInternalAppMembership(data:any[]):void {
  if(data.length!==approved.length||new Set(data.map(p=>p.name)).size!==approved.length||!approved.every(p=>data.some(x=>x.name===p.name)))throw Error('Internal practitioner membership changed; explicit review required');
 }
 export async function fetchInternalPractitioners():Promise<any[]> {
+ if(process.env.CRM_READ_TRANSPORT!=='legacy'){
+  const rows=await readCrmRecords('Contacts',INTERNAL_FIELDS,approved.map(p=>p.id));
+  if(!rows.every(isInternalPractitioner))throw Error('Internal CRM membership/category/account guard failed');
+  return rows;
+ }
+ // Explicit operator rollback only. No automatic fallback masks an authentication or completeness failure.
  const r=await invokeTool({connectionId:'conn_pdkvmnzjcqdeb3ha13wc',toolName:'zoho_crm-list-objects',args:{module:'Contacts',ids:approved.map(p=>p.id).join(','),fields:INTERNAL_FIELDS,perPage:'200',page:'1'}});
  if(!r.ok)throw Error(r.error);const x:any=await r.json(),y=x.result??x;
  if(!Array.isArray(y.data)||y.info?.more_records||y.data.length!==approved.length||new Set(y.data.map((c:any)=>c.id)).size!==approved.length||!y.data.every(isInternalPractitioner))throw Error('Internal CRM membership/category/account guard failed');

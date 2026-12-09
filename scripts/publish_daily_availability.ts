@@ -85,6 +85,16 @@ const r = await invokeTool({toolName:'github_push_to_branch',connectionId:'conn_
     // Approved replacement connection routing, mirrored sources only.
     {repoPath:'src/import_availability_api.ts',localPath:`${base}/deploy/src/import_availability_api.ts`},
     {repoPath:'src/AdHocAvailabilityTab.tsx',localPath:`${base}/deploy/src/AdHocAvailabilityTab.tsx`},
+    // Direct-v2 CRM operational dependencies, reviewed 10 December 2026.
+    {repoPath:'scripts/apply_crm_snapshot.ts',localPath:`${base}/scripts/apply_crm_snapshot.ts`},
+    {repoPath:'scripts/crm_classification_baseline.json',localPath:`${base}/scripts/crm_classification_baseline.json`},
+    {repoPath:'scripts/crm_read_transport.ts',localPath:`${base}/deploy/scripts/crm_read_transport.ts`},
+    {repoPath:'scripts/crm_sync_fetch.ts',localPath:`${base}/scripts/crm_sync_fetch.ts`},
+    {repoPath:'scripts/crm_sync_fetch_2026-11-08.ts',localPath:`${base}/scripts/crm_sync_fetch_2026-11-08.ts`},
+    {repoPath:'scripts/crm_working_hours.ts',localPath:`${base}/scripts/crm_working_hours.ts`},
+    {repoPath:'scripts/onboarded_classification_baseline.json',localPath:`${base}/scripts/onboarded_classification_baseline.json`},
+    {repoPath:'src/crm_read_transport.ts',localPath:`${base}/deploy/src/crm_read_transport.ts`},
+    {repoPath:'scripts/test_crm_read_transport.ts',localPath:`${base}/scripts/test_crm_read_transport.ts`},
   ]
 }});
 if (!r.ok) throw new Error(r.error);
