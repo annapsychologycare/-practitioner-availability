@@ -5,6 +5,7 @@ import React, { Component, ErrorInfo, ReactNode, useState } from "react";
 import FindPractitioner from "./FindPractitioner";
 import Directory from "./Directory";
 import AvailabilitySnapshot from "./AvailabilitySnapshot";
+import AdHocAvailabilityTab from "./AdHocAvailabilityTab";
 import IntakeTab from "./components/IntakeTab";
 import ReferralNetwork from "./ReferralNetwork";
 import { Compare } from "./Compare";
@@ -56,7 +57,7 @@ function getCompareNames(): string[] | null {
   return names.length >= 1 ? names : null;
 }
 
-type Tab = "find" | "directory" | "snapshot" | "intake" | "referral";
+type Tab = "find" | "directory" | "snapshot" | "adhoc" | "intake" | "referral";
 
 function AppMain() {
   const policy=useAvailabilityPolicy();
@@ -67,6 +68,7 @@ function AppMain() {
     { key: "find", label: "🔍 Find a Practitioner" },
     { key: "directory", label: "📖 Directory" },
     { key: "snapshot", label: "📋 Availability Snapshot" },
+    { key: "adhoc", label: "🗓️ Ad-hoc Availability" },
     { key: "intake", label: "📝 Intake" },
     { key: "referral", label: "🔗 Referral Network" },
   ] as const;
@@ -115,6 +117,7 @@ function AppMain() {
           {tab === "find" && <FindPractitioner practitioners={INTAKE_PRACTITIONERS} />}
           {tab === "directory" && <Directory practitioners={INTAKE_PRACTITIONERS} />}
           {tab === "snapshot" && <AvailabilitySnapshot practitioners={INTAKE_PRACTITIONERS} />}
+          {tab === "adhoc" && <AdHocAvailabilityTab practitioners={INTAKE_PRACTITIONERS} />}
           {tab === "intake" && <IntakeTab />}
           {tab === "referral" && <ReferralNetwork practitioners={INTAKE_PRACTITIONERS} />}
         </ErrorBoundary>

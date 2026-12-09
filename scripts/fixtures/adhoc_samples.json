@@ -1,0 +1,74 @@
+{
+  "nick": {
+    "data": {
+      "availability": [
+        {
+          "practitioner": {
+            "id": 26343,
+            "name": "Nick Burden"
+          },
+          "location": {
+            "id": 553777,
+            "name": "673 Burke Road, Camberwell"
+          },
+          "slots": [
+            {
+              "start": "2026-12-15T10:00:00+11:00",
+              "end": "2026-12-15T11:00:00+11:00"
+            },
+            {
+              "start": "2026-12-15T14:30:00+11:00",
+              "end": "2026-12-15T15:30:00+11:00"
+            },
+            {
+              "start": "2026-12-16T08:00:00+11:00",
+              "end": "2026-12-16T09:00:00+11:00"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alex": {
+    "data": {
+      "availability": [
+        {
+          "practitioner": {
+            "id": 155649,
+            "name": "Alex Barry"
+          },
+          "location": {
+            "id": 139565,
+            "name": "185A Greville Street, Prahran"
+          },
+          "slots": [
+            {
+              "start": "2026-12-10T19:00:00+11:00",
+              "end": "2026-12-10T20:00:00+11:00"
+            }
+          ]
+        },
+        {
+          "practitioner": {
+            "id": 155649,
+            "name": "Alex Barry"
+          },
+          "location": {
+            "id": 590339,
+            "name": "Camberwell After Hours"
+          },
+          "slots": [
+            {
+              "start": "2026-12-14T19:30:00+11:00",
+              "end": "2026-12-14T20:30:00+11:00"
+            },
+            {
+              "start": "2026-12-15T19:30:00+11:00",
+              "end": "2026-12-15T20:30:00+11:00"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
