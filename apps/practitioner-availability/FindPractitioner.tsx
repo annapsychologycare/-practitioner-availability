@@ -1,3 +1,4 @@
+import {serviceSessionEligible} from './utils/practitionerServiceScope';
 import {availabilityHorizon} from './utils/availabilityHorizon';
 import PractitionerNotes from './components/PractitionerNotes';
 import { StaffAge } from './components/StaffAccess';
@@ -280,6 +281,7 @@ const MODALITY_OPTIONS = [
 ];
 
 export function scoreMatch(p: Practitioner, filters: Filters): number {
+  if (!serviceSessionEligible(p, filters.gateClientType || "") || !serviceSessionEligible(p, filters.clientType || "")) return -1;
   // Krista's EMDR work is non-complex only. When EMDR is a required modality
   // (sole choice or AND), require explicit staff confirmation in fixed-slot
   // results too; an OR choice of IFS can still match for IFS instead.

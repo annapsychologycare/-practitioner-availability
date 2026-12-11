@@ -4092,7 +4092,6 @@
       "Transpersonal Psychology"
     ],
     "client_types": [
-      "Couples",
       "Individuals",
       "Family"
     ],
@@ -4133,7 +4132,8 @@
     "fortnightly_availability": [],
     "last_updated": "2026-12-01",
     "availability_unverified": false,
-    "photo_url": "https://pc-prac-availability.netlify.app/photos/ziggy-razuki_thumb.jpg"
+    "photo_url": "https://pc-prac-availability.netlify.app/photos/ziggy-razuki_thumb.jpg",
+    "accepts_couples": false
   },
   {
     "id": 29,

@@ -1,3 +1,4 @@
+import {serviceSessionEligible} from '../utils/practitionerServiceScope';
 import {availabilityHorizon} from '../utils/availabilityHorizon';
 import React, { useState, useMemo, useEffect } from "react";
 import { Send, X, ArrowLeft, Eye, Clipboard, ClipboardCheck } from "lucide-react";
@@ -43,7 +44,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
 
   const practitionerData = useMemo(
     () =>
-      selected.map(suppressKristaIntake).map((p) => {
+      selected.filter(p=>serviceSessionEligible(p,sessionType)).map(suppressKristaIntake).map((p) => {
         // For supervision sessions, use supervision_availability instead of regular locations
         let locs;
         if (sessionType === "Supervision") {
@@ -138,6 +139,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
   };
 
   const handleSend = async () => {
+    if (!practitionerData.length) { setError("No eligible practitioners for this session type. Please update your selection."); return; }
     if(!reviewReady){setError('Review and confirm Krista’s live diary before sending appointment options.');setStep('form');return;}
     setSending(true);
     try {

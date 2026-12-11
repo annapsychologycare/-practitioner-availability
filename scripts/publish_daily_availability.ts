@@ -18,6 +18,15 @@ const r = await invokeTool({toolName:'github_push_to_branch',connectionId:'conn_
   owner:'annapsychologycare',repo:'-practitioner-availability',branch:'main',
   commitMessage:`Availability update via Zanda API — ${result.timestamp}`,
   files:[
+    // Anna's app-only service scope correction, 11 December 2026.
+    {repoPath:'scripts/practitionerServiceScope.ts',localPath:`${base}/scripts/practitionerServiceScope.ts`},
+    {repoPath:'scripts/test_ziggy_service_scope.ts',localPath:`${base}/scripts/test_ziggy_service_scope.ts`},
+    {repoPath:'src/practitionerServiceScope.ts',localPath:`${base}/deploy/src/practitionerServiceScope.ts`},
+    {repoPath:'src/practitioner_intake_pause.ts',localPath:`${base}/deploy/src/practitioner_intake_pause.ts`},
+    {repoPath:'src/utils/practitionerServiceScope.ts',localPath:`${base}/deploy/src/utils/practitionerServiceScope.ts`},
+    {repoPath:'apps/practitioner-availability/utils/practitionerServiceScope.ts',localPath:`${base}/apps/practitioner-availability/utils/practitionerServiceScope.ts`},
+    {repoPath:'src/utils/practitionerIntakePause.ts',localPath:`${base}/deploy/src/utils/practitionerIntakePause.ts`},
+    {repoPath:'apps/practitioner-availability/utils/practitionerIntakePause.ts',localPath:`${base}/apps/practitioner-availability/utils/practitionerIntakePause.ts`},
     {repoPath:'scripts/availability_profile_guard.ts',localPath:`${base}/scripts/availability_profile_guard.ts`},
     {repoPath:'scripts/test_availability_profile_guard.ts',localPath:`${base}/scripts/test_availability_profile_guard.ts`},
     {repoPath:'scripts/test_horizon_integration.ts',localPath:`${base}/scripts/test_horizon_integration.ts`},

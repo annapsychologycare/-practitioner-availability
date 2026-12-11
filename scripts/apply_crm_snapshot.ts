@@ -1,3 +1,4 @@
+import {serviceClientTypes} from './practitionerServiceScope';
 import classificationBaseline from './crm_classification_baseline.json';
 import {serializeMedicareRebate,completeCrmRecords,CRM_DIRECT_CONNECTION,FEE_FIELDS} from './crm_read_transport';
 import {INTERNAL_FIELDS} from './internal_practitioner_guard';
@@ -33,7 +34,7 @@ for(const p of data){
  for(const [source,mapping] of Object.entries(mappings) as any){
   if(p.name==='Nicholas Kleeman'&&source==='Short_Bio'){if(c[source]?.trim()!==p.short_bio)warnings.push({name:p.name,field:'short_bio',action:'Preserved approved app bio'});continue;}
   if(p.name==='Dr Krista De Castella'&&['Clinical_Interests','Modalities'].includes(source)){warnings.push({name:p.name,source,action:'Preserved approved service scope pending review'});continue;}
-  let next=mapping.convert(c[source]);if(source==='Languages_I_am_fluent_in'&&Array.isArray(p.languages)&&typeof next==='string')next=next.split(/[,;]/).map((x:string)=>x.trim()).filter(Boolean);if(next==null||next===''||(Array.isArray(next)&&!next.length)){review.push({name:p.name,source,action:'Blank non-note profile value preserved pending review'});continue;}apply(p,mapping.field,next,`Contacts.${source}`);
+  let next=mapping.convert(c[source]);if(source==='Client_Types')next=serviceClientTypes(p,next);if(source==='Languages_I_am_fluent_in'&&Array.isArray(p.languages)&&typeof next==='string')next=next.split(/[,;]/).map((x:string)=>x.trim()).filter(Boolean);if(next==null||next===''||(Array.isArray(next)&&!next.length)){review.push({name:p.name,source,action:'Blank non-note profile value preserved pending review'});continue;}apply(p,mapping.field,next,`Contacts.${source}`);
  }
  // Verified actual classification fields: existing title contains all CRM Modality labels;
  // therapist_type contains its first label. Never change Alex's approved exception.
