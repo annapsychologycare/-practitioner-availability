@@ -1,4 +1,9 @@
 /** Email-only review. Never writes practitioner data or infers free gaps. */
+import joshRestriction from './josh_telehealth_restriction.json';
+export function joshEmailRestrictionActive(now=new Date()) {
+  const date=now.toLocaleDateString('en-CA',{timeZone:'Australia/Melbourne'});
+  return date>=joshRestriction.from && date<=joshRestriction.through;
+}
 // Anna-authorized departure, 19 November 2026. Applies even to historical/raw input.
 const departed = (name:string) => name.toLowerCase().replace(/^dr\.?\s+/, '').trim()==='therese van maanen';
 export const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
@@ -17,7 +22,7 @@ export function renderMainRows(rows: any[]) {
 }
 const day = (d: string) => Math.floor(Date.parse(d.slice(0,10)+'T00:00:00Z')/86400000);
 const iso = (n: number) => new Date(n*86400000).toISOString().slice(0,10);
-export function mainReview(result: any) {
+export function mainReview(result: any, now=new Date()) {
   const groups = new Map<string, any>();
   for (const s of result.slots) {
     const [name, location, slot] = s.trim().split(' | ');
@@ -33,7 +38,7 @@ export function mainReview(result: any) {
   const conflicts:any[]=[];
   const rows:any[]=[];
   for (const g of groups.values()) {
-    if (g.name === 'Joshua Kugel') {
+    if (g.name === 'Joshua Kugel' && joshEmailRestrictionActive(now)) {
       const tele = g.representations.filter((r:any)=>r.location==='Telehealth');
       const clinic = g.representations.filter((r:any)=>r.location!=='Telehealth');
       if (!tele.length) { conflicts.push({...g,reason:'Clinic-only opening: not relabelled Telehealth and excluded from main email count; please confirm.'}); continue; }

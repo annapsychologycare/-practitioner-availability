@@ -6,8 +6,15 @@ test('Monthly never main; mirrored locations and dates one row and one count',()
  expect(r.rows.length).toBe(1);expect(r.counts.Fortnightly).toBe(1);expect(r.rows[0].representations.length).toBe(2);
 });
 test('Josh telehealth only; clinic-only unique opening flagged, never relabelled',()=>{
- const r=mainReview({slots:[slot('Joshua Kugel','Clinic'),slot('Joshua Kugel','Telehealth'),slot('Joshua Kugel','Clinic','Weekly')]});
+ const r=mainReview({slots:[slot('Joshua Kugel','Clinic'),slot('Joshua Kugel','Telehealth'),slot('Joshua Kugel','Clinic','Weekly')]},new Date('2026-12-05T12:59:59Z'));
  expect(r.rows.length).toBe(1);expect(r.rows[0].representations).toEqual([{location:'Telehealth',start:'10th Nov'}]);expect(r.conflicts.length).toBe(2);expect(r.counts.Weekly).toBe(0);
+});
+test('Josh clinic patterns included after finite restriction expires at Melbourne midnight',()=>{
+ const input={slots:[slot('Joshua Kugel','Clinic'),slot('Joshua Kugel','Telehealth'),slot('Joshua Kugel','Clinic','Weekly')]};
+ const r=mainReview(input,new Date('2026-12-05T13:00:00Z'));
+ expect(r.rows.length).toBe(2);expect(r.conflicts.length).toBe(0);
+ expect(r.counts.Weekly).toBe(1);expect(r.rows.find(x=>x.frequency==='Fortnightly').representations.length).toBe(2);
+ expect(mainReview(input,new Date('2026-12-16T00:00:00Z')).rows.length).toBe(2);
 });
 const appt=(date:string,extra:any={})=>({date,startAt:'13:00:00',endAt:'14:00:00',practitioner:{id:1,name:'A Test'},location:{id:1,name:'Clinic'},_freqType:'Fortnightly',attendanceState:'Pending',isActive:true,clientCapacity:'Client Appointment',...extra});
 const raw=(a:any[],to='2026-12-01')=>({dateFrom:'2026-11-10',dateTo:to,appointments:a});
