@@ -74,13 +74,14 @@
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Tuesdays at 6:30pm (Monthly: Starting 19th Jan)\nFridays at 12pm (Monthly: Starting 15th Jan)\nFridays at 9am (Monthly: Starting 8th Jan)\nTuesdays at 5:30pm (Monthly: Starting 5th Jan)",
+        "availability": "Tuesdays at 2:30pm (Fortnightly: Starting 12th Jan)\nTuesdays at 6:30pm (Monthly: Starting 19th Jan)\nFridays at 12pm (Monthly: Starting 15th Jan)\nFridays at 9am (Monthly: Starting 8th Jan)\nTuesdays at 5:30pm (Monthly: Starting 5th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Tuesdays at 2:30pm (Fortnightly: Starting 12th Jan) — Burke Rd, Camberwell",
       "Tuesdays at 6:30pm (Monthly: Starting 19th Jan) — Burke Rd, Camberwell",
       "Fridays at 12pm (Monthly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Fridays at 9am (Monthly: Starting 8th Jan) — Burke Rd, Camberwell",
@@ -2458,7 +2459,7 @@
     "link_to_bio": "https://psychologycare.com.au/nicholas-kleeman/",
     "locations": [
       {
-        "availability": "Tuesdays at 9am (Monthly: Starting 19th Jan)\nTuesdays at 10am (Monthly: Starting 12th Jan)\nTuesdays at 3pm (Monthly: Starting 5th Jan)\nTuesdays at 4pm (Monthly: Starting 5th Jan)",
+        "availability": "Tuesdays at 9am (Fortnightly: Starting 23rd Feb)\nTuesdays at 10am (Monthly: Starting 12th Jan)\nTuesdays at 3pm (Monthly: Starting 5th Jan)\nTuesdays at 4pm (Monthly: Starting 5th Jan)\nTuesdays at 9am (Monthly: Starting 19th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -2490,10 +2491,11 @@
       "Thursdays at 12:30pm (Monthly: Starting 7th Jan) — Burke Rd, Camberwell",
       "Fridays at 10am (Monthly: Starting 22nd Jan) — Burke Rd, Camberwell",
       "Fridays at 9am (Monthly: Starting 18th Dec) — Burke Rd, Camberwell",
-      "Tuesdays at 9am (Monthly: Starting 19th Jan) — Greville St, Prahran",
+      "Tuesdays at 9am (Fortnightly: Starting 23rd Feb) — Greville St, Prahran",
       "Tuesdays at 10am (Monthly: Starting 12th Jan) — Greville St, Prahran",
       "Tuesdays at 3pm (Monthly: Starting 5th Jan) — Greville St, Prahran",
-      "Tuesdays at 4pm (Monthly: Starting 5th Jan) — Greville St, Prahran"
+      "Tuesdays at 4pm (Monthly: Starting 5th Jan) — Greville St, Prahran",
+      "Tuesdays at 9am (Monthly: Starting 19th Jan) — Greville St, Prahran"
     ],
     "short_bio": "Nick is a warm, trauma-informed clinical psychologist using ACT, mindfulness, CBT and SFT to support diverse adults and adolescents, including neurodivergent clients.",
     "weekly_availability": [
@@ -3924,7 +3926,7 @@
     "link_to_bio": "https://psychologycare.com.au/karen-pereira-york/",
     "locations": [
       {
-        "availability": "Tuesdays at 2:30pm (Fortnightly: Starting 9th Feb)\nWednesdays at 2pm (Fortnightly: Starting 10th Feb)\nThursdays at 8:30am (Fortnightly: Starting 18th Feb)\nMondays at 10:30am (Monthly: Starting 1st Mar)\nTuesdays at 4:30pm (Monthly: Starting 23rd Feb)",
+        "availability": "Tuesdays at 2:30pm (Fortnightly: Starting 9th Feb)\nWednesdays at 2pm (Fortnightly: Starting 10th Feb)\nMondays at 10:30am (Monthly: Starting 4th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3934,9 +3936,7 @@
     "availability": [
       "Tuesdays at 2:30pm (Fortnightly: Starting 9th Feb) — Greville St, Prahran",
       "Wednesdays at 2pm (Fortnightly: Starting 10th Feb) — Greville St, Prahran",
-      "Thursdays at 8:30am (Fortnightly: Starting 18th Feb) — Greville St, Prahran",
-      "Mondays at 10:30am (Monthly: Starting 1st Mar) — Greville St, Prahran",
-      "Tuesdays at 4:30pm (Monthly: Starting 23rd Feb) — Greville St, Prahran"
+      "Mondays at 10:30am (Monthly: Starting 4th Jan) — Greville St, Prahran"
     ],
     "short_bio": "Karen is a psychodynamic clinical psychologist integrating EMDR to support trauma, identity, grief and life transitions with culturally attuned, exploratory therapy.",
     "weekly_availability": [
