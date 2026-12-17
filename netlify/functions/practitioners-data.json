@@ -1970,13 +1970,14 @@
     "locations": [
       {
         "location": "Greville St, Prahran",
-        "availability": "Saturdays at 11am (Fortnightly: Starting 13th Feb)\nSaturdays at 11am (Monthly: Starting 16th Jan)\nFridays at 2:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 4:30pm (Monthly: Starting 6th Jan)\nWednesdays at 6:30pm (Monthly: Starting 24th Feb)\nMondays at 12pm (Monthly: Starting 4th Jan)\nTuesdays at 10am (Monthly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 5th Jan)\nSaturdays at 10am (Monthly: Starting 9th Jan)",
+        "availability": "Saturdays at 4pm (Fortnightly: Starting 9th Jan)\nSaturdays at 11am (Fortnightly: Starting 13th Feb)\nSaturdays at 11am (Monthly: Starting 16th Jan)\nFridays at 2:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 4:30pm (Monthly: Starting 6th Jan)\nWednesdays at 6:30pm (Monthly: Starting 24th Feb)\nMondays at 12pm (Monthly: Starting 4th Jan)\nTuesdays at 10am (Monthly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 5th Jan)\nSaturdays at 10am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Saturdays at 4pm (Fortnightly: Starting 9th Jan) — Greville St, Prahran",
       "Saturdays at 11am (Fortnightly: Starting 13th Feb) — Greville St, Prahran",
       "Saturdays at 11am (Monthly: Starting 16th Jan) — Greville St, Prahran",
       "Fridays at 2:30pm (Monthly: Starting 22nd Jan) — Greville St, Prahran",
@@ -2472,7 +2473,7 @@
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 2:30pm (Weekly: Starting 15th Jan)\nThursdays at 1:30pm (Fortnightly: Starting 14th Jan)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 14th Jan)\nFridays at 12:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 9am (Monthly: Starting 20th Jan)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 18th Dec)",
+        "availability": "Fridays at 2:30pm (Weekly: Starting 15th Jan)\nThursdays at 1:30pm (Fortnightly: Starting 14th Jan)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 14th Jan)\nFridays at 12:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 9am (Monthly: Starting 20th Jan)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 15th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -2490,7 +2491,7 @@
       "Fridays at 11am (Monthly: Starting 8th Jan) — Burke Rd, Camberwell",
       "Thursdays at 12:30pm (Monthly: Starting 7th Jan) — Burke Rd, Camberwell",
       "Fridays at 10am (Monthly: Starting 22nd Jan) — Burke Rd, Camberwell",
-      "Fridays at 9am (Monthly: Starting 18th Dec) — Burke Rd, Camberwell",
+      "Fridays at 9am (Monthly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Tuesdays at 9am (Fortnightly: Starting 23rd Feb) — Greville St, Prahran",
       "Tuesdays at 10am (Monthly: Starting 12th Jan) — Greville St, Prahran",
       "Tuesdays at 3pm (Monthly: Starting 5th Jan) — Greville St, Prahran",
@@ -2854,7 +2855,7 @@
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Thursdays at 3:30pm (Fortnightly: Starting 14th Jan)\nTuesdays at 7pm (Fortnightly: Starting 19th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 21st Jan)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
+        "availability": "Thursdays at 3:30pm (Fortnightly: Starting 28th Jan)\nTuesdays at 7pm (Fortnightly: Starting 19th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 21st Jan)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       },
@@ -2872,7 +2873,7 @@
     "last_updated": "2026-07-19",
     "short_bio": "Josh is a warm, research-active clinical psychologist supporting adolescents and adults with integrative, values-based therapy for trauma, neurodiversity and emotional difficulties.",
     "availability": [
-      "Thursdays at 3:30pm (Fortnightly: Starting 14th Jan) — Burke Rd, Camberwell",
+      "Thursdays at 3:30pm (Fortnightly: Starting 28th Jan) — Burke Rd, Camberwell",
       "Tuesdays at 7pm (Fortnightly: Starting 19th Jan) — Burke Rd, Camberwell",
       "Thursdays at 7:30pm (Fortnightly: Starting 21st Jan) — Burke Rd, Camberwell",
       "Wednesdays at 2:30pm (Monthly: Starting 20th Jan) — Burke Rd, Camberwell"
@@ -4116,14 +4117,14 @@
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 1pm (Weekly: Starting 18th Dec)\nFridays at 12pm (Weekly: Starting 18th Dec)\nFridays at 10am (Weekly: Starting 18th Dec)\nFridays at 9am (Weekly: Starting 18th Dec)"
+        "availability": "Fridays at 1pm (Weekly: Starting 15th Jan)\nFridays at 12pm (Weekly: Starting 15th Jan)\nFridays at 10am (Weekly: Starting 15th Jan)\nFridays at 9am (Weekly: Starting 15th Jan)"
       }
     ],
     "availability": [
-      "Fridays at 1pm (Weekly: Starting 18th Dec) — Burke Rd, Camberwell",
-      "Fridays at 12pm (Weekly: Starting 18th Dec) — Burke Rd, Camberwell",
-      "Fridays at 10am (Weekly: Starting 18th Dec) — Burke Rd, Camberwell",
-      "Fridays at 9am (Weekly: Starting 18th Dec) — Burke Rd, Camberwell"
+      "Fridays at 1pm (Weekly: Starting 15th Jan) — Burke Rd, Camberwell",
+      "Fridays at 12pm (Weekly: Starting 15th Jan) — Burke Rd, Camberwell",
+      "Fridays at 10am (Weekly: Starting 15th Jan) — Burke Rd, Camberwell",
+      "Fridays at 9am (Weekly: Starting 15th Jan) — Burke Rd, Camberwell"
     ],
     "weekly_availability": [],
     "fortnightly_availability": [],
