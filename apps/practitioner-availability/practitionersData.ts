@@ -4090,8 +4090,7 @@ export const PRACTITIONERS_DATA = [
       "Transpersonal Psychology"
     ],
     "client_types": [
-      "Individuals",
-      "Family"
+      "Individuals"
     ],
     "age_range": [
       "18 Yrs +"
