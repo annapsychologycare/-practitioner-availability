@@ -1016,7 +1016,7 @@
     "link_to_bio": "https://psychologycare.com.au/dr-maddie-brygel-psychologist/",
     "locations": [
       {
-        "availability": "",
+        "availability": "Fridays at 11am (Fortnightly: Starting 15th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -1061,7 +1061,9 @@
       }
     ],
     "last_updated": "2026-07-19",
-    "availability": [],
+    "availability": [
+      "Fridays at 11am (Fortnightly: Starting 15th Jan) — Greville St, Prahran"
+    ],
     "short_bio": "A psychologist trained in both clinical and forensic psychology, lecturer, and researcher supporting adults with anxiety, depression, trauma, grief, addiction and relationship issues",
     "weekly_availability": [
       {
@@ -1970,7 +1972,7 @@
     "locations": [
       {
         "location": "Greville St, Prahran",
-        "availability": "Saturdays at 4pm (Fortnightly: Starting 9th Jan)\nSaturdays at 11am (Fortnightly: Starting 13th Feb)\nSaturdays at 11am (Monthly: Starting 16th Jan)\nFridays at 2:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 4:30pm (Monthly: Starting 6th Jan)\nWednesdays at 6:30pm (Monthly: Starting 24th Feb)\nMondays at 12pm (Monthly: Starting 4th Jan)\nTuesdays at 10am (Monthly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 5th Jan)\nSaturdays at 10am (Monthly: Starting 9th Jan)",
+        "availability": "Saturdays at 4pm (Fortnightly: Starting 9th Jan)\nSaturdays at 11am (Monthly: Starting 16th Jan)\nFridays at 2:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 4:30pm (Monthly: Starting 6th Jan)\nWednesdays at 6:30pm (Monthly: Starting 24th Feb)\nMondays at 12pm (Monthly: Starting 4th Jan)\nTuesdays at 10am (Monthly: Starting 19th Jan)\nTuesdays at 9am (Monthly: Starting 5th Jan)\nMondays at 10am (Monthly: Starting 22nd Feb)\nTuesdays at 12pm (Monthly: Starting 5th Jan)\nSaturdays at 10am (Monthly: Starting 9th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -1978,7 +1980,6 @@
     "last_updated": "2026-07-19",
     "availability": [
       "Saturdays at 4pm (Fortnightly: Starting 9th Jan) — Greville St, Prahran",
-      "Saturdays at 11am (Fortnightly: Starting 13th Feb) — Greville St, Prahran",
       "Saturdays at 11am (Monthly: Starting 16th Jan) — Greville St, Prahran",
       "Fridays at 2:30pm (Monthly: Starting 22nd Jan) — Greville St, Prahran",
       "Wednesdays at 4:30pm (Monthly: Starting 6th Jan) — Greville St, Prahran",
@@ -2473,7 +2474,7 @@
       },
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Fridays at 2:30pm (Weekly: Starting 15th Jan)\nThursdays at 1:30pm (Fortnightly: Starting 14th Jan)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 14th Jan)\nFridays at 12:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 9am (Monthly: Starting 20th Jan)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 15th Jan)",
+        "availability": "Fridays at 2:30pm (Weekly: Starting 15th Jan)\nThursdays at 9am (Fortnightly: Starting 21st Jan)\nThursdays at 1:30pm (Fortnightly: Starting 14th Jan)\nThursdays at 10am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Fortnightly: Starting 13th Jan)\nFridays at 1:30pm (Fortnightly: Starting 15th Jan)\nThursdays at 8am (Fortnightly: Starting 14th Jan)\nWednesdays at 1pm (Monthly: Starting 3rd Mar)\nFridays at 12:30pm (Monthly: Starting 22nd Jan)\nWednesdays at 9am (Monthly: Starting 20th Jan)\nFridays at 11am (Monthly: Starting 8th Jan)\nThursdays at 12:30pm (Monthly: Starting 7th Jan)\nFridays at 10am (Monthly: Starting 22nd Jan)\nFridays at 9am (Monthly: Starting 15th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       }
@@ -2481,11 +2482,13 @@
     "last_updated": "2026-07-19",
     "availability": [
       "Fridays at 2:30pm (Weekly: Starting 15th Jan) — Burke Rd, Camberwell",
+      "Thursdays at 9am (Fortnightly: Starting 21st Jan) — Burke Rd, Camberwell",
       "Thursdays at 1:30pm (Fortnightly: Starting 14th Jan) — Burke Rd, Camberwell",
       "Thursdays at 10am (Fortnightly: Starting 14th Jan) — Burke Rd, Camberwell",
       "Wednesdays at 1pm (Fortnightly: Starting 13th Jan) — Burke Rd, Camberwell",
       "Fridays at 1:30pm (Fortnightly: Starting 15th Jan) — Burke Rd, Camberwell",
       "Thursdays at 8am (Fortnightly: Starting 14th Jan) — Burke Rd, Camberwell",
+      "Wednesdays at 1pm (Monthly: Starting 3rd Mar) — Burke Rd, Camberwell",
       "Fridays at 12:30pm (Monthly: Starting 22nd Jan) — Burke Rd, Camberwell",
       "Wednesdays at 9am (Monthly: Starting 20th Jan) — Burke Rd, Camberwell",
       "Fridays at 11am (Monthly: Starting 8th Jan) — Burke Rd, Camberwell",
@@ -2855,7 +2858,7 @@
     "locations": [
       {
         "location": "Burke Rd, Camberwell",
-        "availability": "Thursdays at 3:30pm (Fortnightly: Starting 28th Jan)\nTuesdays at 7pm (Fortnightly: Starting 19th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 21st Jan)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
+        "availability": "Tuesdays at 5pm (Fortnightly: Starting 19th Jan)\nThursdays at 3:30pm (Fortnightly: Starting 28th Jan)\nTuesdays at 7pm (Fortnightly: Starting 19th Jan)\nThursdays at 7:30pm (Fortnightly: Starting 21st Jan)\nWednesdays at 2:30pm (Monthly: Starting 20th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": []
       },
@@ -2873,6 +2876,7 @@
     "last_updated": "2026-07-19",
     "short_bio": "Josh is a warm, research-active clinical psychologist supporting adolescents and adults with integrative, values-based therapy for trauma, neurodiversity and emotional difficulties.",
     "availability": [
+      "Tuesdays at 5pm (Fortnightly: Starting 19th Jan) — Burke Rd, Camberwell",
       "Thursdays at 3:30pm (Fortnightly: Starting 28th Jan) — Burke Rd, Camberwell",
       "Tuesdays at 7pm (Fortnightly: Starting 19th Jan) — Burke Rd, Camberwell",
       "Thursdays at 7:30pm (Fortnightly: Starting 21st Jan) — Burke Rd, Camberwell",
@@ -3209,7 +3213,7 @@
     "link_to_bio": "https://psychologycare.com.au/poorna-selvaraja/",
     "locations": [
       {
-        "availability": "Mondays at 10am (Fortnightly: Starting 1st Feb)\nTuesdays at 9:30am (Fortnightly: Starting 19th Jan)\nMondays at 11am (Monthly: Starting 1st Feb)\nMondays at 3pm (Monthly: Starting 8th Feb)\nTuesdays at 1:30pm (Monthly: Starting 16th Feb)\nTuesdays at 9:30am (Monthly: Starting 26th Jan)\nTuesdays at 10:30am (Monthly: Starting 2nd Feb)\nTuesdays at 8:30am (Monthly: Starting 2nd Feb)",
+        "availability": "Tuesdays at 2:30pm (Fortnightly: Starting 19th Jan)\nMondays at 10am (Fortnightly: Starting 1st Feb)\nTuesdays at 9:30am (Fortnightly: Starting 19th Jan)\nMondays at 11am (Monthly: Starting 1st Feb)\nMondays at 3pm (Monthly: Starting 8th Feb)\nTuesdays at 1:30pm (Monthly: Starting 16th Feb)\nTuesdays at 9:30am (Monthly: Starting 26th Jan)\nTuesdays at 10:30am (Monthly: Starting 2nd Feb)\nTuesdays at 8:30am (Monthly: Starting 2nd Feb)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3221,6 +3225,7 @@
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Tuesdays at 2:30pm (Fortnightly: Starting 19th Jan) — Greville St, Prahran",
       "Mondays at 10am (Fortnightly: Starting 1st Feb) — Greville St, Prahran",
       "Tuesdays at 9:30am (Fortnightly: Starting 19th Jan) — Greville St, Prahran",
       "Mondays at 11am (Monthly: Starting 1st Feb) — Greville St, Prahran",
@@ -3554,7 +3559,7 @@
     "link_to_bio": "https://psychologycare.com.au/clare-tuttleby/",
     "locations": [
       {
-        "availability": "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 5:30pm (Monthly: Starting 18th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nMondays at 6:30pm (Monthly: Starting 21st Dec)",
+        "availability": "Tuesdays at 3:30pm (Fortnightly: Starting 12th Jan)\nMondays at 2:30pm (Fortnightly: Starting 4th Jan)\nMondays at 5:30pm (Monthly: Starting 18th Jan)\nMondays at 2:30pm (Monthly: Starting 25th Jan)\nMondays at 6:30pm (Monthly: Starting 18th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3578,7 +3583,7 @@
       "Mondays at 2:30pm (Fortnightly: Starting 4th Jan) — Greville St, Prahran",
       "Mondays at 5:30pm (Monthly: Starting 18th Jan) — Greville St, Prahran",
       "Mondays at 2:30pm (Monthly: Starting 25th Jan) — Greville St, Prahran",
-      "Mondays at 6:30pm (Monthly: Starting 21st Dec) — Greville St, Prahran",
+      "Mondays at 6:30pm (Monthly: Starting 18th Jan) — Greville St, Prahran",
       "Tuesdays at 11am (Fortnightly: Starting 12th Jan) — Telehealth",
       "Tuesdays at 11am (Monthly: Starting 22nd Dec) — Telehealth"
     ],
@@ -3723,7 +3728,7 @@
     "link_to_bio": "https://psychologycare.com.au/elizabeth-white/",
     "locations": [
       {
-        "availability": "Mondays at 5:30pm (Monthly: Starting 18th Jan)",
+        "availability": "Thursdays at 8am (Fortnightly: Starting 7th Jan)\nMondays at 5:30pm (Monthly: Starting 18th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3737,6 +3742,7 @@
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Thursdays at 8am (Fortnightly: Starting 7th Jan) — Greville St, Prahran",
       "Mondays at 5:30pm (Monthly: Starting 18th Jan) — Greville St, Prahran"
     ],
     "short_bio": "A mature-age clinical psychologist using ISTDP, Conversational Model, ACT and CBT to support adults through chronic depression, stress-related symptoms and life transitions.",
@@ -3927,7 +3933,7 @@
     "link_to_bio": "https://psychologycare.com.au/karen-pereira-york/",
     "locations": [
       {
-        "availability": "Tuesdays at 2:30pm (Fortnightly: Starting 9th Feb)\nWednesdays at 2pm (Fortnightly: Starting 10th Feb)\nMondays at 10:30am (Monthly: Starting 4th Jan)",
+        "availability": "Thursdays at 10:30am (Fortnightly: Starting 11th Feb)\nTuesdays at 2:30pm (Fortnightly: Starting 9th Feb)\nWednesdays at 2pm (Fortnightly: Starting 10th Feb)\nMondays at 10:30am (Monthly: Starting 4th Jan)",
         "weekly_availability": [],
         "fortnightly_availability": [],
         "location": "Greville St, Prahran"
@@ -3935,6 +3941,7 @@
     ],
     "last_updated": "2026-07-19",
     "availability": [
+      "Thursdays at 10:30am (Fortnightly: Starting 11th Feb) — Greville St, Prahran",
       "Tuesdays at 2:30pm (Fortnightly: Starting 9th Feb) — Greville St, Prahran",
       "Wednesdays at 2pm (Fortnightly: Starting 10th Feb) — Greville St, Prahran",
       "Mondays at 10:30am (Monthly: Starting 4th Jan) — Greville St, Prahran"
