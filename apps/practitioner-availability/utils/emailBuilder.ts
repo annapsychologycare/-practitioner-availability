@@ -2,7 +2,7 @@ import {applyCachedHorizon} from './availabilityHorizon';
 import {AVAILABILITY_IMPORT_WINDOW} from '../practitionersData';
 // Shared email HTML builder — used by SendClientModal and EmailTemplateTab preview.
 import { EmailTemplateConfig, DEFAULT_EMAIL_TEMPLATE_CONFIG } from "../emailTemplateConfig";
-import { suppressKristaIntake } from './practitionerIntakePause';
+import { suppressKristaIntake, KRISTA_APPROVED_OFFER, canUseKristaApprovedOffer } from './practitionerIntakePause';
 import {UpcomingLeaveFields, upcomingLeaveEmailHtml} from './upcomingLeave';
 
 export interface PractitionerEmailData extends UpcomingLeaveFields {
@@ -134,10 +134,12 @@ function formatMedicareInline(rebate: string): string {
   return `<span style="font-size:13px;color:#888;font-style:italic;">${first}</span>`;
 }
 
-function buildPractitionerCard(original: PractitionerEmailData, config: EmailTemplateConfig, includeMonthly = false, now = new Date()): string {
+function buildPractitionerCard(original: PractitionerEmailData, config: EmailTemplateConfig, includeMonthly = false, now = new Date(), approvedKristaOffer = false): string {
   const p=applyCachedHorizon(suppressKristaIntake(original),AVAILABILITY_IMPORT_WINDOW,now);
   const c = config.colors;
-  const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
+  const availHtml = approvedKristaOffer && canUseKristaApprovedOffer(p.name, 'Individual')
+    ? `<div style="padding:16px 24px;font-size:13px;line-height:1.8;"><strong>Your appointment options</strong><br />${KRISTA_APPROVED_OFFER}</div>`
+    : buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
   const feesInline = formatFeesInline(p.fees || "");
   // Explicit reviewed provider exception, not a title/discipline heuristic:
   // accredited mental health social workers can also be Medicare eligible.
@@ -219,6 +221,8 @@ function buildPractitionerCard(original: PractitionerEmailData, config: EmailTem
 
 export interface ClientAccessContext {
   age60Plus?: boolean;
+  // Explicit send-modal confirmation only; never read from practitioner/import data.
+  approvedKristaOffer?: boolean;
 }
 
 export function shouldShowPrahranStairsNotice(practitioners: PractitionerEmailData[], includeMonthly = false, access: ClientAccessContext = {}): boolean {
@@ -246,7 +250,7 @@ export function buildEmailHtml(
   const c = config.colors;
   const sig = config.signature;
 
-  const cards = practitioners.map((p) => buildPractitionerCard(p, config, includeMonthly, now)).join("");
+  const cards = practitioners.map((p) => buildPractitionerCard(p, config, includeMonthly, now, clientAccess.approvedKristaOffer === true)).join("");
 
   const gk = config.good_to_know;
   const goodToKnow = `

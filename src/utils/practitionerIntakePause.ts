@@ -3,6 +3,13 @@ import {applyServiceScope} from './practitionerServiceScope';
 // To unpause: set false, synchronize this file with src/utils/practitionerIntakePause.ts,
 // then refresh from CRM and review the confirmed-slot override before deployment.
 export const KRISTA_INTAKE_PAUSED = true;
+// Anna-approved 22 December 2026. Deliberately separate from imported capacity:
+// this may only be used by the explicit clinician-approved Send to Client path.
+// Monthly in this app's source review means a 28-day cadence, not calendar months.
+export const KRISTA_APPROVED_OFFER = 'Mondays at 12:00 noon, starting 11 January 2027. Choose a 60-minute OR 90-minute appointment, fortnightly OR every 4 weeks, at Camberwell OR via telehealth. These are alternatives for one appointment arrangement, not additional or weekly openings.';
+export function canUseKristaApprovedOffer(name: string, sessionType: string): boolean {
+  return name === 'Dr Krista De Castella' && sessionType === 'Individual';
+}
 export function isKristaIntakePaused(name?:string): boolean {
   return KRISTA_INTAKE_PAUSED && (name??'').replace(/^Dr\.?\s+/i,'').trim().toLowerCase()==='krista de castella';
 }

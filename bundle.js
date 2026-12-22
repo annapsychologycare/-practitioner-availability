@@ -23830,7 +23830,7 @@
     }
   });
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/availabilityHorizon.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/availabilityHorizon.ts
   var AVAILABILITY_TIME_ZONE = "Australia/Melbourne";
   function melbourneDate(now = /* @__PURE__ */ new Date()) {
     return now.toLocaleDateString("en-CA", { timeZone: AVAILABILITY_TIME_ZONE });
@@ -23869,10 +23869,10 @@
     };
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/useAvailabilityPolicy.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/useAvailabilityPolicy.ts
   var import_react = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/practitionersData.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/practitionersData.ts
   var PRACTITIONERS_DATA = [
     {
       "id": 1,
@@ -28165,7 +28165,7 @@
   var AVAILABILITY_IMPORT_WINDOW = { "today": "2026-12-22", "days": 84, "weeks": 12, "label": "12-week", "from": "2026-12-23T00:00:00", "to": "2027-03-16T23:59:59" };
   var AVAILABILITY_LAST_UPDATED = "22 Dec 2026 6:05am";
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/useAvailabilityPolicy.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/useAvailabilityPolicy.ts
   function useAvailabilityPolicy() {
     const [now, setNow] = (0, import_react.useState)(() => /* @__PURE__ */ new Date());
     (0, import_react.useEffect)(() => {
@@ -28183,10 +28183,10 @@
     return { ...policy, now, compatible, description: `Current policy: ${policy.label} horizon (${policy.from.slice(0, 10)}\u2013${policy.to.slice(0, 10)}, Melbourne). Cached source window: ${AVAILABILITY_IMPORT_WINDOW.from.slice(0, 10)}\u2013${AVAILABILITY_IMPORT_WINDOW.to.slice(0, 10)} (${AVAILABILITY_IMPORT_WINDOW.days / 7} weeks).${compatible ? " Source is cached, not live; see last refreshed timestamp." : " Horizon changed: cached slots withheld until a fresh compatible import; no recurrence extrapolation."}` };
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/app.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/app.tsx
   var import_react21 = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/practitionerServiceScope.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/practitionerServiceScope.ts
   function isZiggy(p) {
     return p.id === 28 || (p.name ?? p.Full_Name ?? "").trim().toLowerCase() === "ziggy razuki";
   }
@@ -28206,7 +28206,7 @@
     return !(isZiggy(p) && /^couples?$/i.test(sessionType.trim()));
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/upcomingLeave.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/upcomingLeave.ts
   function melbourneDate2(now = /* @__PURE__ */ new Date()) {
     const parts = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const part = (type) => parts.find((p) => p.type === type).value;
@@ -28245,7 +28245,7 @@
   </td></tr></table>`;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/useNoticeClock.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/useNoticeClock.ts
   var import_react2 = __toESM(require_react());
   function useNoticeClock() {
     const [now, setNow] = (0, import_react2.useState)(Date.now());
@@ -28266,8 +28266,12 @@
     return now;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/practitionerIntakePause.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/practitionerIntakePause.ts
   var KRISTA_INTAKE_PAUSED = true;
+  var KRISTA_APPROVED_OFFER = "Mondays at 12:00 noon, starting 11 January 2027. Choose a 60-minute OR 90-minute appointment, fortnightly OR every 4 weeks, at Camberwell OR via telehealth. These are alternatives for one appointment arrangement, not additional or weekly openings.";
+  function canUseKristaApprovedOffer(name, sessionType) {
+    return name === "Dr Krista De Castella" && sessionType === "Individual";
+  }
   function isKristaIntakePaused(name) {
     return KRISTA_INTAKE_PAUSED && (name ?? "").replace(/^Dr\.?\s+/i, "").trim().toLowerCase() === "krista de castella";
   }
@@ -28282,7 +28286,7 @@
     return p;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/UpcomingLeave.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/UpcomingLeave.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var UpcomingLeave = ({ practitioner }) => {
     const now = useNoticeClock();
@@ -28293,7 +28297,7 @@
     ] }) : null;
   };
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/PractitionerNotes.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/PractitionerNotes.tsx
   var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function PractitionerNotes({ practitioner: original }) {
     const p = suppressKristaIntake(original);
@@ -28310,7 +28314,7 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/StaffAccess.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/StaffAccess.tsx
   var import_react3 = __toESM(require_react());
   var import_jsx_runtime3 = __toESM(require_jsx_runtime());
   var ORIGIN = "https://pc-prac-availability.netlify.app";
@@ -28481,7 +28485,7 @@
     ] });
   };
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/FindPractitioner.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/FindPractitioner.tsx
   var import_react9 = __toESM(require_react());
 
   // ../../tmp/tasklet-deps/practitioner-availability-6a9e00a294f8/node_modules/lucide-react/dist/esm/createLucideIcon.js
@@ -28717,10 +28721,10 @@
   ];
   var X = createLucideIcon("x", __iconNode14);
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/SendClientModal.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/SendClientModal.tsx
   var import_react6 = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/afterHours.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/afterHours.ts
   var WEEKEND_DAYS = ["saturdays", "sundays"];
   var WEEKDAY_DAYS = ["mondays", "tuesdays", "wednesdays", "thursdays", "fridays"];
   function parseTimeMinutes(timeStr) {
@@ -28771,7 +28775,7 @@
     return false;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/emailTemplateConfig.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/emailTemplateConfig.ts
   var DEFAULT_EMAIL_TEMPLATE_CONFIG = {
     senders: ["Anna Donaldson", "Charlotte Davenport"],
     intro_text: "Thank you for reaching out to PsychologyCare. Based on your intake information, we've put together a list of practitioners we think could be a great fit for you.",
@@ -28843,7 +28847,7 @@
     localStorage.removeItem(STORAGE_KEY);
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/emailBuilder.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/emailBuilder.ts
   var escapeWorkingHours = (value) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/\r?\n/g, "<br />");
   function parseAvailability(text, includeMonthly = false) {
     const weekly = [];
@@ -28929,10 +28933,10 @@
     }
     return `<span style="font-size:13px;color:#888;font-style:italic;">${first}</span>`;
   }
-  function buildPractitionerCard(original, config, includeMonthly = false, now = /* @__PURE__ */ new Date()) {
+  function buildPractitionerCard(original, config, includeMonthly = false, now = /* @__PURE__ */ new Date(), approvedKristaOffer = false) {
     const p = applyCachedHorizon(suppressKristaIntake(original), AVAILABILITY_IMPORT_WINDOW, now);
     const c = config.colors;
-    const availHtml = buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
+    const availHtml = approvedKristaOffer && canUseKristaApprovedOffer(p.name, "Individual") ? `<div style="padding:16px 24px;font-size:13px;line-height:1.8;"><strong>Your appointment options</strong><br />${KRISTA_APPROVED_OFFER}</div>` : buildAvailabilitySection(p.availabilityLocations || [], config, p.location_notes, includeMonthly, p.availability_unverified === true);
     const feesInline = formatFeesInline(p.fees || "");
     const isZiggy2 = p.id === 28 || p.id == null && p.name.trim().toLowerCase() === "ziggy razuki";
     const medicareInline = isZiggy2 ? "Medicare rebates aren\u2019t available for sessions with Ziggy. You can book directly\u2014there\u2019s no need to visit your GP for a referral." : formatMedicareInline(p.medicare_rebate || "");
@@ -29011,7 +29015,7 @@
     practitioners = practitioners.map((p) => applyCachedHorizon(p, AVAILABILITY_IMPORT_WINDOW, now));
     const c = config.colors;
     const sig = config.signature;
-    const cards = practitioners.map((p) => buildPractitionerCard(p, config, includeMonthly, now)).join("");
+    const cards = practitioners.map((p) => buildPractitionerCard(p, config, includeMonthly, now, clientAccess.approvedKristaOffer === true)).join("");
     const gk = config.good_to_know;
     const goodToKnow = `
     <div style="background:#faf9fd;padding:24px 28px;border-top:2px solid #ede9f5;">
@@ -29085,9 +29089,9 @@
     </div>`;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/SendClientModal.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/SendClientModal.tsx
   var import_jsx_runtime4 = __toESM(require_jsx_runtime());
-  var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
+  var SendClientModal = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false, approvedKristaOffer = false }) => {
     const config = (0, import_react6.useMemo)(() => loadEmailTemplateConfig(), []);
     const noticeNow = useNoticeClock();
     const [step, setStep] = (0, import_react6.useState)("form");
@@ -29101,13 +29105,20 @@
     const [sending, setSending] = (0, import_react6.useState)(false);
     const [error, setError] = (0, import_react6.useState)("");
     const [diaryVerified, setDiaryVerified] = (0, import_react6.useState)(false);
-    const needsDiaryReview = selected.map(suppressKristaIntake).some((p) => p.requires_diary_verification);
+    const usesApprovedOffer = approvedKristaOffer && selected.length === 1 && canUseKristaApprovedOffer(selected[0].name, sessionType);
+    const needsDiaryReview = usesApprovedOffer || selected.map(suppressKristaIntake).some((p) => p.requires_diary_verification);
     const reviewReady = !needsDiaryReview || diaryVerified;
     const selectionKey = selected.map((p) => p.name).join("|");
     (0, import_react6.useEffect)(() => {
       setDiaryVerified(false);
       setStep("form");
-    }, [selectionKey, locationFilter, sessionType]);
+    }, [selectionKey, locationFilter, sessionType, approvedKristaOffer]);
+    (0, import_react6.useEffect)(() => {
+      if (usesApprovedOffer) {
+        setDiaryVerified(false);
+        setStep("form");
+      }
+    }, [clientName, clientEmail]);
     const practitionerData = (0, import_react6.useMemo)(
       () => selected.filter((p) => serviceSessionEligible(p, sessionType)).map(suppressKristaIntake).map((p) => {
         let locs;
@@ -29154,11 +29165,11 @@
       [selected, locationFilter, sessionType]
     );
     const previewHtml = (0, import_react6.useMemo)(
-      () => buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus }),
-      [clientName, note, senderName, practitionerData, config, openingParagraph, includeMonthly, clientAge60Plus, noticeNow]
+      () => buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified }),
+      [clientName, note, senderName, practitionerData, config, openingParagraph, includeMonthly, clientAge60Plus, noticeNow, usesApprovedOffer, diaryVerified]
     );
     const handleCopyEmail = async () => {
-      const previewHtml2 = buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus });
+      const previewHtml2 = buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified });
       if (!reviewReady) {
         setError("Review and confirm Krista\u2019s live diary before copying or offering appointments.");
         return;
@@ -29222,7 +29233,7 @@
           cc: ccList,
           senderName,
           // Rebuild at send time; never send a stale memoized notice after expiry.
-          emailHtml: buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus })
+          emailHtml: buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified })
         };
         const response = await fetch("/.netlify/functions/send-email", {
           method: "POST",
@@ -29260,7 +29271,19 @@
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("button", { onClick: onClose, className: "btn btn-ghost btn-sm btn-circle", children: /* @__PURE__ */ (0, import_jsx_runtime4.jsx)(X, { size: 16 }) })
             ] }),
-            needsDiaryReview && /* @__PURE__ */ (0, import_jsx_runtime4.jsxs)("div", { className: "border rounded p-3 mb-3 text-sm", style: { borderColor: "#8D5273" }, children: [
+            usesApprovedOffer && /* @__PURE__ */ (0, import_jsx_runtime4.jsxs)("div", { className: "alert alert-warning mb-3 text-sm flex-col items-start", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("strong", { children: "Krista \u2014 individual clinician-approved offer only" }),
+              /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("p", { children: KRISTA_APPROVED_OFFER }),
+              /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("p", { children: "General intake remains paused. No automatic diary, room or booking verification has occurred." }),
+              /* @__PURE__ */ (0, import_jsx_runtime4.jsxs)("label", { className: "flex gap-2", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("input", { type: "checkbox", className: "checkbox checkbox-sm", checked: diaryVerified, onChange: (e) => {
+                  setDiaryVerified(e.target.checked);
+                  setStep("form");
+                } }),
+                "I confirm Krista has approved this individual client offer and I have checked the chosen duration, cadence, location and relevant diary/room availability before offering it."
+              ] })
+            ] }),
+            needsDiaryReview && !usesApprovedOffer && /* @__PURE__ */ (0, import_jsx_runtime4.jsxs)("div", { className: "border rounded p-3 mb-3 text-sm", style: { borderColor: "#8D5273" }, children: [
               /* @__PURE__ */ (0, import_jsx_runtime4.jsx)("strong", { children: "Staff-only diary revalidation required \u2014 Krista" }),
               /* @__PURE__ */ (0, import_jsx_runtime4.jsxs)("p", { children: [
                 "These are confirmed recurring options, not automatically checked live availability. Verify each relevant fortnightly occurrence over the next ",
@@ -29471,7 +29494,7 @@
   };
   var SendClientModal_default = SendClientModal;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/MultiSelectDropdown.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/MultiSelectDropdown.tsx
   var import_react7 = __toESM(require_react());
   var import_jsx_runtime5 = __toESM(require_jsx_runtime());
   function MultiSelectDropdown({ label, options, selected, onChange, placeholder }) {
@@ -29555,7 +29578,7 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/kristaMatching.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/kristaMatching.ts
   var KRISTA_NAME = "Dr Krista De Castella";
   var INTEGRATION_PRESENTATION = "Difficult Psychedelic Experience / Bad-Trip Integration";
   function hasKristaClinicalSpecificity(modalities, presentations, nonComplexEmdrConfirmed, modalitiesMatchAll = false) {
@@ -29572,7 +29595,7 @@
     return p.name === KRISTA_NAME && !p.referral_only && sessionType === "Individual" && types.includes("Individual") && age !== null && age >= 16 && !(excludeFemaleOnly && p.client_gender_accepted === "Female Only");
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/selectedCriteria.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/selectedCriteria.ts
   function matchesPresentation(value, selected) {
     const text = (value == null ? "" : typeof value === "string" ? value : Array.isArray(value) ? value.join(" ") : String(value)).toLowerCase();
     return text.includes(selected.toLowerCase());
@@ -29604,10 +29627,10 @@
     };
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/KeywordSearch.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/KeywordSearch.tsx
   var import_react8 = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/keywordSearch.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/keywordSearch.ts
   var normalizeKeyword = (s) => s.normalize("NFKC").toLowerCase().replace(/[’']/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
   var list = (v) => Array.isArray(v) ? v.filter((x) => typeof x === "string") : typeof v === "string" ? v.split(/[,;\n]/).map((x) => x.trim()).filter(Boolean) : [];
   function keywordKey(s) {
@@ -29674,7 +29697,7 @@
     return options.filter((s) => !keys.has(keywordKey(s)) && words.every((w) => normalizeKeyword(s).includes(w))).sort((a, b) => Number(normalizeKeyword(b).startsWith(normalizeKeyword(draft))) - Number(normalizeKeyword(a).startsWith(normalizeKeyword(draft))) || a.localeCompare(b)).slice(0, 8);
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/KeywordSearch.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/KeywordSearch.tsx
   var import_jsx_runtime6 = __toESM(require_jsx_runtime());
   var KeywordSearch = ({ value, onChange, options, matchAll, onMatchAll }) => {
     const [draft, setDraft] = (0, import_react8.useState)("");
@@ -29760,7 +29783,7 @@
     ] });
   };
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/constants.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/constants.ts
   var CANONICAL_PRESENTATIONS = [
     // Anxiety & Stress
     "Anxiety",
@@ -30004,7 +30027,7 @@
     "Trauma-Informed Care"
   ].sort();
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/FindPractitioner.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/FindPractitioner.tsx
   var import_jsx_runtime7 = __toESM(require_jsx_runtime());
   var DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   var PRESENTATION_OPTIONS = [
@@ -30715,6 +30738,10 @@
     const [selectedBillingTypes, setSelectedBillingTypes] = (0, import_react9.useState)([]);
     const [selectedNames, setSelectedNames] = (0, import_react9.useState)([]);
     const [showSendModal, setShowSendModal] = (0, import_react9.useState)(false);
+    const [showKristaApprovedOffer, setShowKristaApprovedOffer] = (0, import_react9.useState)(false);
+    (0, import_react9.useEffect)(() => {
+      setShowKristaApprovedOffer(false);
+    }, [gateClientType]);
     const [sentSuccess, setSentSuccess] = (0, import_react9.useState)(false);
     const [cannotUseKristaSlots, setCannotUseKristaSlots] = (0, import_react9.useState)(false);
     const [nonComplexEmdrConfirmed, setNonComplexEmdrConfirmed] = (0, import_react9.useState)(false);
@@ -31126,6 +31153,10 @@
             ] })
           ] })
         ] }),
+        gateComplete && gateClientType === "Individual" && practitioners.some((p) => p.name === KRISTA_NAME) && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "card bg-base-100 border mb-4", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "card-body p-3 gap-2", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-sm", children: "Krista remains paused for general intake. For an individually clinician-approved offer only:" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { className: "btn btn-outline btn-sm self-start", onClick: () => setShowKristaApprovedOffer(true), children: "Krista \u2014 approved offer \u2192 Send to Client" })
+        ] }) }),
         gateComplete && gateClientType === "Individual" && !isKristaIntakePaused(KRISTA_NAME) && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "rounded-lg border p-3 mb-4 text-sm", style: { borderColor: "#CDA8BA" }, children: [
           /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "font-semibold", children: "Krista \u2014 staff referral checks" }),
           /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("label", { className: "flex gap-2 mt-2", children: [
@@ -31211,6 +31242,20 @@
             )
           ] })
         ] }) }),
+        showKristaApprovedOffer && gateClientType === "Individual" && practitioners.some((p) => p.name === KRISTA_NAME) && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
+          SendClientModal_default,
+          {
+            selected: practitioners.filter((p) => p.name === KRISTA_NAME),
+            locationFilter: "",
+            sessionType: "Individual",
+            approvedKristaOffer: true,
+            onClose: () => setShowKristaApprovedOffer(false),
+            onSent: () => {
+              setShowKristaApprovedOffer(false);
+              handleSent();
+            }
+          }
+        ),
         showSendModal && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
           SendClientModal_default,
           {
@@ -31227,7 +31272,7 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/Directory.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/Directory.tsx
   var import_react10 = __toESM(require_react());
   var import_jsx_runtime8 = __toESM(require_jsx_runtime());
   function Directory({ practitioners }) {
@@ -31414,7 +31459,7 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/AvailabilitySnapshot.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/AvailabilitySnapshot.tsx
   var import_react11 = __toESM(require_react());
   var import_jsx_runtime9 = __toESM(require_jsx_runtime());
   function getAvailabilityLines(text, type) {
@@ -31510,7 +31555,7 @@
   };
   var AvailabilitySnapshot_default = AvailabilitySnapshot;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/IntakeTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/IntakeTab.tsx
   var import_react12 = __toESM(require_react());
   var import_jsx_runtime10 = __toESM(require_jsx_runtime());
   var COLORS = {
@@ -32153,10 +32198,10 @@
     return lines.join("\n");
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/ManageAvailability.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/ManageAvailability.tsx
   var import_react14 = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/components/MultiSelect.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/components/MultiSelect.tsx
   var import_react13 = __toESM(require_react());
   var import_jsx_runtime11 = __toESM(require_jsx_runtime());
   var MultiSelect = ({
@@ -32313,7 +32358,7 @@
   };
   var MultiSelect_default = MultiSelect;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/ManageAvailability.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/ManageAvailability.tsx
   var import_jsx_runtime12 = __toESM(require_jsx_runtime());
   function toEditableString(val, sep = "; ") {
     if (!val) return "";
@@ -32647,7 +32692,7 @@
   };
   var ManageAvailability_default = ManageAvailability;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/TaxonomyTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/TaxonomyTab.tsx
   var import_react15 = __toESM(require_react());
   var import_jsx_runtime13 = __toESM(require_jsx_runtime());
   var BRAND = {
@@ -33037,7 +33082,7 @@
   };
   var TaxonomyTab_default = TaxonomyTab;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/EmailTemplateTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/EmailTemplateTab.tsx
   var import_react16 = __toESM(require_react());
   var import_jsx_runtime14 = __toESM(require_jsx_runtime());
   var SECTION_LABELS = [
@@ -33396,7 +33441,7 @@
   };
   var EmailTemplateTab_default = EmailTemplateTab;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/ReferralNetwork.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/ReferralNetwork.tsx
   var import_react17 = __toESM(require_react());
   var import_jsx_runtime15 = __toESM(require_jsx_runtime());
   var BRAND2 = {
@@ -34057,7 +34102,7 @@
   };
   var ReferralNetwork_default = ReferralNetwork;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/AuditTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/AuditTab.tsx
   var import_react18 = __toESM(require_react());
   var import_jsx_runtime16 = __toESM(require_jsx_runtime());
   function formatTimestamp(iso) {
@@ -34274,7 +34319,7 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/CRMSyncTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/CRMSyncTab.tsx
   var import_react19 = __toESM(require_react());
   var import_jsx_runtime17 = __toESM(require_jsx_runtime());
   var FIELD_SOURCES = [
@@ -36618,10 +36663,10 @@
     ] });
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/AdHocAvailabilityTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/AdHocAvailabilityTab.tsx
   var import_react20 = __toESM(require_react());
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/adhocAvailability.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/adhocAvailability.ts
   var FREE_TIME_WARNING = "Live diary free-time intervals only \u2014 not appointment slots, recurring openings, cancellation evidence, new-client approval or room confirmation. Check practitioner notes, intake holds, leave, suitability and Zanda before offering a time. No booking is made.";
   var aliases = { "christine deftereos": "dr christine deftereos", "maddie brygel": "dr maddie brygel", "krista de castella": "dr krista de castella", "david spektor": "dr david spektor", "niloofar danaei": "niloo danaei", "josh kugel": "joshua kugel" };
   var normal = (s) => s.trim().toLowerCase().replace(/^dr\. /, "dr ").replace(/\s+/g, " ");
@@ -36723,7 +36768,7 @@
     return `${f(s.start)} \u2013 ${f(s.end)} (Melbourne)`;
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/utils/adhocClient.ts
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/utils/adhocClient.ts
   var ORIGIN2 = "https://pc-prac-availability.netlify.app";
   function freeTimeClient(reviewed) {
     const production = window.location.origin === ORIGIN2;
@@ -36760,7 +36805,7 @@
     };
   }
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/AdHocAvailabilityTab.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/AdHocAvailabilityTab.tsx
   var import_jsx_runtime18 = __toESM(require_jsx_runtime());
   var AdHocAvailabilityTab = ({ practitioners }) => {
     const names = practitioners.filter((p) => !p.intake_availability_notes_paused).map((p) => p.name).sort().join("|");
@@ -36930,7 +36975,7 @@
   };
   var AdHocAvailabilityTab_default = AdHocAvailabilityTab;
 
-  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-503cd0c7-6ff5-47b1-b8d3-5c41d7bd7a61/app.tsx
+  // ../../tmp/tasklet-app-builds/practitioner-availability-6a9e00a294f8-a61b2bd6-abab-4074-969e-022a8cb4e8ac/app.tsx
   var import_client = __toESM(require_client());
   var import_jsx_runtime19 = __toESM(require_jsx_runtime());
   var DATA_PATH = "/tasklet/threads/a_cwa98xzh47ey9rcvmmh4/work/practitioners_data.json";

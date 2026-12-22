@@ -808,6 +808,8 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
   const [selectedBillingTypes, setSelectedBillingTypes] = useState<string[]>([]);
   const [selectedNames, setSelectedNames] = useState<string[]>([]);
   const [showSendModal, setShowSendModal] = useState(false);
+  const [showKristaApprovedOffer, setShowKristaApprovedOffer] = useState(false);
+  useEffect(()=>{setShowKristaApprovedOffer(false);},[gateClientType]);
   const [sentSuccess, setSentSuccess] = useState(false);
   const [cannotUseKristaSlots, setCannotUseKristaSlots] = useState(false);
   const [nonComplexEmdrConfirmed, setNonComplexEmdrConfirmed] = useState(false);
@@ -1206,6 +1208,12 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
         </div>
       </div>
 
+      {gateComplete && gateClientType==='Individual' && practitioners.some(p=>p.name===KRISTA_NAME) && <div className="card bg-base-100 border mb-4">
+        <div className="card-body p-3 gap-2">
+          <p className="text-sm">Krista remains paused for general intake. For an individually clinician-approved offer only:</p>
+          <button className="btn btn-outline btn-sm self-start" onClick={()=>setShowKristaApprovedOffer(true)}>Krista — approved offer → Send to Client</button>
+        </div>
+      </div>}
       {gateComplete && gateClientType==='Individual' && !isKristaIntakePaused(KRISTA_NAME) && <div className="rounded-lg border p-3 mb-4 text-sm" style={{borderColor:'#CDA8BA'}}>
         <div className="font-semibold">Krista — staff referral checks</div>
         <label className="flex gap-2 mt-2"><input type="checkbox" checked={cannotUseKristaSlots} onChange={e=>{setCannotUseKristaSlots(e.target.checked);setSelectedNames(n=>n.filter(x=>x!==KRISTA_NAME));}} />Client cannot attend Krista’s confirmed fortnightly Monday 8:30am–10am or 12pm–1:30pm slots (from 19 October 2026).</label>
@@ -1287,6 +1295,14 @@ export default function FindPractitioner({ practitioners: sourcePractitioners }:
         </div>
       )}
 
+      {showKristaApprovedOffer && gateClientType==='Individual' && practitioners.some(p=>p.name===KRISTA_NAME) && <SendClientModal
+        selected={practitioners.filter(p=>p.name===KRISTA_NAME)}
+        locationFilter=""
+        sessionType="Individual"
+        approvedKristaOffer
+        onClose={()=>setShowKristaApprovedOffer(false)}
+        onSent={()=>{setShowKristaApprovedOffer(false);handleSent();}}
+      />}
       {showSendModal && (
         <SendClientModal
           selected={selectedPractitioners}

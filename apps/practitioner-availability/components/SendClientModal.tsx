@@ -7,7 +7,7 @@ import { hasAfterHoursAvailability } from "../utils/afterHours";
 import { loadEmailTemplateConfig } from "../emailTemplateConfig";
 import { buildEmailHtml } from "../utils/emailBuilder";
 import {useNoticeClock} from '../utils/useNoticeClock';
-import {suppressKristaIntake} from '../utils/practitionerIntakePause';
+import {suppressKristaIntake, canUseKristaApprovedOffer, KRISTA_APPROVED_OFFER} from '../utils/practitionerIntakePause';
 
 interface Props {
   selected: Practitioner[];
@@ -17,11 +17,12 @@ interface Props {
   includeMonthly?: boolean;
   sessionType?: string;
   clientAge60Plus?: boolean;
+  approvedKristaOffer?: boolean;
 }
 
 // ── Component ────────────────────────────────────────────────────────────────
 
-const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false }) => {
+const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, onSent, includeMonthly = false, sessionType = "Individual", clientAge60Plus = false, approvedKristaOffer = false }) => {
   // Load config from localStorage (reflects any edits made in Email Template tab)
   const config = useMemo(() => loadEmailTemplateConfig(), []);
   const noticeNow = useNoticeClock();
@@ -37,10 +38,12 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
   const [diaryVerified, setDiaryVerified] = useState(false);
-  const needsDiaryReview=selected.map(suppressKristaIntake).some(p=>p.requires_diary_verification);
+  const usesApprovedOffer=approvedKristaOffer && selected.length===1 && canUseKristaApprovedOffer(selected[0].name,sessionType);
+  const needsDiaryReview=usesApprovedOffer || selected.map(suppressKristaIntake).some(p=>p.requires_diary_verification);
   const reviewReady=!needsDiaryReview || diaryVerified;
   const selectionKey=selected.map(p=>p.name).join('|');
-  useEffect(()=>{setDiaryVerified(false);setStep('form');},[selectionKey,locationFilter,sessionType]);
+  useEffect(()=>{setDiaryVerified(false);setStep('form');},[selectionKey,locationFilter,sessionType,approvedKristaOffer]);
+  useEffect(()=>{if(usesApprovedOffer){setDiaryVerified(false);setStep('form');}},[clientName,clientEmail]);
 
   const practitionerData = useMemo(
     () =>
@@ -94,12 +97,12 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
   );
 
   const previewHtml = useMemo(
-    () => buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus }),
-    [clientName, note, senderName, practitionerData, config, openingParagraph, includeMonthly, clientAge60Plus, noticeNow]
+    () => buildEmailHtml(clientName || "Client", note, senderName, practitionerData, { ...config, intro_text: openingParagraph }, includeMonthly, { age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified }),
+    [clientName, note, senderName, practitionerData, config, openingParagraph, includeMonthly, clientAge60Plus, noticeNow, usesApprovedOffer, diaryVerified]
   );
 
   const handleCopyEmail = async () => {
-    const previewHtml = buildEmailHtml(clientName || 'Client', note, senderName, practitionerData, {...config, intro_text: openingParagraph}, includeMonthly, {age60Plus: clientAge60Plus});
+    const previewHtml = buildEmailHtml(clientName || 'Client', note, senderName, practitionerData, {...config, intro_text: openingParagraph}, includeMonthly, {age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified});
     if(!reviewReady){setError('Review and confirm Krista’s live diary before copying or offering appointments.');return;}
     try {
       // Copy as rich HTML so it pastes correctly into email clients
@@ -155,7 +158,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
         cc: ccList,
         senderName,
         // Rebuild at send time; never send a stale memoized notice after expiry.
-        emailHtml: buildEmailHtml(clientName || 'Client', note, senderName, practitionerData, {...config, intro_text: openingParagraph}, includeMonthly, {age60Plus: clientAge60Plus}),
+        emailHtml: buildEmailHtml(clientName || 'Client', note, senderName, practitionerData, {...config, intro_text: openingParagraph}, includeMonthly, {age60Plus: clientAge60Plus, approvedKristaOffer: usesApprovedOffer && diaryVerified}),
       };
 
       // Send via serverless function (keeps webhook URL server-side)
@@ -208,7 +211,13 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
           </button>
         </div>
 
-        {needsDiaryReview && <div className="border rounded p-3 mb-3 text-sm" style={{borderColor:'#8D5273'}}>
+        {usesApprovedOffer && <div className="alert alert-warning mb-3 text-sm flex-col items-start">
+          <strong>Krista — individual clinician-approved offer only</strong>
+          <p>{KRISTA_APPROVED_OFFER}</p>
+          <p>General intake remains paused. No automatic diary, room or booking verification has occurred.</p>
+          <label className="flex gap-2"><input type="checkbox" className="checkbox checkbox-sm" checked={diaryVerified} onChange={e=>{setDiaryVerified(e.target.checked);setStep('form');}} />I confirm Krista has approved this individual client offer and I have checked the chosen duration, cadence, location and relevant diary/room availability before offering it.</label>
+        </div>}
+        {needsDiaryReview && !usesApprovedOffer && <div className="border rounded p-3 mb-3 text-sm" style={{borderColor:'#8D5273'}}>
           <strong>Staff-only diary revalidation required — Krista</strong>
           <p>These are confirmed recurring options, not automatically checked live availability. Verify each relevant fortnightly occurrence over the next {availabilityHorizon().weeks} weeks against Pending/Confirmed/Completed appointments and diary/PAP/room blocks, including 90 minutes plus a 15-minute break (8:30–10:15am / 12–1:45pm). Resolve any booked/blocked occurrence before offering. No automated overlap checking has occurred.</p>
           <label className="flex gap-2 mt-2"><input type="checkbox" checked={diaryVerified} onChange={e=>{setDiaryVerified(e.target.checked);if(!e.target.checked)setStep('form');}} />I have checked Krista’s Zanda diary and room availability for these recurring appointments and confirmed the options in this email for this client. No unconfirmed times will be offered.</label>
