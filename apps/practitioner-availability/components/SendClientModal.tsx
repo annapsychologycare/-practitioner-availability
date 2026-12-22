@@ -192,7 +192,8 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
     <div className="modal modal-open">
       <div
         className={`modal-box ${step === "preview" ? "max-w-3xl" : "max-w-lg"}`}
-        style={{ maxHeight: "90vh", overflow: "hidden", display: "flex", flexDirection: "column" }}
+        data-testid="send-client-dialog"
+        style={{ height: "90vh", maxHeight: "90dvh", overflow: "hidden", display: "flex", flexDirection: "column", minHeight: 0 }}
       >
         {/* Header */}
         <div className="flex items-center justify-between mb-4 flex-shrink-0">
@@ -211,11 +212,14 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
           </button>
         </div>
 
-        {usesApprovedOffer && <div className="alert alert-warning mb-3 text-sm flex-col items-start">
+        <div data-testid="send-client-body" style={{ flex: "1 1 0%", minHeight: 0, overflowY: "auto", overflowX: "hidden", overscrollBehavior: "contain" }}>
+        {usesApprovedOffer && <div data-testid="approved-offer-summary" className="alert alert-warning mb-3 text-sm" style={{ display: "flex", flexDirection: "column", alignItems: "stretch", gap: "0.375rem", lineHeight: 1.4 }}>
           <strong>Krista — individual clinician-approved offer only</strong>
+          {step === "form" ? <>
           <p>{KRISTA_APPROVED_OFFER}</p>
           <p>General intake remains paused. No automatic diary, room or booking verification has occurred.</p>
-          <label className="flex gap-2"><input type="checkbox" className="checkbox checkbox-sm" checked={diaryVerified} onChange={e=>{setDiaryVerified(e.target.checked);setStep('form');}} />I confirm Krista has approved this individual client offer and I have checked the chosen duration, cadence, location and relevant diary/room availability before offering it.</label>
+          <label className="flex gap-2" style={{ alignItems: "flex-start", minWidth: 0 }}><input type="checkbox" style={{ flexShrink: 0, marginTop: "0.125rem" }} className="checkbox checkbox-sm" checked={diaryVerified} onChange={e=>{setDiaryVerified(e.target.checked);setStep('form');}} />I confirm Krista has approved this individual client offer and I have checked the chosen duration, cadence, location and relevant diary/room availability before offering it.</label>
+          </> : <p>Clinician approval confirmed. General intake remains paused. <button type="button" className="link font-semibold" onClick={()=>setStep('form')}>Review offer &amp; approval</button></p>}
         </div>}
         {needsDiaryReview && !usesApprovedOffer && <div className="border rounded p-3 mb-3 text-sm" style={{borderColor:'#8D5273'}}>
           <strong>Staff-only diary revalidation required — Krista</strong>
@@ -237,7 +241,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
               ))}
             </div>
 
-            <div className="space-y-3 flex-shrink-0 overflow-y-auto" style={{ maxHeight: "60vh" }}>
+            <div className="space-y-3">
               {/* Sender */}
               <div>
                 <label className="label label-text font-semibold pb-1">Sending As</label>
@@ -342,12 +346,7 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
               </div>
             )}
 
-            <div className="modal-action mt-4 flex-shrink-0">
-              <button onClick={onClose} className="btn btn-ghost">Cancel</button>
-              <button onClick={handlePreview} className="btn btn-primary">
-                <Eye size={16} /> Preview Email →
-              </button>
-            </div>
+
           </>
         ) : (
           <>
@@ -358,12 +357,12 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
             </div>
 
             <div
-              className="flex-1 overflow-hidden rounded-lg border border-base-300"
-              style={{ minHeight: 0 }}
+              className="rounded-lg border border-base-300"
+              style={{ height: "65vh", minHeight: "420px", maxHeight: "720px" }}
             >
               <iframe
                 srcDoc={previewHtml}
-                style={{ width: "100%", height: "100%", border: "none", minHeight: "450px" }}
+                style={{ display: "block", width: "100%", height: "100%", border: "none" }}
                 title="Email Preview"
               />
             </div>
@@ -374,7 +373,20 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
               </div>
             )}
 
-            <div className="modal-action mt-4 flex-shrink-0">
+
+          </>
+        )}
+        </div>
+        <div data-testid="send-client-footer" style={{ flexShrink: 0 }}>
+          {step === "form" ? (
+            <div className="modal-action mt-4 flex-shrink-0" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
+              <button onClick={onClose} className="btn btn-ghost">Cancel</button>
+              <button onClick={handlePreview} className="btn btn-primary">
+                <Eye size={16} /> Preview Email →
+              </button>
+            </div>
+          ) : (
+            <div className="modal-action mt-4 flex-shrink-0" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
               <button onClick={() => setStep("form")} className="btn btn-ghost" disabled={sending}>
                 <ArrowLeft size={16} /> Back
               </button>
@@ -394,8 +406,8 @@ const SendClientModal: React.FC<Props> = ({ selected, locationFilter, onClose, o
                 )}
               </button>
             </div>
-          </>
-        )}
+          )}
+        </div>
       </div>
       <div className="modal-backdrop" onClick={onClose} />
     </div>
